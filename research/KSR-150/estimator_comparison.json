@@ -1,0 +1,312 @@
+{
+ "dev": {
+  "dev_mu01_rho01_C100": {
+   "iid_cp": {
+    "coverage": 0.8567,
+    "cov_lo": 0.817,
+    "cov_hi": 0.8963,
+    "false_accept": 0.1433,
+    "mean_ub": 0.016
+   },
+   "deff_point": {
+    "coverage": 0.8933,
+    "cov_lo": 0.8584,
+    "cov_hi": 0.9283,
+    "false_accept": 0.1067,
+    "mean_ub": 0.01922
+   },
+   "deff_plus02": {
+    "coverage": 0.9967,
+    "cov_lo": 0.9901,
+    "cov_hi": 1.0,
+    "false_accept": 0.0033,
+    "mean_ub": 0.02568
+   },
+   "deff_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.03195
+   },
+   "deff_icc_ub": {
+    "coverage": 0.9433,
+    "cov_lo": 0.9172,
+    "cov_hi": 0.9695,
+    "false_accept": 0.0567,
+    "mean_ub": 0.02137
+   },
+   "bayes_bb": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.02291
+   },
+   "cluster_boot": {
+    "coverage": 0.9967,
+    "cov_lo": 0.9901,
+    "cov_hi": 1.0,
+    "false_accept": 0.0033,
+    "mean_ub": 664.2641
+   }
+  },
+  "dev_mu01_rho03_C100": {
+   "iid_cp": {
+    "coverage": 0.7633,
+    "cov_lo": 0.7152,
+    "cov_hi": 0.8114,
+    "false_accept": 0.2367,
+    "mean_ub": 0.0167
+   },
+   "deff_point": {
+    "coverage": 0.8933,
+    "cov_lo": 0.8584,
+    "cov_hi": 0.9283,
+    "false_accept": 0.1067,
+    "mean_ub": 0.02482
+   },
+   "deff_plus02": {
+    "coverage": 0.97,
+    "cov_lo": 0.9507,
+    "cov_hi": 0.9893,
+    "false_accept": 0.03,
+    "mean_ub": 0.03083
+   },
+   "deff_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.03297
+   },
+   "deff_icc_ub": {
+    "coverage": 0.91,
+    "cov_lo": 0.8776,
+    "cov_hi": 0.9424,
+    "false_accept": 0.09,
+    "mean_ub": 0.02778
+   },
+   "bayes_bb": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.02775
+   },
+   "cluster_boot": {
+    "coverage": 0.99,
+    "cov_lo": 0.9787,
+    "cov_hi": 1.0,
+    "false_accept": 0.01,
+    "mean_ub": 4532.56653
+   }
+  }
+ },
+ "held": {
+  "held_mu005_rho05_C100": {
+   "iid_cp": {
+    "coverage": 0.6167,
+    "cov_lo": 0.5616,
+    "cov_hi": 0.6717,
+    "false_accept": 0.6067,
+    "mean_ub": 0.00948
+   },
+   "deff_point": {
+    "coverage": 0.66,
+    "cov_lo": 0.6064,
+    "cov_hi": 0.7136,
+    "false_accept": 0.4433,
+    "mean_ub": 0.01778
+   },
+   "deff_plus02": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.2967,
+    "mean_ub": 0.02287
+   },
+   "deff_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.02574
+   },
+   "deff_icc_ub": {
+    "coverage": 0.6667,
+    "cov_lo": 0.6133,
+    "cov_hi": 0.72,
+    "false_accept": 0.4333,
+    "mean_ub": 0.019
+   },
+   "bayes_bb": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.02071
+   },
+   "cluster_boot": {
+    "coverage": 0.7467,
+    "cov_lo": 0.6975,
+    "cov_hi": 0.7959,
+    "false_accept": 0.2533,
+    "mean_ub": 28721.52908
+   }
+  },
+  "held_mu01_rho05_C100": {
+   "iid_cp": {
+    "coverage": 0.6733,
+    "cov_lo": 0.6203,
+    "cov_hi": 0.7264,
+    "false_accept": 0.3267,
+    "mean_ub": 0.01614
+   },
+   "deff_point": {
+    "coverage": 0.79,
+    "cov_lo": 0.7439,
+    "cov_hi": 0.8361,
+    "false_accept": 0.21,
+    "mean_ub": 0.02801
+   },
+   "deff_plus02": {
+    "coverage": 0.89,
+    "cov_lo": 0.8546,
+    "cov_hi": 0.9254,
+    "false_accept": 0.11,
+    "mean_ub": 0.03338
+   },
+   "deff_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.03376
+   },
+   "deff_icc_ub": {
+    "coverage": 0.8033,
+    "cov_lo": 0.7584,
+    "cov_hi": 0.8483,
+    "false_accept": 0.1967,
+    "mean_ub": 0.03084
+   },
+   "bayes_bb": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.02819
+   },
+   "cluster_boot": {
+    "coverage": 0.92,
+    "cov_lo": 0.8893,
+    "cov_hi": 0.9507,
+    "false_accept": 0.08,
+    "mean_ub": 24878.58521
+   }
+  },
+  "held_mu01_rho03_C50_small": {
+   "iid_cp": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.0363
+   },
+   "deff_point": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.04249
+   },
+   "deff_plus02": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.05005
+   },
+   "deff_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.05751
+   },
+   "deff_icc_ub": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.04526
+   },
+   "bayes_bb": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.03977
+   },
+   "cluster_boot": {
+    "coverage": 0.69,
+    "cov_lo": 0.6377,
+    "cov_hi": 0.7423,
+    "false_accept": 0.31,
+    "mean_ub": 119866.83912
+   }
+  },
+  "held_mu02_rho05_C100": {
+   "iid_cp": {
+    "coverage": 0.7467,
+    "cov_lo": 0.6975,
+    "cov_hi": 0.7959,
+    "false_accept": 0.07,
+    "mean_ub": 0.03013
+   },
+   "deff_point": {
+    "coverage": 0.9,
+    "cov_lo": 0.8661,
+    "cov_hi": 0.9339,
+    "false_accept": 0.0367,
+    "mean_ub": 0.04659
+   },
+   "deff_plus02": {
+    "coverage": 0.9433,
+    "cov_lo": 0.9172,
+    "cov_hi": 0.9695,
+    "false_accept": 0.0067,
+    "mean_ub": 0.05262
+   },
+   "deff_floor": {
+    "coverage": 0.9767,
+    "cov_lo": 0.9596,
+    "cov_hi": 0.9937,
+    "false_accept": 0.0,
+    "mean_ub": 0.05012
+   },
+   "deff_icc_ub": {
+    "coverage": 0.92,
+    "cov_lo": 0.8893,
+    "cov_hi": 0.9507,
+    "false_accept": 0.0267,
+    "mean_ub": 0.05091
+   },
+   "bayes_bb": {
+    "coverage": 0.94,
+    "cov_lo": 0.9131,
+    "cov_hi": 0.9669,
+    "false_accept": 0.0,
+    "mean_ub": 0.04169
+   },
+   "cluster_boot": {
+    "coverage": 0.9933,
+    "cov_lo": 0.9841,
+    "cov_hi": 1.0,
+    "false_accept": 0.0033,
+    "mean_ub": 6640.86109
+   }
+  }
+ }
+}
