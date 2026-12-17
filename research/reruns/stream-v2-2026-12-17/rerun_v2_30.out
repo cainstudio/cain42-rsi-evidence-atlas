@@ -1,0 +1,3 @@
+STREAM_V2_FULL_M3 - HUMAN_M3 mean 0.1500 ci_t [0.1307, 0.1693] ops ratio 0.6728
+STREAM_V2_FULL_M3 - STREAM_V2_NO_INVENTION mean 0.0967 ci_t [0.0852, 0.1082] ops ratio 1.0028
+rows 90 mismatches 0 FP 0

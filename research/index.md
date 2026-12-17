@@ -1,89 +1,85 @@
 # CAIN-42 — research index
 
-**Central navigation for the CAIN-42 research program · FIRME AI CORPORATION**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED**
 
-| AGI | RSI | Second-order RSI | LEVEL E | Independent scientific replication of RSI |
-|:---:|:---:|:---:|:---:|:---:|
-| **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **NOT ESTABLISHED** | **NOT OBTAINED** |
+External verification so far: Amanda (signed, paid offline review, 165 checks across 100 repositories) · Darla Brown (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; independence self-declared). Every other study here is an internal study.
 
-Status legend used across this index:
+Start here: [INDEPENDENT_RESEARCHER_START_HERE.md](../INDEPENDENT_RESEARCHER_START_HERE.md) · [RSI_EVIDENCE_DASHBOARD.md](../RSI_EVIDENCE_DASHBOARD.md) · [master register](RSI_EVIDENCE_REGISTER.md) · [corrections](../SCIENTIFIC_CORRECTIONS.md)
 
-- **PROPOSED** — a hypothesis or design is written down.
-- **IMPLEMENTED** — code exists and runs.
-- **TESTED** — a controlled run produced a result.
-- **REPRODUCED** — the result was re-derived internally from raw artifacts.
-- **INDEPENDENTLY VERIFIED** — a second, separately written internal codebase reaches the same result. Here this means separate code paths written by different Claude Code sessions on the same server, not independent teams.
-- **EXTERNALLY REPLICATED** — an outside party reproduced it. Not claimed for any RSI result here. Outside checks of other parts of CAIN-42: Darla Brown (signed KSR-81R engine reproduction) and Amanda (signed, paid offline review).
-
-A claim is only labeled with a status its underlying evidence supports. If a result was produced by a
-concurrent session, that provenance is stated; authorship is not reassigned.
+The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER.md#classification-scale). "Independently verified" here means a separately written code path inside the project, never an outside team.
 
 ---
 
-## Latest verified findings
+## By scientific category
 
-- **KSR-146 R7 "+0.2 ICC margin" does NOT generalize** (INDEPENDENTLY VERIFIED: three separately written engines, all internal). At
-  μ=0.01, 100 clusters, coverage is 0.920 at ICC 0.5 and 0.876 at ICC 0.6, below the 0.95 bar. See [KSR-147](KSR-147/).
-- **The permutation/cluster-t safeguard adds no measurable coverage** (INDEPENDENTLY VERIFIED).
-- **The conservative ICC floor 0.5 is valid only up to ρ=0.5 and has zero gate power** (INDEPENDENTLY
-  VERIFIED, internal). Its intervals are about 3× wider.
-- **SELFMOD-1 negative result preserved:** +0.025, p=0.44; human HAND (0.20) beat SELF_MOD (0.1667).
-  First-order self-improvement NOT ESTABLISHED.
+### First-order improvement
 
-## Current research status
+| Study | Status | Result | Protocol / code | Raw data | Verifier / re-run |
+|---|---|---|---|---|---|
+| Stream V2 | EXECUTED · REPRODUCED (re-run) · PARTIALLY SUPPORTED | +0.1500 at 0.6728× ops | [stream_v2.py](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0/src/cain_hda2_rsi) | [CAIN_COMPUTE_MATCHED_COMPARISONS.json](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_COMPUTE_MATCHED_COMPARISONS.json) | [offline verifier](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_REPRODUCTION_PACKAGE) · [re-run 17 Dec](reruns/stream-v2-2026-12-17/) |
+| HDA-1 | EXECUTED · NOT ESTABLISHED as RSI | +0.0783 at 1.84× ops; +0.0317 at MULT=3 | [preregistration](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0/artifacts/hda) · [frozen code](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0/cain) | [HDA1_FORENSIC_AUDIT_AND_FRESH20.json](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/HDA1_FORENSIC_AUDIT_AND_FRESH20.json) | offline verifier 17/17 |
+| Primitive invention | EXECUTED | +0.0967 ablation | [primitive_inventor.py](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_AUTONOMOUS_PRIMITIVE_INVENTOR) | [CAIN_PRIMITIVE_VALIDATION_RESULTS.json](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_PRIMITIVE_VALIDATION_RESULTS.json) | re-run 17 Dec |
+| SELFMOD-1 | EXECUTED · NOT ESTABLISHED | +0.025, p = 0.44 | [Genesis ∞ selfmod/](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/7e6d7ee/selfmod) | [SELFMOD-1-RAW](SELFMOD-1-RAW/) (2,880 rows) | KSR-146 clean-room verifier: PASS |
+| GENESIS-INF-1 | DISPROVEN | shuffled prior = learned prior | [Genesis ∞ inf1/](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/c347053b46a3e3484c6eb9a745407fa8a7bf46f5/inf1) | same | three scoring paths |
 
-| Research dimension | Current status |
-|---|---|
-| First-order self-improvement | NOT ESTABLISHED by SELFMOD-1 |
-| Second-order RSI | NOT ESTABLISHED |
-| R6 statistical method | DISPROVEN |
-| KSR-146 R7 calibration | NOT VALIDATED FOR GENERAL USE |
-| R7 independent generalization | FAILED UNDER TESTED CONDITIONS |
-| Conservative ICC floor | PROMISING, POWER COST DISCLOSED |
-| Improvement mechanisms A–J | DESIGNED, NOT EXPERIMENTALLY VALIDATED |
-| Independent scientific replication of RSI | NOT OBTAINED (outside checks so far: Darla Brown, signed KSR-81R engine reproduction; Amanda, signed paid offline review) |
-| AGI | NOT ESTABLISHED |
-| LEVEL E | NOT ESTABLISHED |
+### Second-order improvement (improving the improver)
 
-## Statistical methodology
+| Study | Status | Result | Source |
+|---|---|---|---|
+| KSR-81R | Engine REPRODUCED externally · second-order claim SUPERSEDED → NOT ESTABLISHED | +0.0433 at equal compute, below 0.05 | [correction](https://github.com/cainstudio/cain42-ksr81r-evidence/blob/master/CORRECTION_2026-12-15.md) · [reproduction](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown) |
+| RSI-SO-1 | EXECUTED · NOT ESTABLISHED | +0.0200 (CI −0.0248 to +0.0648) v first order | [results](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_SECOND_ORDER_RSI_RESULTS.json) · [preregistration](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_SECOND_ORDER_RSI_PREREGISTRATION.md) |
+| IMPROVER-1 | PARTIALLY SUPPORTED | +4.36; not shown to be self-caused | [repo e3a298f](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d526) · [card](../EXPERIMENTS/IMPROVER-1.md) |
+| ITI-1, IMPROVER-2 | PROPOSED (no result) | — | [Genesis ∞](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) · [card](../EXPERIMENTS/ITI-1.md) |
 
-- [KSR-147: R7 independent generalization disclosure](KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md)
-- [KSR-147: statistical limitations](KSR-147/KSR147_STATISTICAL_LIMITATIONS.md)
-- [KSR-147: reproducibility](KSR-147/KSR147_REPRODUCIBILITY.md)
-- [Correction register](../SCIENTIFIC_CORRECTIONS.md)
+### Statistical methodology and reliability
 
-## Experiments
+| Study | Status | Content |
+|---|---|---|
+| [KSR-144](KSR-144/) | PROPOSED (design) | preregistration draft, control matrix, power analysis, reliability protocol; i.i.d. bound shown anti-conservative |
+| [KSR-145](KSR-145/) | EXECUTED | R6 calibration (DISPROVEN), SELFMOD-1 scoring validation, decision register |
+| [KSR-146](KSR-146/) | SUPERSEDED | R7 +0.2 ICC margin, scorer and random-state corrections, clean-room verifier |
+| [KSR-147](KSR-147/) | EXECUTED · INDEPENDENTLY VERIFIED (internal) | R7 does not generalize (0.920 at ρ = 0.5); ICC floor 0.5 valid only to ρ = 0.5 with zero power; the safeguard adds nothing |
+| KSR-148 | publication step | this PR series; [integrity audit](../KSR147_PUBLICATION_INTEGRITY_AUDIT.md) |
 
-- **SELFMOD-1** (first-order self-modification): NOT ESTABLISHED. See [scoring validation](KSR-145/SELFMOD1_SCORING_VALIDATION.md), [raw rows + rerun command](SELFMOD-1-RAW/), [clean-room verifier](KSR-146/KSR146_CLEAN_ROOM_VERIFIER/verify.py) and [KSR-147 baseline
-  verification](KSR-147/KSR147_BASELINE_VERIFICATION.md). The protected fresh-input re-check has not been run.
-- **Second-order RSI:** no controlled result yet; mechanisms A–J are DESIGNED, not validated.
+### Verification, reproduction and audits
 
-## Failed and negative findings (preserved)
+- [Master evidence register](RSI_EVIDENCE_REGISTER.md) (R-14 lists every verifier package and its status)
+- [Re-runs performed for this release](reruns/)
+- [Scientist reproduction guide](../SCIENTIST_REPRODUCTION_GUIDE.md) · [Independent researcher start page](../INDEPENDENT_RESEARCHER_START_HERE.md)
+- [External validation audit](../EXTERNAL_VALIDATION/AUDIT_REPORT.md) · [Second reading](../SECOND_READING.md) · [Evaluator independence](../EVALUATOR_INDEPENDENCE.md)
+- [Compute accounting](../COMPUTE_ACCOUNTING.md) · [Causal attribution](../CAUSAL_ATTRIBUTION.md)
 
-- R6 deff-CP under-coverage (DISPROVEN).
-- KSR-146 +0.2 ICC margin (dev-overfit, NOT GENERALIZED).
-- SELFMOD-1 null (HAND > SELF_MOD; machinery plateau 2→5→6→6).
-- Reproducibility defect in `r6_methods.py` (unseeded RNG).
+### Corrections, failures and disclosures
 
-## Reproducibility and independent verification
+- [SCIENTIFIC_CORRECTIONS.md](../SCIENTIFIC_CORRECTIONS.md): every correction, superseded additively
+- [FAILED_AND_INCONCLUSIVE_RESULTS.md](../FAILED_AND_INCONCLUSIVE_RESULTS.md) · [FAILURES/](../FAILURES/)
+- [HDA-1 public research disclosure](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/blob/b18e5baa00d6ee5801e593961784df5dc4a246b0/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_PUBLIC_RESEARCH_DISCLOSURE.md)
+- [LIMITATIONS.md](../LIMITATIONS.md) · [SCIENTIFIC_LIMITATIONS.md](../SCIENTIFIC_LIMITATIONS.md)
 
-- [KSR-147 evidence + scripts](KSR-147/)
-- [SELFMOD-1 raw rows](SELFMOD-1-RAW/): rerun the scoring with `python3 -I KSR-146/KSR146_CLEAN_ROOM_VERIFIER/verify.py SELFMOD-1-RAW/heldout.jsonl SELFMOD-1-RAW/arms_meta.json SELFMOD-1-RAW/seeds.txt` (from `research/`).
-- Clean-room instructions in [KSR-147 reproducibility](KSR-147/KSR147_REPRODUCIBILITY.md).
+### Architecture
 
-## Research history
+- [RSI mechanism taxonomy](../RSI_MECHANISM_TAXONOMY.md) · [Supporting mechanisms](../SUPPORTING_MECHANISMS.md) · [Generations and lineage](../GENERATIONS_AND_LINEAGE.md)
+- [How this atlas is built and updated](../UPDATE_PROCESS.md)
 
-- **[KSR-144](KSR-144/)** — preregistration design (draft, never frozen; synthetic power simulations only); identified R6 estimator risk. [Publication note](KSR-144/PUBLICATION_NOTE.md).
-- **[KSR-145](KSR-145/)** — baseline + SELFMOD-1 scoring + R6 disproof + decision register. [Publication note](KSR-145/PUBLICATION_NOTE.md).
-- **[KSR-146](KSR-146/)** — reconstruction, clean-room verifier, R7 calibration (later disproven), scorer/random-state corrections, mechanism designs. [Publication note](KSR-146/PUBLICATION_NOTE.md).
-- **KSR-147** — independent verification of R7; generalization failure established.
+---
+
+## Chronological
+
+| Date (2026) | Item | Status |
+|---|---|---|
+| 7–8 Dec | Amanda's signed offline review | external review |
+| 11 Dec | HDA-1, Stream V2, primitive inventor, RSI-SO-1 | see above |
+| 15 Dec | KSR-81R correction; Darla Brown's engine reproduction; HDA-1 timestamp packaging fix | — |
+| 17 Dec | HDA-1 frozen files restored, verifier 17/17 (`b18e5ba`) | — |
+| 17 Dec | IMPROVER-1 final, GENESIS-INF-1 final, atlas v1.0–v1.2.1 | — |
+| 17 Dec | KSR-144 → KSR-147 statistical line; SELFMOD-1 scored | see above |
+| 17 Dec | KSR-148 publication (PR #1) and this evidence presentation (PR #2), including the Stream V2 re-run | PR #1 merged (`f0f6c54`); PR #2 is this release |
 
 ## Open scientific questions
 
-1. Can any estimator be both valid (≥0.95 coverage) and adequately powered in the clustered rare-failure
-   regime at feasible cluster counts?
-2. Does cluster-count escalation (C ≥ 500) restore the reliability gate, and at what cost?
-3. Is the ANOVA ICC downward bias removable with a better (shrinkage / UCB / Bayesian) ICC estimator?
-4. Do the improvement mechanisms A–J produce causal, transferable, persistent second-order gains?
+1. Can any estimator be both valid (≥ 0.95 coverage) and adequately powered in the clustered rare-failure regime at feasible cluster counts?
+2. Does a better improver make a better improver again, beyond equal-compute controls (ITI-1, IMPROVER-2)?
+3. Do Stream V2's gains survive on task families it was not developed on?
+4. Will an unaffiliated researcher re-implement an RSI experiment and report the result?
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED.** External verification: Darla Brown (signed reproduction of the frozen KSR-81R engine, 14/14) and Amanda (signed, paid offline review, 165 checks across 100 repositories).
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED**

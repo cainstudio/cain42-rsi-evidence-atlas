@@ -1,33 +1,101 @@
-# CAIN-42
+# CAIN-42 — RSI evidence atlas
 
-## RECURSIVE SELF-IMPROVEMENT EVIDENCE ATLAS
+**CAIN-42** (FIRME AI CORPORATION) is a research program on recursive self-improvement (RSI) in program search. It asks two questions. Can a search system find better solvers than a human design, at counted compute? Can it improve the procedure that does the improving? This repository is the program's evidence hub. Every claim is linked to its code, raw data, controls, commit and limitations, and every failure is kept.
 
-A comprehensive, source-linked, reproducible record of CAIN-42's recursive self-improvement research.
+| AGI | RSI | Second-order RSI | Level E | Independent scientific replication of RSI |
+|:---:|:---:|:---:|:---:|:---:|
+| **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **NOT ESTABLISHED** | **NOT OBTAINED** |
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+**External verification:** **Amanda** (signed, paid offline review: 165 checks across 100 repositories; a review, not a re-run) · **Darla Brown** (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; independence self-declared; [Zenodo](https://doi.org/10.5281/zenodo.25246277)). Every other result below is an internal study.
 
-## 📌 LATEST RESEARCH: KSR-147 (17 December 2026) — statistical correction
+**Start here →** [Independent researcher guide](INDEPENDENT_RESEARCHER_START_HERE.md) · [RSI evidence dashboard](RSI_EVIDENCE_DASHBOARD.md) · [Master evidence register](research/RSI_EVIDENCE_REGISTER.md) · [Research index](research/index.md) · [Corrections](SCIENTIFIC_CORRECTIONS.md)
 
-The KSR-146 R7 reliability-gate method (design-effect-adjusted Clopper–Pearson with a **+0.2 ICC margin**) has been **independently verified NOT to generalize**. Three independent engines converge: at ICC 0.5 coverage falls to **0.920**, at ICC 0.6 to **0.876** (required: 0.95). The permutation/cluster-t safeguard adds **no measurable coverage**. The conservative ICC floor 0.5 is valid only up to ICC 0.5 and has **zero gate power** (intervals ≈3× wider). Cluster escalation only rescued the tested method at ≈500 clusters.
+> CAIN-42 does not ask researchers to believe its claims. It gives them the evidence, controls, source code, limitations and reproduction steps they need to evaluate those claims independently.
 
-| Research dimension | Current status |
-|---|---|
-| First-order self-improvement | NOT ESTABLISHED by SELFMOD-1 |
-| Second-order RSI | NOT ESTABLISHED |
-| R6 estimator | DISPROVEN |
-| KSR-146 R7 calibration | NOT VALIDATED FOR GENERAL USE |
-| KSR-147 reliability generalization | FAILED UNDER TESTED CONDITIONS |
-| Conservative ICC floor | PROMISING, POWER COST DISCLOSED |
-| Improvement mechanisms A–J | DESIGNED, NOT EXPERIMENTALLY VALIDATED |
-| Independent scientific replication of RSI | NOT OBTAINED (outside checks so far: Darla Brown, signed KSR-81R engine reproduction; Amanda, signed paid offline review) |
-| AGI | NOT ESTABLISHED |
-| LEVEL E | NOT ESTABLISHED |
+## Status at a glance (17 December 2026)
 
-→ Also published 17 Dec: **[KSR-144](research/KSR-144/)** (design) · **[KSR-145](research/KSR-145/)** (SELFMOD-1 scoring: NOT ESTABLISHED) · **[KSR-146](research/KSR-146/)** (clean-room verifier; R7, later disproven) · **[SELFMOD-1 raw rows](research/SELFMOD-1-RAW/)** (rerun the scoring yourself)
+| Question | Answer | Evidence |
+|---|---|---|
+| First-order improvement (better solver or search at counted compute) | **Partially supported**: new seeds, same task families | Stream V2, [R-03](research/RSI_EVIDENCE_REGISTER.md#r-03--stream-v2-adaptive-discovery-stream-v-human-design) |
+| A better improver | **Partially supported**: not shown to be self-caused | IMPROVER-1, [R-05](research/RSI_EVIDENCE_REGISTER.md#r-05--improver-1-evolved-improver-v-original-improver) |
+| Improver that improves its own improvement process (second order) | **Not established** | RSI-SO-1, KSR-81R, [R-04](research/RSI_EVIDENCE_REGISTER.md#r-04--rsi-so-1-preregistered-second-order-test-inside-the-hda-1-package) |
+| Self-modification as the cause | **Not established** | SELFMOD-1, [R-07](research/RSI_EVIDENCE_REGISTER.md#r-07--selfmod-1-improver-rewrites-its-own-search-code) |
+| Multi-generation compounding | **Not established** | RSI-SO-1 generation steps not significant |
+| Valid reliability gate for a confirmatory study | **Not solved** | KSR-147, [R-12](research/RSI_EVIDENCE_REGISTER.md#r-12--ksr-147-independent-generalization-test-of-r7) |
 
-→ **[KSR-147 evidence](research/KSR-147/)** · [generalization disclosure](research/KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [correction register](SCIENTIFIC_CORRECTIONS.md) · [research index](research/index.md)
+## 📌 LATEST RESEARCH: KSR-147 / KSR-148 (17 December 2026): statistical verification and correction
 
-Outside verification so far: **Darla Brown** made a signed reproduction of the frozen KSR-81R engine (14 of 14 main checks; this reproduces the engine, and KSR-81R's own second-order claim failed). **Amanda** made a signed, paid offline review (165 checks across 100 repositories); that is a review, not a re-run. **No independent scientific replication of any RSI result exists yet.** Every RSI result below is an internal study.
+**This is a research-integrity and method-validation milestone. It is not evidence of RSI.**
+
+A confirmatory second-order study needs a reliability gate: an upper bound on the false-positive rate that stays valid when errors cluster within tasks. KSR-146 proposed "R7": design-effect-adjusted Clopper–Pearson with a fixed **+0.2 ICC margin**, plus a permutation/cluster-t safeguard. KSR-147 tested R7 outside its calibration grid (ρ ≤ 0.3).
+
+- **The +0.2 margin does not generalize.** Coverage falls to **0.920** at ρ = 0.5 (μ = 0.01, C = 100) and to **0.876** at ρ = 0.6. The bar is 0.95. It reaches 0.95 only at about **500 clusters**, an order of magnitude beyond the design.
+- **The safeguard adds nothing measurable.** The full R7 gate gives 0.9205 in the same cell.
+- **The ICC floor 0.5 is valid only up to ρ = 0.5** (minimum coverage 0.961). Its intervals are **about 3× wider**, its gate power is **0.000**, and it also fails at ρ = 0.6 (0.928–0.945).
+- **R6 (point-ICC) is disproven:** 0.8195 in the same cell.
+- **Verification:** three separately written code paths agree. All of them are by Claude sessions, so they are internal, not independent teams. A re-run on 17 Dec 2026 reproduced all three outputs byte for byte.
+- **Consequence:** the R7 method must not be used for confirmatory claims. No confirmatory second-order study can be preregistered until a valid, powered gate exists. SELFMOD-1 stays **not established**.
+- **Corrections are additive:** see [C-1 to C-8](SCIENTIFIC_CORRECTIONS.md), including two old checksum mismatches that are disclosed rather than rewritten.
+
+→ [KSR-147 evidence](research/KSR-147/) · [generalization disclosure](research/KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [KSR-144](research/KSR-144/) · [KSR-145](research/KSR-145/) · [KSR-146](research/KSR-146/) · [integrity audit](KSR147_PUBLICATION_INTEGRITY_AUDIT.md)
+
+## 🔬 LATEST EXPERIMENTAL RSI RESULTS: HDA-1 and Stream V2
+
+These results are on constructed KSR-81R Micro-IR task worlds. They are **first-order**: a better search procedure, not a system that improved its own improver. Source: [cain42-hda1-stream-v2-rsi-evidence @ b18e5ba](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence/tree/b18e5baa00d6ee5801e593961784df5dc4a246b0).
+
+| Experiment | Condition and controls | n | Result (95% CI) | Compute (full-ledger ops) | Status |
+|---|---|---:|---|---|---|
+| **Stream V2** v human design | `STREAM_V2_FULL_M3` v `HUMAN_M3`; 10 other arms incl. 4× human budget | 30 untouched seeds | **+0.1500** (+0.1307 to +0.1693), 30 wins / 0 losses, 0 FP | **0.6728×** the human's | **Re-executed: 90/90 rows identical** ([re-run](research/reruns/stream-v2-2026-12-17/)) |
+| Stream V2 invention ablation | `FULL` v `NO_INVENTION` | 30 | **+0.0967** (+0.0852 to +0.1082) | 1.0028× | re-executed |
+| HDA-1 AI-designed v human, MULT=6 | 20 fresh seeds (plus 60 in the frozen run) | 20 | **+0.0783** (+0.0606 to +0.0961) | **1.84×**: less efficient than the human design | verifier 17/17 |
+| HDA-1, MULT=3 | same | 20 | **+0.0317** (+0.0093 to +0.0540), **below the +0.05 bar** | 1.34× | verifier 17/17 |
+| Human design at 4× budget | `HUMAN_M12_4X` v `HUMAN` | 20 | **+0.0000**: the human design is stream-exhausted | 4× | — |
+| RSI-SO-1 second order v first order | preregistered, 7 control arms | 20 | **+0.0200** (−0.0248 to +0.0648): **no effect** | 1.0856× | **NOT ESTABLISHED** |
+| RSI-SO-1 cold start (`P_final` v `P0`) | within the second-order arm | 20 | +0.0778 (+0.0216 to +0.1340); **not a transfer test** | — | weak |
+| RSI-SO-1 transfer v frozen M0 | equal compute | 20 | **−0.1100** (−0.1686 to −0.0514): worse | 1.31× | negative |
+
+Shapley attribution over the human design's components credits fail-fast screening (**+0.1063**) and the diagnostic prior (+0.0396); two components are inert (0.0000). Primitive invention found three missing building blocks and unlocked the three tasks no arm had solved before. **What this does not show:** gains on new task families, second-order improvement, compounding, or any result outside the organisation's own benchmarks.
+
+## Reproduce in three commands
+
+```bash
+git clone https://github.com/cainstudio/cain42-rsi-evidence-atlas.git && cd cain42-rsi-evidence-atlas
+python3 -I tools/check_atlas.py                                   # atlas integrity
+git clone https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence.git ../hda && \
+  python3 -I ../hda/CAIN42_HDA1_RSI_MISSION_2026-12-11/CAIN_REPRODUCTION_PACKAGE/verify_mission_offline.py \
+  ../hda/CAIN42_HDA1_RSI_MISSION_2026-12-11 ../hda                 # expects 17/17
+```
+
+For full re-runs, see [INDEPENDENT_RESEARCHER_START_HERE.md](INDEPENDENT_RESEARCHER_START_HERE.md) §8.
+
+## Architecture of the evidence
+
+```
+experiment repositories (code, frozen plans, raw rows, offline verifiers)
+        │  commit-pinned links
+        ▼
+this atlas ── COMPLETE_EVIDENCE_INDEX.json (757 claims, 7 classes) ── tools/make_atlas.py → DASHBOARD.md
+        ├── research/RSI_EVIDENCE_REGISTER.md   headline results, every field
+        ├── research/KSR-144 … KSR-147/         statistical line, with scripts and hashes
+        ├── research/reruns/                    re-executions done for a release
+        ├── EXPERIMENTS/                        one card per hand-audited claim
+        └── SHA256SUMS.txt + tools/check_atlas.py (CI workflow in ci/, to be enabled)
+```
+
+## Known limitations
+
+All benchmarks are constructed by the same organisation. Second-order tests are null or untested. Stream V2 was developed and scored on the same task families. Its human baseline is capped. The R7 reliability gate is unsolved. The frozen HDA-1 verifier is not published. Every verification except Amanda's review and Darla Brown's KSR-81R reproduction is internal. Full list: [RSI_EVIDENCE_DASHBOARD.md §6](RSI_EVIDENCE_DASHBOARD.md#6-scientific-limitations-and-open-blockers).
+
+## Roadmap (in priority order)
+
+1. A valid, powered reliability gate (cluster escalation or a better ICC estimator), with an outside methods review.
+2. ITI-1 and IMPROVER-2: matched tests of whether a self-improved improver makes better improvers, at equal compute, on a sealed set.
+3. Stream V2 on task families it was not developed on.
+4. An unaffiliated re-implementation of one RSI experiment.
+
+---
+
+## Census of all RSI claims
 
 Built 17 December 2026 by Claude sessions working for FIRME AI (registry and pages: session b08152; repository scan: session cbace5). Every number in the dashboard is computed from [`COMPLETE_EVIDENCE_INDEX.json`](COMPLETE_EVIDENCE_INDEX.json) by [`tools/make_atlas.py`](tools/make_atlas.py).
 

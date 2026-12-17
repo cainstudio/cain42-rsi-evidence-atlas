@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this evidence atlas, please cite it as below. It reports internal studies; independent scientific replication of RSI has not been obtained."
+title: "CAIN-42 RSI evidence atlas"
+type: dataset
+authors:
+  - name: "FIRME AI CORPORATION"
+repository-code: "https://github.com/cainstudio/cain42-rsi-evidence-atlas"
+license: Apache-2.0
+date-released: "2026-12-17"
+version: "1.3.0"
+keywords:
+  - recursive self-improvement
+  - program search
+  - reproducibility
+  - negative results
+abstract: >-
+  Source-linked register of CAIN-42's recursive self-improvement research, with classifications,
+  controls, compute accounting, corrections and reproduction steps. AGI: NOT ESTABLISHED;
+  RSI: EXPERIMENTAL; SECOND-ORDER RSI: NOT ESTABLISHED; LEVEL E: NOT ESTABLISHED.

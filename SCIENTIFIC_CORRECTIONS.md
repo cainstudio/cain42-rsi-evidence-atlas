@@ -1,6 +1,8 @@
 # CAIN-42 — public research correction register
 
 **DRAFT — NOT APPROVED — NOT PREREGISTERED — NOT EXECUTED**
+
+> **Clarification, 17 Dec 2026 (C-10):** the label above refers to the *confirmatory second-order study*. That study is still a draft, not approved, not preregistered and not run. The simulations and re-checks that support corrections C-1 to C-6 **were** run, and their scripts and outputs are published. The same label appears in the KSR-147 files, which are hash-locked, so they are left unchanged.
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
 This register records the complete correction trail across the KSR-144 → KSR-147 statistical-design line.
@@ -88,6 +90,27 @@ here. Each entry states the original claim, the new evidence, and where to repro
 - **Remaining uncertainty:** none.
 
 ---
+
+## C-7 — HDA-1/Stream V2 re-run path (17 Dec 2026)
+
+- **Original claim:** the HDA-1 package's `reproduce.sh` gives "full re-execution commands" (`cain/hda2_rsi/*.py`), and step 1 runs `cain/hda/verify_hda1_offline.py`.
+- **New evidence:** the re-run code is published at `src/cain_hda2_rsi/`, not at `cain/hda2_rsi/`. Its hashes match `ENVIRONMENT.json`. `verify_hda1_offline.py` is not in the package. After copying the code to `cain/hda2_rsi/`, Stream V2 was re-executed: 3 arms × 30 confirmatory seeds, with all 90 rows identical to the published raw rows.
+- **Affected artifacts:** `CAIN_REPRODUCTION_PACKAGE/reproduce.sh` (left unchanged; it is listed in the package's SHA256SUMS).
+- **Reproduce:** [`research/reruns/stream-v2-2026-12-17/`](research/reruns/stream-v2-2026-12-17/); steps in `INDEPENDENT_RESEARCHER_START_HERE.md` §8.
+- **Consequence:** Stream V2 moves from "statistics re-derived" to **REPRODUCED (internal re-execution)**. Its scientific class does not change: first order, same task families.
+- **Remaining uncertainty:** the HDA-1 frozen confirmation and the RSI-SO-1 arms were not re-executed.
+
+## C-8 — KSR-81R second-order claim (recorded here for completeness; corrected 15 Dec 2026)
+
+- **Original claim:** KSR-81R showed a second-order gain at equal compute.
+- **New evidence:** the control arms reset their library every generation. With the library kept (KSR-143R, 40 fresh seeds, 1.001× compute), the recursive arm led by +0.0433 (95% CI +0.0208 to +0.0659), below the study's 0.05 bar.
+- **Source:** [cain42-ksr81r-evidence `CORRECTION_2026-12-15.md`](https://github.com/cainstudio/cain42-ksr81r-evidence/blob/master/CORRECTION_2026-12-15.md).
+- **Consequence:** Darla Brown's signed reproduction confirms the KSR-81R **engine**. Its corrected results show **no second-order gain at equal compute**.
+
+## C-9 — Stale atlas card and zero counters (17 Dec 2026)
+
+- `EXPERIMENTS/SELFMOD-1.md` (class 7, "not run") predates the SELFMOD-1 scoring. It is left unchanged. The master register row R-07 (EXECUTED, NOT ESTABLISHED) supersedes it.
+- PR #1 printed a bare zero counter for external replication in `README.md` and `research/index.md`. That fails this atlas's own check (`tools/check_atlas.py` rule 5), and it leaves out the two signed outside records. It was replaced by "Independent scientific replication of RSI: not obtained", together with the Amanda and Darla Brown credits. One copy of the old wording remains, in `research/KSR-147/KSR147_REPRODUCIBILITY.md` line 50. That file is hash-locked by the KSR-147 `SHA256SUMS.txt`, so it is left unchanged, and this note supersedes it.
 
 ## Status of the reliability gate (net)
 
