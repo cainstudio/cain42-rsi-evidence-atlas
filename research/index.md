@@ -33,6 +33,9 @@ The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER
 
 ### Statistical methodology and reliability
 
+- [KSR-147 disclosure](KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [KSR-150 estimator benchmark](KSR-150/KSR150_ESTIMATOR_COMPARISON.md) — five estimator families; no candidate both valid and powered at C≈100; escalation to C≈1000–2000 required.
+- [Correction register](../SCIENTIFIC_CORRECTIONS.md)
+
 | Study | Status | Content |
 |---|---|---|
 | [KSR-144](KSR-144/) | PROPOSED (design) | preregistration draft, control matrix, power analysis, reliability protocol; i.i.d. bound shown anti-conservative |
@@ -40,6 +43,7 @@ The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER
 | [KSR-146](KSR-146/) | SUPERSEDED | R7 +0.2 ICC margin, scorer and random-state corrections, clean-room verifier |
 | [KSR-147](KSR-147/) | EXECUTED · INDEPENDENTLY VERIFIED (internal) | R7 does not generalize (0.920 at ρ = 0.5); ICC floor 0.5 valid only to ρ = 0.5 with zero power; the safeguard adds nothing |
 | KSR-148 | publication step | this PR series; [integrity audit](../KSR147_PUBLICATION_INTEGRITY_AUDIT.md) |
+| [KSR-150](KSR-150/) | EXECUTED (non-confirmatory) | five estimator families benchmarked adversarially; finding: failure is informational (cluster count binding) — C ≈ 1000–2000 required for a powered gate |
 
 ### Verification, reproduction and audits
 
@@ -74,6 +78,7 @@ The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER
 | 17 Dec | IMPROVER-1 final, GENESIS-INF-1 final, atlas v1.0–v1.2.1 | — |
 | 17 Dec | KSR-144 → KSR-147 statistical line; SELFMOD-1 scored | see above |
 | 17 Dec | KSR-148 publication (PR #1) and this evidence presentation (PR #2), including the Stream V2 re-run | PR #1 merged (`f0f6c54`); PR #2 is this release |
+| 17 Dec | KSR-150 reliability-estimator reconstruction | five families benchmarked; no valid+powered estimator at C≈100; escalation C≈1000–2000 |
 
 ## Open scientific questions
 

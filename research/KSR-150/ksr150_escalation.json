@@ -1,0 +1,91 @@
+{
+ "bayes_prior": {
+  "mu=0.01_rho=0.3_C=100_jeffreys": {
+   "coverage": 0.712,
+   "false_accept": 0.288,
+   "power": null
+  },
+  "mu=0.01_rho=0.3_C=100_uniform": {
+   "coverage": 0.842,
+   "false_accept": 0.158,
+   "power": null
+  },
+  "mu=0.01_rho=0.3_C=100_shrink_away": {
+   "coverage": 0.834,
+   "false_accept": 0.166,
+   "power": null
+  },
+  "mu=0.01_rho=0.5_C=100_jeffreys": {
+   "coverage": 0.648,
+   "false_accept": 0.352,
+   "power": null
+  },
+  "mu=0.01_rho=0.5_C=100_uniform": {
+   "coverage": 0.756,
+   "false_accept": 0.244,
+   "power": null
+  },
+  "mu=0.01_rho=0.5_C=100_shrink_away": {
+   "coverage": 0.772,
+   "false_accept": 0.228,
+   "power": null
+  },
+  "mu=0.005_rho=0.3_C=100_jeffreys": {
+   "coverage": 0.644,
+   "false_accept": null,
+   "power": 0.636
+  },
+  "mu=0.005_rho=0.3_C=100_uniform": {
+   "coverage": 0.808,
+   "false_accept": null,
+   "power": 0.498
+  },
+  "mu=0.005_rho=0.3_C=100_shrink_away": {
+   "coverage": 0.822,
+   "false_accept": null,
+   "power": 0.492
+  }
+ },
+ "escalation": {
+  "mu=0.005_rho=0.3_C=100": {
+   "coverage": 1.0,
+   "power": 0.0
+  },
+  "mu=0.005_rho=0.3_C=200": {
+   "coverage": 1.0,
+   "power": 0.084
+  },
+  "mu=0.005_rho=0.3_C=500": {
+   "coverage": 0.992,
+   "power": 0.448
+  },
+  "mu=0.005_rho=0.3_C=1000": {
+   "coverage": 0.988,
+   "power": 0.78
+  },
+  "mu=0.005_rho=0.3_C=2000": {
+   "coverage": 0.99,
+   "power": 0.98
+  },
+  "mu=0.005_rho=0.5_C=100": {
+   "coverage": 1.0,
+   "power": 0.0
+  },
+  "mu=0.005_rho=0.5_C=200": {
+   "coverage": 1.0,
+   "power": 0.122
+  },
+  "mu=0.005_rho=0.5_C=500": {
+   "coverage": 0.972,
+   "power": 0.436
+  },
+  "mu=0.005_rho=0.5_C=1000": {
+   "coverage": 0.956,
+   "power": 0.724
+  },
+  "mu=0.005_rho=0.5_C=2000": {
+   "coverage": 0.956,
+   "power": 0.936
+  }
+ }
+}
