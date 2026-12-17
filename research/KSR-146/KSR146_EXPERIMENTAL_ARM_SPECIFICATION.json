@@ -1,0 +1,23 @@
+{
+  "schema": "cain42.ksr146.arm_spec.v1",
+  "status": "DESIGN STAGE - NOT EXECUTED",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "resource_dimensions": ["compute_ops", "meta_ops", "tool_calls", "search_operations", "eval_opportunities", "memory_access", "dev_budget", "human_intervention", "attempted_modifications"],
+  "arms": {
+    "FROZEN": {"meta_ops": 0, "human_intervention": false, "note": "baseline; S0 unchanged"},
+    "SELF_MOD": {"meta_ops": "charged", "human_intervention": false, "note": "full recursive self-mod; meta M charged and reported"},
+    "RANDOM_EDIT": {"meta_ops": "charged equal to SELF_MOD", "human_intervention": false, "note": "same edit generator, random choice; meta reported in total"},
+    "EXTRA_SEARCH": {"meta_ops": "SELF_MOD M folded as extra search budget", "human_intervention": false, "note": "equal total compute by construction"},
+    "MEMORY_ONLY": {"meta_ops": 0, "human_intervention": false, "note": "S0 + learned order prior"},
+    "HAND": {"meta_ops": 0, "human_intervention": true, "note": "human-written, disclosed, frozen before results"},
+    "BEST_STATIC": {"meta_ops": 0, "human_intervention": "exhaustive dev search (human-authored search)", "note": "must be budget-matched or relabeled non-compute-equivalent"},
+    "SHUFFLED": {"meta_ops": "charged equal to SELF_MOD", "human_intervention": false, "note": "accepted edit types, redrawn content"}
+  },
+  "parity_rules": {
+    "equal_total_compute": "every arm's compute+meta total is reported as one number; EXTRA_SEARCH/COMPUTE_MATCHED receive SELF_MOD's total meta as extra budget",
+    "equal_opportunities": "identical held-out cells (same seeds x tasks) for every arm",
+    "human_intervention": "disclosed per arm; HUMAN/HAND never scored as autonomous",
+    "dev_budget": "reported per arm; the self-mod arm's dev/meta budget is charged",
+    "residual_imbalance": "any residual imbalance is disclosed and favors the control, not the test arm"
+  }
+}

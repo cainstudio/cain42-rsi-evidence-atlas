@@ -1,0 +1,896 @@
+{
+ "arms": {
+  "SELF_MOD": {
+   "chain": [
+    [
+     [
+      "single_stage",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ]
+     ],
+     [
+      "diff_pairs",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ]
+     ]
+    ],
+    [
+     [
+      "single_stage",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last"
+      ]
+     ],
+     [
+      "diff_pairs",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ]
+     ]
+    ],
+    [
+     [
+      "single_stage",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last"
+      ]
+     ],
+     [
+      "diff_pairs",
+      "size",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ]
+     ]
+    ],
+    [
+     [
+      "single_stage",
+      "index",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last"
+      ]
+     ],
+     [
+      "diff_pairs",
+      "size",
+      "dedup",
+      1.0,
+      [
+       "const_0",
+       "first_x"
+      ],
+      [
+       "last",
+       "max_vec",
+       "min_vec",
+       "sum_vec"
+      ]
+     ]
+    ]
+   ],
+   "records": [
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last',), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": [
+      "set_head_emits",
+      0,
+      [
+       "last"
+      ]
+     ],
+     "accepted": true,
+     "parent_test_solved": 2,
+     "child_test_solved": 5,
+     "diag_solved": 2,
+     "selfmod_ops": 11917327,
+     "tested": 32,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 11406
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 22615
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30002
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    },
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last',), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='size', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": [
+      "set_order_key",
+      1,
+      "size"
+     ],
+     "accepted": true,
+     "parent_test_solved": 5,
+     "child_test_solved": 6,
+     "diag_solved": 5,
+     "selfmod_ops": 9760955,
+     "tested": 32,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 11406
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": true,
+       "status": "solved",
+       "ops": 12344
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 6275
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30002
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": true,
+       "status": "solved",
+       "ops": 9326
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": true,
+       "status": "solved",
+       "ops": 14406
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    },
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last',), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='size', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": null,
+     "accepted": false,
+     "parent_test_solved": 6,
+     "child_test_solved": 6,
+     "diag_solved": 6,
+     "selfmod_ops": 9302552,
+     "tested": 32,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 8296
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": true,
+       "status": "solved",
+       "ops": 12344
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 6275
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": true,
+       "status": "solved",
+       "ops": 9326
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": true,
+       "status": "solved",
+       "ops": 10217
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": true,
+       "status": "solved",
+       "ops": 14406
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    }
+   ],
+   "accepted_edits": [
+    [
+     "set_head_emits",
+     0,
+     [
+      "last"
+     ]
+    ],
+    [
+     "set_order_key",
+     1,
+     "size"
+    ]
+   ]
+  },
+  "RANDOM_EDIT": {
+   "records": [
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": null,
+     "accepted": false,
+     "parent_test_solved": 2,
+     "child_test_solved": 2,
+     "diag_solved": 2,
+     "selfmod_ops": 1023303,
+     "tested": 1,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 11406
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 22615
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30002
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    },
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": null,
+     "accepted": false,
+     "parent_test_solved": 2,
+     "child_test_solved": 2,
+     "diag_solved": 2,
+     "selfmod_ops": 1069743,
+     "tested": 1,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 11406
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 22615
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30002
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    },
+    {
+     "S_child": [
+      "Phase(generator='single_stage', depth=2, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))",
+      "Phase(generator='diff_pairs', depth=3, budget_share=1.0, order_key='index', prune_rule='dedup', head_inits=('const_0', 'first_x'), head_emits=('last', 'max_vec', 'min_vec', 'sum_vec'), pipe_combiners=('pipe_direct', 'pipe_x_minus_z', 'pipe_z_minus_x'), stage2_inits=('const_0', 'first_x'))"
+     ],
+     "edit": null,
+     "accepted": false,
+     "parent_test_solved": 2,
+     "child_test_solved": 2,
+     "diag_solved": 2,
+     "selfmod_ops": 1090356,
+     "tested": 1,
+     "n_edits": 32,
+     "diagnosis": [
+      {
+       "task": "seq_max_drawdown",
+       "seed": 600001,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "seq_prefix_range_span",
+       "seed": 600002,
+       "solved": true,
+       "status": "solved",
+       "ops": 11406
+      },
+      {
+       "task": "seq_longest_above_half_rmax",
+       "seed": 600003,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_poly_drawdown",
+       "seed": 600004,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_adaptive_cusum",
+       "seed": 600005,
+       "solved": false,
+       "status": "budget",
+       "ops": 30003
+      },
+      {
+       "task": "dyn_regime_switch_count",
+       "seed": 600006,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "dyn_shock_persistence_max",
+       "seed": 600007,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "alg_clipped_rec_sum",
+       "seed": 600008,
+       "solved": true,
+       "status": "solved",
+       "ops": 22615
+      },
+      {
+       "task": "dyn_ewma_residual_abs",
+       "seed": 600009,
+       "solved": false,
+       "status": "budget",
+       "ops": 30002
+      },
+      {
+       "task": "seq_window_k_max_sum",
+       "seed": 600010,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_span",
+       "seed": 600011,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_regime",
+       "seed": 600012,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      },
+      {
+       "task": "nb_dev_window_kth",
+       "seed": 600013,
+       "solved": false,
+       "status": "budget",
+       "ops": 30001
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "meta_ops_selfmod": 30980834,
+ "hand_sha256": "c5e1bf95e68da7be6cfdd8b59acd16d2437e1a4bda24ea2a742e48f4a6549448",
+ "best_static_sha256": "4f40b7da4d458af7163f7dec5c339934b28df989f2c19fd6c6922e5ecbe94e4e",
+ "freeze": {
+  "frozen_at": "2026-12-17T16:49:05Z",
+  "hand_sha256": "c5e1bf95e68da7be6cfdd8b59acd16d2437e1a4bda24ea2a742e48f4a6549448",
+  "hand": [
+   [
+    "single_stage",
+    "size",
+    "dedup",
+    1.0,
+    [
+     "const_0",
+     "first_x"
+    ],
+    [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ]
+   ],
+   [
+    "diff_pairs",
+    "size",
+    "dedup",
+    1.0,
+    [
+     "const_0",
+     "first_x"
+    ],
+    [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ]
+   ],
+   [
+    "pipe_chain",
+    "size",
+    "dedup",
+    1.0,
+    [
+     "const_0",
+     "first_x"
+    ],
+    [
+     "last",
+     "max_vec",
+     "min_vec",
+     "sum_vec"
+    ]
+   ]
+  ],
+  "best_static_sha256": "4f40b7da4d458af7163f7dec5c339934b28df989f2c19fd6c6922e5ecbe94e4e",
+  "best_static": [
+   [
+    "single_stage",
+    "size",
+    "dedup",
+    1.0,
+    [
+     "const_0",
+     "first_x"
+    ],
+    [
+     "last"
+    ]
+   ]
+  ],
+  "best_static_meta_ops": 16599164,
+  "dev_tasks": [
+   "seq_max_drawdown",
+   "seq_prefix_range_span",
+   "seq_longest_above_half_rmax",
+   "alg_poly_drawdown",
+   "dyn_adaptive_cusum",
+   "dyn_regime_switch_count",
+   "dyn_shock_persistence_max",
+   "alg_clipped_rec_sum",
+   "dyn_ewma_residual_abs",
+   "seq_window_k_max_sum",
+   "nb_dev_window_span",
+   "nb_dev_regime",
+   "nb_dev_window_kth"
+  ]
+ }
+}

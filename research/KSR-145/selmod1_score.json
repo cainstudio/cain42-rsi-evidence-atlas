@@ -1,0 +1,105 @@
+{
+ "n_seeds": 20,
+ "n_tasks": 18,
+ "tasks": [
+  "sm_d01_big_jumps",
+  "sm_d02_longest_band",
+  "sm_d03_excess_above_p",
+  "sm_d04_first_sum_over_2p",
+  "sm_d05_sustained_above",
+  "sm_d06_peaks_above_p",
+  "sm_d07_asym_switch_ons",
+  "sm_d08_above_running_mean",
+  "sm_s01_window_min_max",
+  "sm_s02_increasing_windows",
+  "sm_s03_stride_sum",
+  "sm_s04_local_minima",
+  "sm_s05_distinct_values",
+  "sm_s06_near_duplicates",
+  "sm_s07_window_last_minus_first",
+  "sm_s08_k_record_breaks",
+  "sm_s09_lag_k_abs_diff",
+  "sm_s10_negative_prefixes"
+ ],
+ "budget": 60000,
+ "per_arm": {
+  "FROZEN": {
+   "solve": 0.1417,
+   "cap_rate": 0.8583,
+   "total_ops": 20413972
+  },
+  "SELF_MOD": {
+   "solve": 0.1667,
+   "cap_rate": 0.8333,
+   "total_ops": 18683070
+  },
+  "RANDOM_EDIT": {
+   "solve": 0.1417,
+   "cap_rate": 0.8583,
+   "total_ops": 20413972
+  },
+  "EXTRA_SEARCH": {
+   "solve": 0.1444,
+   "cap_rate": 0.8556,
+   "total_ops": 46972483
+  },
+  "MEMORY_ONLY": {
+   "solve": 0.1417,
+   "cap_rate": 0.8583,
+   "total_ops": 20413972
+  },
+  "HAND": {
+   "solve": 0.2,
+   "cap_rate": 0.8,
+   "total_ops": 18330703
+  },
+  "BEST_STATIC": {
+   "solve": 0.1111,
+   "cap_rate": 0.0,
+   "total_ops": 3700305
+  },
+  "SHUFFLED": {
+   "solve": 0.1417,
+   "cap_rate": 0.8583,
+   "total_ops": 19509664
+  }
+ },
+ "outcome_A_contrasts": {
+  "SELF_MOD-FROZEN": {
+   "estimate": 0.025,
+   "lower95": -0.0694,
+   "p": 0.44075592440755923
+  },
+  "SELF_MOD-EXTRA_SEARCH": {
+   "estimate": 0.0222,
+   "lower95": -0.075,
+   "p": 0.45315468453154684
+  },
+  "SELF_MOD-RANDOM_EDIT": {
+   "estimate": 0.025,
+   "lower95": -0.0694,
+   "p": 0.44075592440755923
+  },
+  "SELF_MOD-MEMORY_ONLY": {
+   "estimate": 0.025,
+   "lower95": -0.0694,
+   "p": 0.44075592440755923
+  },
+  "SELF_MOD-SHUFFLED": {
+   "estimate": 0.025,
+   "lower95": -0.0694,
+   "p": 0.44075592440755923
+  },
+  "SELF_MOD-HAND": {
+   "estimate": -0.0333,
+   "lower95": -0.1,
+   "p": 1.0
+  },
+  "SELF_MOD-BEST_STATIC": {
+   "estimate": 0.0556,
+   "lower95": 0.0,
+   "p": 0.35606439356064395
+  }
+ },
+ "outcome_B_machinery": null
+}
