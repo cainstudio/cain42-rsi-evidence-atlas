@@ -10,6 +10,7 @@ Append only. Superseded results stay, with their corrections.
   - Stream V2 moves to related, not RSI (a first-order efficiency gain).
   - RSI-SO-2 (12 Dec package) moves to failed or contradicted: its transfer claim is contradicted by the non-twin tasks.
 - Both readings and the second reader's reasons are in SECOND_READING.md.
+- Public pages updated to these counts by session cbace5: profile `cainstudio/cainstudio` @ `ede81d3` (earlier v1.0.1 counts @ `ecec290`), HQ @ `8c930d1` (v1.0.1 @ `974be95`). The portal (v1.0.1 @ `c423d24`) needed no change.
 
 ## v1.0.1 (17 December 2026)
 
