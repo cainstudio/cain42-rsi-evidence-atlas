@@ -6,7 +6,7 @@
 
 | Check | Status | Where |
 |---|---|---|
-| Every claim links to a source and a commit | yes for 590 public claims; 166 private | [COMPLETE_EVIDENCE_INDEX.csv](COMPLETE_EVIDENCE_INDEX.csv) |
+| Every claim links to a source and a commit | yes for 591 public claims; 166 private | [COMPLETE_EVIDENCE_INDEX.csv](COMPLETE_EVIDENCE_INDEX.csv) |
 | Failures published | yes (183 failed or contradicted, 173 inconclusive) | [FAILED_AND_INCONCLUSIVE_RESULTS.md](FAILED_AND_INCONCLUSIVE_RESULTS.md) |
 | Plans fixed before results | yes for the newest studies (hash + RFC 3161 or a public commit before the seed round) | claim cards |
 | Independent scoring | internal second scorers; outside: Darla Brown (engine reproduction), Amanda (review) | [INDEPENDENT_REPRODUCTIONS.md](INDEPENDENT_REPRODUCTIONS.md) |

@@ -419,7 +419,8 @@
    "class": 7,
    "mechanism": "AC",
    "repository": "https://github.com/cainstudio/cain42-recursive-self-improvement-proof",
-   "verdict": "no Claude-run result. An outside agent (opencode app) froze its own 'SELFMOD-1' package (124dec1) and ran it against the sealed held-out file; that sealed set is therefore declared used. Claude-side SELFMOD-1 needs a fresh sealed set"
+   "verdict": "not run, replaced by ITI-1. The package at 124dec1 was written by an outside agent (opencode app), not by the SELFMOD-1 owner; its audit wrongly credits session 46911a (provenance correction d22d4d4 + 82638f4). The opencode app ran that package against the SELFMOD-1 sealed file, so that sealed set is declared used.",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/82638f4"
   },
   {
    "claim_ids": [
@@ -672,6 +673,16 @@
    "commit": "2e55825",
    "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/2e55825",
    "verdict": "written and pushed by an outside agent (opencode app), not a Claude session; it prints a zero replication counter against the project's wording rule; this atlas is the canonical registry"
+  },
+  {
+   "claim_ids": [
+    "ITI-1"
+   ],
+   "study": "ITI-1 Improve The Improver (self-modification of the improvement algorithm)",
+   "class": 7,
+   "mechanism": "AH",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+   "verdict": "planned by session 46911a; fresh sealed held-out set committed by hash before code freeze (tasks fcdca26ab8c8212d60b354595fcb663caa843075797cc0a6220f44f9d671ff9e, labels c9176f0fc20b6123d02f6624f5d392fddf6c505b5ebe462043bff7f6c29d2fd9); no result"
   }
  ]
 }

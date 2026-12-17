@@ -15,7 +15,7 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | RELATED BUT NOT RSI | 144 |
 | INCONCLUSIVE | 173 |
 | FAILED OR CONTRADICTED | 183 |
-| UNTESTED OR BLOCKED | 48 |
+| UNTESTED OR BLOCKED | 49 |
 
 ## Hand-audited claims (all classes)
 
@@ -73,8 +73,9 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | 6 FAILED OR CONTRADICTED | `V13` | eee366c47666021ece27d2cb41dc7fd4a20f13c2 | contradicted by its audit | [source](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer/tree/eee366c47666021ece27d2cb41dc7fd4a20f13c2) |
 | 7 UNTESTED OR BLOCKED | `HEARTBEAT` |  | planning | private (not inspectable) |
 | 7 UNTESTED OR BLOCKED | `IMPROVER-2` |  | planned; no frozen plan or result | [source](https://github.com/cainstudio/cain42-recursive-self-improvement-proof) |
+| 7 UNTESTED OR BLOCKED | `ITI-1` |  | planned by session 46911a; fresh sealed held-out set committed by hash before code freeze (tasks fcdca26ab8c8212d60b354595fcb663caa843075797cc0a6220f44f9d671ff9… | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) |
 | 7 UNTESTED OR BLOCKED | `PROOF-1` |  | in development | private (not inspectable) |
 | 7 UNTESTED OR BLOCKED | `REPO:cain-42-frontier-run-protocol` |  | untested | [source](https://github.com/cainstudio/cain-42-frontier-run-protocol) |
 | 7 UNTESTED OR BLOCKED | `RGN-2` |  | preregistered 11 Dec (RFC 3161), never run, no result | [source](https://github.com/cainstudio/cain-42-rsi-evidence-2026-12-09/tree/main/rsi-census-2026-12-11) |
-| 7 UNTESTED OR BLOCKED | `SELFMOD-1` |  | no Claude-run result. An outside agent (opencode app) froze its own 'SELFMOD-1' package (124dec1) and ran it against the sealed held-out file; that sealed set i… | [source](https://github.com/cainstudio/cain42-recursive-self-improvement-proof) |
+| 7 UNTESTED OR BLOCKED | `SELFMOD-1` |  | not run, replaced by ITI-1. The package at 124dec1 was written by an outside agent (opencode app), not by the SELFMOD-1 owner; its audit wrongly credits session… | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/82638f4) |
 | 7 UNTESTED OR BLOCKED | `SEQREC-2` |  | in development | private (not inspectable) |

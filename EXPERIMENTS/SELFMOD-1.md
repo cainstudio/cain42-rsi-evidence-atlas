@@ -6,6 +6,6 @@
 
 - **study:** SELFMOD-1 improver rewrites its own search code
 - **repository:** https://github.com/cainstudio/cain42-recursive-self-improvement-proof
-- **evidence url:** https://github.com/cainstudio/cain42-recursive-self-improvement-proof
+- **evidence url:** https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/82638f4
 - **mechanism:** AC
-- **verdict:** no Claude-run result. An outside agent (opencode app) froze its own 'SELFMOD-1' package (124dec1) and ran it against the sealed held-out file; that sealed set is therefore declared used. Claude-side SELFMOD-1 needs a fresh sealed set
+- **verdict:** not run, replaced by ITI-1. The package at 124dec1 was written by an outside agent (opencode app), not by the SELFMOD-1 owner; its audit wrongly credits session 46911a (provenance correction d22d4d4 + 82638f4). The opencode app ran that package against the SELFMOD-1 sealed file, so that sealed set is declared used.

@@ -392,10 +392,11 @@ Nothing is dropped because it failed. Each row links its source.
 |---|---|---|---|---|---|
 | `HEARTBEAT` | HEARTBEAT | - |  | hand forensic audit (b08152, 2026-12-17) | private (not inspectable) |
 | `IMPROVER-2` | IMPROVER-2 self v non-self edits | A |  | hand forensic audit (b08152, 2026-12-17) | [source](https://github.com/cainstudio/cain42-recursive-self-improvement-proof) |
+| `ITI-1` | ITI-1 Improve The Improver (self-modification of the improvement algor… | AH |  | hand forensic audit (b08152, 2026-12-17) | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) |
 | `PROOF-1` | PROOF-1 Lean proof study | E |  | hand forensic audit (b08152, 2026-12-17) | private (not inspectable) |
 | `REPO:cain-42-frontier-run-protocol` | ARC-AGI-1 frontier run protocol | - | protocol only; no result claimed | README-level hand classification of a re… | [source](https://github.com/cainstudio/cain-42-frontier-run-protocol) |
 | `RGN-2` | RGN-2 recursive generation | AI |  | hand forensic audit (b08152, 2026-12-17) | [source](https://github.com/cainstudio/cain-42-rsi-evidence-2026-12-09/tree/main/rsi-census-2026-12-11) |
-| `SELFMOD-1` | SELFMOD-1 improver rewrites its own search code | AC |  | hand forensic audit (b08152, 2026-12-17) | [source](https://github.com/cainstudio/cain42-recursive-self-improvement-proof) |
+| `SELFMOD-1` | SELFMOD-1 improver rewrites its own search code | AC |  | hand forensic audit (b08152, 2026-12-17) | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/82638f4) |
 | `SEQREC-2` | SEQREC-2 timing study | E |  | hand forensic audit (b08152, 2026-12-17) | private (not inspectable) |
 
 ### Rule-mapped (41 rows)
