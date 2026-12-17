@@ -7,7 +7,8 @@
   "text": "**Independent external replications of this work: 0** (Darla Brown's independent reproduction covers KSR-81R only; Amanda's offline review is credited in the predecessor repositories). Everything here is internal work by Claude sessions on the CAIN-42 server.",
   "classification": "zero_counter_reads_programme_wide",
   "action": "living page: replace the counter with scoped wording",
-  "note_present": false
+  "note_present": false,
+  "status": "applied: README line 4 reworded (7e6d7ee, session 46911a)"
  },
  {
   "repo": "cain-42-agentic-75",
@@ -17,7 +18,8 @@
   "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
   "classification": "outdated_in_reviewed_scope",
   "action": "dated note: Amanda's paid offline review (8 Dec 2026) ran this repository's verifiers; it is not an audit of the product and not a replication",
-  "note_present": false
+  "note_present": false,
+  "status": "applied: EXTERNAL_VERIFICATION.md added (b0d7599, session cbace5)"
  },
  {
   "repo": "cain-42-agi-rsi-claim-audit",
@@ -557,7 +559,8 @@
   "text": "- No external replication (count remains **0**).",
   "classification": "zero_counter_reads_programme_wide",
   "action": "add a dated note file (README frozen or sealed: check verifier first)",
-  "note_present": false
+  "note_present": true,
+  "status": "already covered: README section 'External verification of CAIN-42' (line 186, since 9493c4f); the audit missed it"
  },
  {
   "repo": "cain42-rsi",
@@ -617,7 +620,8 @@
   "text": "Six frozen, preregistered experiments run on 2026-12-08, with every result published here, including the negative ones. Check the record offline with `python3 -I verify.py` (383 checks); `python3 -I tamper.py` shows that 19 kinds of edits are caught. Independent verifications, reproductions and replications so far: **0**.",
   "classification": "zero_counter_reads_programme_wide",
   "action": "add a dated note file (README frozen or sealed: check verifier first)",
-  "note_present": false
+  "note_present": false,
+  "status": "applied: EXTERNAL_VERIFICATION.md added (580b708, session cbace5)"
  },
  {
   "repo": "cain43-rsi-kit4",
@@ -637,7 +641,8 @@
   "text": "RSI-RESID-3: ... ; 0 external replications",
   "classification": "zero_counter_reads_programme_wide",
   "action": "edit the title to 'no outside replication of RSI-RESID-3' (living page, owner can edit) or add a comment",
-  "note_present": false
+  "note_present": false,
+  "status": "applied: discussion retitled, comment records the old title (discussioncomment-20493951, session cbace5)"
  },
  {
   "repo": "CAIN-42-PROJECT-GENESIS-INFINITY",

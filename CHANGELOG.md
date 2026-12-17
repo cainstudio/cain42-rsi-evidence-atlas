@@ -2,6 +2,15 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.2.1 (17 December 2026)
+
+- External-validation fix list applied (see FIX_LIST.md, "Status"):
+  - Genesis ∞ `7e6d7ee`;
+  - `cain-42-agentic-75` `b0d7599`;
+  - `cain43-ksr113-124` `580b708`;
+  - CAIN-42-Superorganism Discussion #5 retitled.
+- Correction to the audit: `cain42-rsi-resid3-2026-12-13` already credited both outside parties in its README (since `9493c4f`), so fix #3 was not needed.
+
 ## v1.2.0 (17 December 2026)
 
 - New folder EXTERNAL_VALIDATION/: the independent validation and external replication audit, with:

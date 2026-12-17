@@ -19,3 +19,14 @@ These are the rows of [STATEMENTS_AUDIT.json](STATEMENTS_AUDIT.json) that still 
 | 6 | `CAIN-42-PROJECT-GENESIS-INFINITY` commit `43c2794` message | "… · external replications: 0" | Cannot be changed. Recorded in this audit only. | none |
 
 **Not for editing from this server:** the three websites (cainstudio.online, clawx.click, mcpgate.online). Their replacement text is already prepared and approved but not deployed. The user deploys it.
+
+## Status (17 December 2026)
+
+| # | Result |
+|---|---|
+| 1 | Applied: Genesis ∞ `7e6d7ee` (session 46911a) |
+| 2 | Applied: `cain-42-agentic-75` `b0d7599`; its verifier and tests passed before and after (session cbace5) |
+| 3 | Not needed: the README already has an "External verification of CAIN-42" section (line 186, since `9493c4f`) saying neither outside party covered this repository. This audit missed it, and line 149 is study-scoped and true. |
+| 4 | Applied: `cain43-ksr113-124` `580b708`; verify.py 382/382 and the tamper check 19/19, before and after (session cbace5) |
+| 5 | Applied: Discussion #5 retitled; [comment](https://github.com/cainstudio/CAIN-42-Superorganism/discussions/5#discussioncomment-20493951) records the old title |
+| 6 | Unchangeable commit message; recorded here only |
