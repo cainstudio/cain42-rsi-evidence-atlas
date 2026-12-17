@@ -1,0 +1,1057 @@
+{
+ "seed": 20261217,
+ "conf": 0.95,
+ "target": 0.01,
+ "mu_grid": [
+  0.0001,
+  0.00014481874607860505,
+  0.00020972469215779505,
+  0.0003037206694001333,
+  0.00043984446500681897,
+  0.0006369772389190239,
+  0.0009224624502086507,
+  0.0013358985534381456,
+  0.001934631533971348,
+  0.0028017091287385882,
+  0.004057400029009034,
+  0.005875875845403846,
+  0.008509369720449482,
+  0.012323162528347453,
+  0.017846249450781303,
+  0.025844714676681448,
+  0.037427991722363274,
+  0.05420274829473059,
+  0.07849574042057139,
+  0.11367654700218822,
+  0.16462494995402524,
+  0.23840778825595044,
+  0.3452591695060036,
+  0.5
+ ],
+ "rho_grid": [
+  0.005011872336272725,
+  0.008922188408593242,
+  0.015883374646696872,
+  0.02827575238428643,
+  0.0503367949621303,
+  0.0896100974652629,
+  0.15952484805151138,
+  0.28398783022998825,
+  0.5055581541296603,
+  0.9
+ ],
+ "dev": {
+  "mu=0.01_rho=0.0_C=50": {
+   "M0_iid": {
+    "coverage": 0.96,
+    "false_acceptance": 0.04,
+    "power": null,
+    "mean_ub": 0.01997
+   },
+   "M1_point": {
+    "coverage": 0.9633,
+    "false_acceptance": 0.0367,
+    "power": null,
+    "mean_ub": 0.02081
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03305
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.04899
+   },
+   "A_boot_icc": {
+    "coverage": 0.9633,
+    "false_acceptance": 0.0367,
+    "power": null,
+    "mean_ub": 0.02282
+   },
+   "B_cr2_t": {
+    "coverage": 0.9067,
+    "false_acceptance": 0.0933,
+    "power": null,
+    "mean_ub": 0.01675
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06235
+   },
+   "D_bayes": {
+    "coverage": 0.92,
+    "false_acceptance": 0.08,
+    "power": null,
+    "mean_ub": 0.01827
+   },
+   "E_profile": {
+    "coverage": 0.0967,
+    "false_acceptance": 0.9033,
+    "power": null,
+    "mean_ub": 0.00558
+   }
+  },
+  "mu=0.01_rho=0.0_C=100": {
+   "M0_iid": {
+    "coverage": 0.96,
+    "false_acceptance": 0.04,
+    "power": null,
+    "mean_ub": 0.01658
+   },
+   "M1_point": {
+    "coverage": 0.9667,
+    "false_acceptance": 0.0333,
+    "power": null,
+    "mean_ub": 0.01699
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02395
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03268
+   },
+   "A_boot_icc": {
+    "coverage": 0.9767,
+    "false_acceptance": 0.0233,
+    "power": null,
+    "mean_ub": 0.01803
+   },
+   "B_cr2_t": {
+    "coverage": 0.92,
+    "false_acceptance": 0.08,
+    "power": null,
+    "mean_ub": 0.01506
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06025
+   },
+   "D_bayes": {
+    "coverage": 0.94,
+    "false_acceptance": 0.06,
+    "power": null,
+    "mean_ub": 0.01569
+   },
+   "E_profile": {
+    "coverage": 0.1233,
+    "false_acceptance": 0.8767,
+    "power": null,
+    "mean_ub": 0.0071
+   }
+  },
+  "mu=0.01_rho=0.1_C=50": {
+   "M0_iid": {
+    "coverage": 0.9167,
+    "false_acceptance": 0.0833,
+    "power": null,
+    "mean_ub": 0.02076
+   },
+   "M1_point": {
+    "coverage": 0.9467,
+    "false_acceptance": 0.0533,
+    "power": null,
+    "mean_ub": 0.02609
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03786
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.04992
+   },
+   "A_boot_icc": {
+    "coverage": 0.9467,
+    "false_acceptance": 0.0533,
+    "power": null,
+    "mean_ub": 0.02951
+   },
+   "B_cr2_t": {
+    "coverage": 0.8467,
+    "false_acceptance": 0.1533,
+    "power": null,
+    "mean_ub": 0.02034
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06252
+   },
+   "D_bayes": {
+    "coverage": 0.84,
+    "false_acceptance": 0.16,
+    "power": null,
+    "mean_ub": 0.01997
+   },
+   "E_profile": {
+    "coverage": 0.0967,
+    "false_acceptance": 0.9033,
+    "power": null,
+    "mean_ub": 0.00458
+   }
+  },
+  "mu=0.01_rho=0.1_C=100": {
+   "M0_iid": {
+    "coverage": 0.8867,
+    "false_acceptance": 0.1133,
+    "power": null,
+    "mean_ub": 0.01663
+   },
+   "M1_point": {
+    "coverage": 0.9233,
+    "false_acceptance": 0.0767,
+    "power": null,
+    "mean_ub": 0.01986
+   },
+   "M2_margin": {
+    "coverage": 0.9967,
+    "false_acceptance": 0.0033,
+    "power": null,
+    "mean_ub": 0.02637
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03271
+   },
+   "A_boot_icc": {
+    "coverage": 0.95,
+    "false_acceptance": 0.05,
+    "power": null,
+    "mean_ub": 0.02189
+   },
+   "B_cr2_t": {
+    "coverage": 0.8567,
+    "false_acceptance": 0.1433,
+    "power": null,
+    "mean_ub": 0.01723
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05914
+   },
+   "D_bayes": {
+    "coverage": 0.8633,
+    "false_acceptance": 0.1367,
+    "power": null,
+    "mean_ub": 0.01705
+   },
+   "E_profile": {
+    "coverage": 0.11,
+    "false_acceptance": 0.89,
+    "power": null,
+    "mean_ub": 0.00597
+   }
+  },
+  "mu=0.01_rho=0.3_C=50": {
+   "M0_iid": {
+    "coverage": 0.7767,
+    "false_acceptance": 0.2233,
+    "power": null,
+    "mean_ub": 0.01993
+   },
+   "M1_point": {
+    "coverage": 0.8267,
+    "false_acceptance": 0.1733,
+    "power": null,
+    "mean_ub": 0.03143
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.04265
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.0494
+   },
+   "A_boot_icc": {
+    "coverage": 0.8267,
+    "false_acceptance": 0.1733,
+    "power": null,
+    "mean_ub": 0.03504
+   },
+   "B_cr2_t": {
+    "coverage": 0.6633,
+    "false_acceptance": 0.3367,
+    "power": null,
+    "mean_ub": 0.02223
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06101
+   },
+   "D_bayes": {
+    "coverage": 0.64,
+    "false_acceptance": 0.36,
+    "power": null,
+    "mean_ub": 0.0182
+   },
+   "E_profile": {
+    "coverage": 0.05,
+    "false_acceptance": 0.95,
+    "power": null,
+    "mean_ub": 0.00307
+   }
+  },
+  "mu=0.01_rho=0.3_C=100": {
+   "M0_iid": {
+    "coverage": 0.7367,
+    "false_acceptance": 0.2633,
+    "power": null,
+    "mean_ub": 0.0156
+   },
+   "M1_point": {
+    "coverage": 0.8333,
+    "false_acceptance": 0.1667,
+    "power": null,
+    "mean_ub": 0.02325
+   },
+   "M2_margin": {
+    "coverage": 0.9733,
+    "false_acceptance": 0.0267,
+    "power": null,
+    "mean_ub": 0.02923
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03173
+   },
+   "A_boot_icc": {
+    "coverage": 0.8733,
+    "false_acceptance": 0.1267,
+    "power": null,
+    "mean_ub": 0.02603
+   },
+   "B_cr2_t": {
+    "coverage": 0.7233,
+    "false_acceptance": 0.2767,
+    "power": null,
+    "mean_ub": 0.01827
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05772
+   },
+   "D_bayes": {
+    "coverage": 0.7267,
+    "false_acceptance": 0.2733,
+    "power": null,
+    "mean_ub": 0.01665
+   },
+   "E_profile": {
+    "coverage": 0.0633,
+    "false_acceptance": 0.9367,
+    "power": null,
+    "mean_ub": 0.00428
+   }
+  },
+  "mu=0.01_rho=0.5_C=50": {
+   "M0_iid": {
+    "coverage": 0.66,
+    "false_acceptance": 0.34,
+    "power": null,
+    "mean_ub": 0.02039
+   },
+   "M1_point": {
+    "coverage": 0.7133,
+    "false_acceptance": 0.2867,
+    "power": null,
+    "mean_ub": 0.03656
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.04675
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05223
+   },
+   "A_boot_icc": {
+    "coverage": 0.7167,
+    "false_acceptance": 0.2833,
+    "power": null,
+    "mean_ub": 0.03896
+   },
+   "B_cr2_t": {
+    "coverage": 0.59,
+    "false_acceptance": 0.41,
+    "power": null,
+    "mean_ub": 0.02498
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06084
+   },
+   "D_bayes": {
+    "coverage": 0.5633,
+    "false_acceptance": 0.4367,
+    "power": null,
+    "mean_ub": 0.01746
+   },
+   "E_profile": {
+    "coverage": 0.0333,
+    "false_acceptance": 0.9667,
+    "power": null,
+    "mean_ub": 0.00241
+   }
+  },
+  "mu=0.01_rho=0.5_C=100": {
+   "M0_iid": {
+    "coverage": 0.6567,
+    "false_acceptance": 0.3433,
+    "power": null,
+    "mean_ub": 0.01599
+   },
+   "M1_point": {
+    "coverage": 0.8,
+    "false_acceptance": 0.2,
+    "power": null,
+    "mean_ub": 0.02774
+   },
+   "M2_margin": {
+    "coverage": 0.9133,
+    "false_acceptance": 0.0867,
+    "power": null,
+    "mean_ub": 0.03317
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03341
+   },
+   "A_boot_icc": {
+    "coverage": 0.82,
+    "false_acceptance": 0.18,
+    "power": null,
+    "mean_ub": 0.03061
+   },
+   "B_cr2_t": {
+    "coverage": 0.6833,
+    "false_acceptance": 0.3167,
+    "power": null,
+    "mean_ub": 0.02056
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05748
+   },
+   "D_bayes": {
+    "coverage": 0.66,
+    "false_acceptance": 0.34,
+    "power": null,
+    "mean_ub": 0.01659
+   },
+   "E_profile": {
+    "coverage": 0.06,
+    "false_acceptance": 0.94,
+    "power": null,
+    "mean_ub": 0.00343
+   }
+  }
+ },
+ "validation": {
+  "mu=0.005_rho=0.15_C=100_unequal": {
+   "M0_iid": {
+    "coverage": 0.85,
+    "false_acceptance": null,
+    "power": 0.54,
+    "mean_ub": 0.01028
+   },
+   "M1_point": {
+    "coverage": 0.88,
+    "false_acceptance": null,
+    "power": 0.3867,
+    "mean_ub": 0.01406
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.0967,
+    "mean_ub": 0.0199
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.0,
+    "mean_ub": 0.02514
+   },
+   "A_boot_icc": {
+    "coverage": 0.89,
+    "false_acceptance": null,
+    "power": 0.3433,
+    "mean_ub": 0.01587
+   },
+   "B_cr2_t": {
+    "coverage": 0.7533,
+    "false_acceptance": null,
+    "power": 0.5433,
+    "mean_ub": 0.01055
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.0,
+    "mean_ub": 0.05567
+   },
+   "D_bayes": {
+    "coverage": 0.7533,
+    "false_acceptance": null,
+    "power": 0.5767,
+    "mean_ub": 0.01
+   },
+   "E_profile": {
+    "coverage": 0.0867,
+    "false_acceptance": null,
+    "power": 0.9967,
+    "mean_ub": 0.00206
+   }
+  },
+  "mu=0.005_rho=0.4_C=150_unequal": {
+   "M0_iid": {
+    "coverage": 0.6867,
+    "false_acceptance": null,
+    "power": 0.67,
+    "mean_ub": 0.00837
+   },
+   "M1_point": {
+    "coverage": 0.81,
+    "false_acceptance": null,
+    "power": 0.3967,
+    "mean_ub": 0.01423
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.26,
+    "mean_ub": 0.01796
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.0,
+    "mean_ub": 0.01921
+   },
+   "A_boot_icc": {
+    "coverage": 0.83,
+    "false_acceptance": null,
+    "power": 0.3667,
+    "mean_ub": 0.01578
+   },
+   "B_cr2_t": {
+    "coverage": 0.6533,
+    "false_acceptance": null,
+    "power": 0.5833,
+    "mean_ub": 0.01005
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": 0.0,
+    "mean_ub": 0.0541
+   },
+   "D_bayes": {
+    "coverage": 0.65,
+    "false_acceptance": null,
+    "power": 0.6967,
+    "mean_ub": 0.00834
+   },
+   "E_profile": {
+    "coverage": 0.06,
+    "false_acceptance": null,
+    "power": 1.0,
+    "mean_ub": 0.00157
+   }
+  },
+  "mu=0.01_rho=0.15_C=75_unequal": {
+   "M0_iid": {
+    "coverage": 0.85,
+    "false_acceptance": 0.15,
+    "power": null,
+    "mean_ub": 0.01795
+   },
+   "M1_point": {
+    "coverage": 0.9067,
+    "false_acceptance": 0.0933,
+    "power": null,
+    "mean_ub": 0.02355
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03166
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03842
+   },
+   "A_boot_icc": {
+    "coverage": 0.93,
+    "false_acceptance": 0.07,
+    "power": null,
+    "mean_ub": 0.02646
+   },
+   "B_cr2_t": {
+    "coverage": 0.8067,
+    "false_acceptance": 0.1933,
+    "power": null,
+    "mean_ub": 0.01909
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06035
+   },
+   "D_bayes": {
+    "coverage": 0.8,
+    "false_acceptance": 0.2,
+    "power": null,
+    "mean_ub": 0.01877
+   },
+   "E_profile": {
+    "coverage": 0.0867,
+    "false_acceptance": 0.9133,
+    "power": null,
+    "mean_ub": 0.00482
+   }
+  },
+  "mu=0.01_rho=0.4_C=150_unequal": {
+   "M0_iid": {
+    "coverage": 0.7233,
+    "false_acceptance": 0.2767,
+    "power": null,
+    "mean_ub": 0.01511
+   },
+   "M1_point": {
+    "coverage": 0.88,
+    "false_acceptance": 0.12,
+    "power": null,
+    "mean_ub": 0.02321
+   },
+   "M2_margin": {
+    "coverage": 0.95,
+    "false_acceptance": 0.05,
+    "power": null,
+    "mean_ub": 0.0273
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02714
+   },
+   "A_boot_icc": {
+    "coverage": 0.91,
+    "false_acceptance": 0.09,
+    "power": null,
+    "mean_ub": 0.02573
+   },
+   "B_cr2_t": {
+    "coverage": 0.7733,
+    "false_acceptance": 0.2267,
+    "power": null,
+    "mean_ub": 0.0191
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05673
+   },
+   "D_bayes": {
+    "coverage": 0.7533,
+    "false_acceptance": 0.2467,
+    "power": null,
+    "mean_ub": 0.0164
+   },
+   "E_profile": {
+    "coverage": 0.09,
+    "false_acceptance": 0.91,
+    "power": null,
+    "mean_ub": 0.00483
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_skew": {
+   "M0_iid": {
+    "coverage": 0.69,
+    "false_acceptance": 0.31,
+    "power": null,
+    "mean_ub": 0.01686
+   },
+   "M1_point": {
+    "coverage": 0.8367,
+    "false_acceptance": 0.1633,
+    "power": null,
+    "mean_ub": 0.02498
+   },
+   "M2_margin": {
+    "coverage": 0.9433,
+    "false_acceptance": 0.0567,
+    "power": null,
+    "mean_ub": 0.03098
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03329
+   },
+   "A_boot_icc": {
+    "coverage": 0.8733,
+    "false_acceptance": 0.1267,
+    "power": null,
+    "mean_ub": 0.02878
+   },
+   "B_cr2_t": {
+    "coverage": 0.7067,
+    "false_acceptance": 0.2933,
+    "power": null,
+    "mean_ub": 0.02183
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07831
+   },
+   "D_bayes": {
+    "coverage": 0.7033,
+    "false_acceptance": 0.2967,
+    "power": null,
+    "mean_ub": 0.01755
+   },
+   "E_profile": {
+    "coverage": 0.0733,
+    "false_acceptance": 0.9267,
+    "power": null,
+    "mean_ub": 0.00427
+   }
+  },
+  "mu=0.02_rho=0.4_C=150_unequal": {
+   "M0_iid": {
+    "coverage": 0.7233,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.02646
+   },
+   "M1_point": {
+    "coverage": 0.94,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.03687
+   },
+   "M2_margin": {
+    "coverage": 0.9767,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.04146
+   },
+   "M3_floor": {
+    "coverage": 0.99,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.04013
+   },
+   "A_boot_icc": {
+    "coverage": 0.9533,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.03975
+   },
+   "B_cr2_t": {
+    "coverage": 0.88,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.03301
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.0616
+   },
+   "D_bayes": {
+    "coverage": 0.8233,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.03041
+   },
+   "E_profile": {
+    "coverage": 0.0833,
+    "false_acceptance": null,
+    "power": null,
+    "mean_ub": 0.01291
+   }
+  }
+ },
+ "adversarial": {
+  "mu=0.01_rho=0.3_C=100_logit_normal": {
+   "M0_iid": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02882
+   },
+   "M1_point": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03102
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.0388
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.04713
+   },
+   "A_boot_icc": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03288
+   },
+   "B_cr2_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02915
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06714
+   },
+   "D_bayes": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02843
+   },
+   "E_profile": {
+    "coverage": 0.8433,
+    "false_acceptance": 0.1567,
+    "power": null,
+    "mean_ub": 0.01578
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_two_component": {
+   "M0_iid": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05527
+   },
+   "M1_point": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.0671
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07503
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07741
+   },
+   "A_boot_icc": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06966
+   },
+   "B_cr2_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06413
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07637
+   },
+   "D_bayes": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05961
+   },
+   "E_profile": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.02963
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_outlier_cluster": {
+   "M0_iid": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06116
+   },
+   "M1_point": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.06887
+   },
+   "M2_margin": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07827
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.08529
+   },
+   "A_boot_icc": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.07682
+   },
+   "B_cr2_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.11143
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.05882
+   },
+   "D_bayes": {
+    "coverage": 0.93,
+    "false_acceptance": 0.07,
+    "power": null,
+    "mean_ub": 0.02066
+   },
+   "E_profile": {
+    "coverage": 0.0933,
+    "false_acceptance": 0.9067,
+    "power": null,
+    "mean_ub": 0.00552
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_missing": {
+   "M0_iid": {
+    "coverage": 0.76,
+    "false_acceptance": 0.24,
+    "power": null,
+    "mean_ub": 0.01678
+   },
+   "M1_point": {
+    "coverage": 0.85,
+    "false_acceptance": 0.15,
+    "power": null,
+    "mean_ub": 0.02454
+   },
+   "M2_margin": {
+    "coverage": 0.9867,
+    "false_acceptance": 0.0133,
+    "power": null,
+    "mean_ub": 0.03034
+   },
+   "M3_floor": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.03251
+   },
+   "A_boot_icc": {
+    "coverage": 0.8733,
+    "false_acceptance": 0.1267,
+    "power": null,
+    "mean_ub": 0.02848
+   },
+   "B_cr2_t": {
+    "coverage": 0.72,
+    "false_acceptance": 0.28,
+    "power": null,
+    "mean_ub": 0.01959
+   },
+   "C_logit_t": {
+    "coverage": 1.0,
+    "false_acceptance": 0.0,
+    "power": null,
+    "mean_ub": 0.08493
+   },
+   "D_bayes": {
+    "coverage": 0.7167,
+    "false_acceptance": 0.2833,
+    "power": null,
+    "mean_ub": 0.01709
+   },
+   "E_profile": {
+    "coverage": 0.0567,
+    "false_acceptance": 0.9433,
+    "power": null,
+    "mean_ub": 0.0039
+   }
+  }
+ }
+}
