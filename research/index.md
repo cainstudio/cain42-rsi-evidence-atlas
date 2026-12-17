@@ -10,6 +10,13 @@ The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER
 
 ---
 
+## Statistical methodology (reliability estimator) — KSR-150
+
+The clustered-binary false-identification gate's estimator was reconstructed: R6 (point-ICC) and R7
+(+0.2 margin) are confirmed DISPROVEN; the **Bayesian beta-binomial (marginalized over ICC)** is the
+recommended candidate (valid coverage, best power), still pending independent review. See
+[research/KSR-150/](KSR-150/KSR150_ESTIMATOR_COMPARISON.md).
+
 ## By scientific category
 
 ### First-order improvement
