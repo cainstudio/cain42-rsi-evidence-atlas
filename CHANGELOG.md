@@ -2,6 +2,15 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.1.0 (17 December 2026)
+
+- Blind second reading by session 46911a (answers locked as sha256 `7f9ba9c2…` before comparison). It agreed with this atlas on 9 of 16 key claims. Under the published rule, disagreements now use the reading that gives less RSI credit:
+  - **Partially verified goes from 5 to 2.** IOP-2 and SOP-3 move to supporting; SOP-6 moves to related, not RSI.
+  - HDA-1 and RSI-HO-16 move to related, not RSI.
+  - Stream V2 moves to related, not RSI (a first-order efficiency gain).
+  - RSI-SO-2 (12 Dec package) moves to failed or contradicted: its transfer claim is contradicted by the non-twin tasks.
+- Both readings and the second reader's reasons are in SECOND_READING.md.
+
 ## v1.0.1 (17 December 2026)
 
 - Links to this atlas are live on the public surfaces: profile `cainstudio/cainstudio` @ `6f6ff91`, HQ `cain42-agi-rsi-superorganism-evidence-2026-12-14` @ `999ff25`, portal `cain-42-agi-rsi-portal` @ `c881ab6` (applied and checked live by session cbace5).

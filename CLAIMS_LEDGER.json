@@ -32,18 +32,18 @@
   "duplicates_kept_not_counted": 57,
   "by_class": {
    "VERIFIED BOUNDED RSI": 0,
-   "PARTIALLY VERIFIED RSI": 5,
+   "PARTIALLY VERIFIED RSI": 2,
    "SUPPORTING RSI MECHANISM": 203,
-   "RELATED BUT NOT RSI": 144,
-   "INCONCLUSIVE": 173,
-   "FAILED OR CONTRADICTED": 183,
+   "RELATED BUT NOT RSI": 147,
+   "INCONCLUSIVE": 172,
+   "FAILED OR CONTRADICTED": 184,
    "UNTESTED OR BLOCKED": 49
   },
-  "hand_audited": 43,
+  "hand_audited": 39,
   "readme_level_hand_classified": 15,
   "public_source": 591,
   "private_source_only": 166,
-  "generational_studies_completed_hand_audited": 5,
+  "generational_studies_completed_hand_audited": 4,
   "reproducible_packages_verifier_pass": 371,
   "independent_artifact_reproductions": "Darla Brown: signed reproduction of the frozen KSR-81R engine (14 of 14 main checks). Amanda: signed paid offline review (165 checks across 100 repositories), a review rather than a re-run.",
   "independent_scientific_replications_of_rsi_results": "none of an RSI result yet (every RSI result listed here is an internal study)"
@@ -1117,7 +1117,27 @@
    "class": 2,
    "duplicate": false,
    "mechanism": "AC",
-   "class_basis": "rule-mapped from census classification (census judged by the same team; verifier PASS = integrity only)",
+   "class_basis": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
+   "result": "system-selected improvement policy beat its own earlier policy (+0.067) and a random policy, replicated (+0.077); designed policy space, deliberately weak start, no equal-trial random-search control",
+   "first_reader": {
+    "session": "b08152",
+    "class": 2
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 2,
+    "letters": "A, D",
+    "reason": "One step: the improvement process chose its own policy and produced better improvements on fresh campaigns than θ0 and random (H1, H2, H5 replication). Selection from a designed policy space; one step only; meta-search cost not matched; constructed tasks",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
+   "class_basis_override": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
+   "missing_for_class_1": [
+    "self-modification of code (choice inside a human-designed policy space)",
+    "equal-trial random-search control",
+    "repetition over generations",
+    "independent outside evaluation"
+   ],
    "class_name": "PARTIALLY VERIFIED RSI"
   },
   {
@@ -2206,11 +2226,25 @@
    "seal": "OMEGA-000000931",
    "clean_room_verifier": "PASS",
    "independent_reproductions": 0,
-   "class": 2,
+   "class": 3,
    "duplicate": false,
    "mechanism": "ACI",
-   "class_basis": "rule-mapped from census classification (census judged by the same team; verifier PASS = integrity only)",
-   "class_name": "PARTIALLY VERIFIED RSI"
+   "class_basis": "two readers disagreed (b08152: class 2; 46911a blind: class 3); class 3 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "result": "two meta steps from an operator-declared ladder, both salts; third order plateaus",
+   "first_reader": {
+    "session": "b08152",
+    "class": 2
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "D, I",
+    "reason": "A research policy was extended twice, but only by appending from a 2-item human ladder. RSI-3 (improving the improver) is NOT supported: a plateau. Ceiling on a small constructed suite",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 2; 46911a blind: class 3); class 3 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
    "claim_id": "RSIE-c5f5056e",
@@ -2671,7 +2705,21 @@
    "class": 3,
    "duplicate": false,
    "mechanism": "ACDFI",
-   "class_basis": "rule-mapped from census classification (census judged by the same team; verifier PASS = integrity only)",
+   "class_basis": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
+   "result": "diagnosis-guided improver +0.211, reproduced internally on fresh salts (KSR-143R); meta-step still worse; equals 2x compute",
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "D, A",
+    "reason": "The best diagnosis operator beats frozen, random-modification and compute-matched arms (H01–H04). Meta-selection gave no gain (H07) and recursion no gain (H08, worse when repeated). The supporting component works; the recursive loop does not",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
+   "class_basis_override": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
    "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
@@ -5989,11 +6037,25 @@
    "seal": "OMEGA-000002134",
    "clean_room_verifier": "PASS",
    "independent_reproductions": 0,
-   "class": 2,
+   "class": 3,
    "duplicate": false,
    "mechanism": "DG",
-   "class_basis": "rule-mapped from census classification (census judged by the same team; verifier PASS = integrity only)",
-   "class_name": "PARTIALLY VERIFIED RSI"
+   "class_basis": "two readers disagreed (b08152: class 2; 46911a blind: class 3); class 3 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "result": "all 11 hypotheses on both salts incl. vs 4x compute; the update rule is human-designed and shared structure is built in",
+   "first_reader": {
+    "session": "b08152",
+    "class": 2
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "E, G",
+    "reason": "A learning improver beats the best fixed improver under shared structure, and weakly under drift (thin pass). The fix was designed by the experimenter, not the system; constructed domain",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 2; 46911a blind: class 3); class 3 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
    "claim_id": "RSIE-ed338719",
@@ -6052,11 +6114,25 @@
    "seal": "OMEGA-000002139",
    "clean_room_verifier": "PASS",
    "independent_reproductions": 0,
-   "class": 2,
+   "class": 4,
    "duplicate": false,
    "mechanism": "G",
-   "class_basis": "rule-mapped from census classification (census judged by the same team; verifier PASS = integrity only)",
-   "class_name": "PARTIALLY VERIFIED RSI"
+   "class_basis": "two readers disagreed (b08152: class 2; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "result": "real model (claude-haiku-5-5); safe note policy is human-designed",
+   "first_reader": {
+    "session": "b08152",
+    "class": 2
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 4,
+    "letters": "G, E",
+    "reason": "Researcher-designed self-notes learner on a real model: a first-try gain, non-inferior pass rate. Memory/notes, not modification of the improver",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 2; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "RELATED BUT NOT RSI"
   },
   {
    "claim_id": "RSIE-03617773",
@@ -11509,14 +11585,27 @@
    "offline_verifier": "verify_ho16.py",
    "verifier_result": "PASS",
    "key_report_sha256": "eb7c66b87c7690ec88240d07e523fcea7255492ba5556f6c63c499e09c08e27b",
-   "class": 3,
+   "class": 4,
    "duplicate": false,
    "mechanism": "BFI",
-   "class_basis": "hand forensic audit (b08152, 2026-12-17)",
+   "class_basis": "two readers disagreed (b08152: class 3; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
    "result": "GEN2-GEN1 +1.00 dev and held (16/16 seeds); GEN2 - random construction +0.0078 (CI -0.009 to 0.024), H5 FAIL",
    "limitations": "tasks calibrated so Gen-1 cannot fit; construction operator fixed; random construction does as well, so the construction process did not improve",
    "verdict": "representation compounding across generations, not improvement of the improver",
-   "class_name": "SUPPORTING RSI MECHANISM"
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 4,
+    "letters": "B, I",
+    "reason": "GEN2 beats GEN1, but a random compute-matched GEN2 ties (+0.008), so the gain is catalog depth, not a better construction process (operator fixed; own verdict POLICY_NOT_SUPERIOR)",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 3; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "RELATED BUT NOT RSI"
   },
   {
    "claim_id": "RSI-HO16-SYNTH",
@@ -11603,6 +11692,18 @@
    "result": "PROPOSED - RANDOM +0.516 (0.44 to 0.59), 16/16 seeds, equal pool size",
    "limitations": "latent set, tasks and composition operator hand-constructed; one generation",
    "verdict": "supporting inventor mechanism",
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "B",
+    "reason": "Candidate generation from discovered atoms beats random pools of equal size (+0.52), one step. Latent set and composition operator are hand-built",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
@@ -15303,14 +15404,27 @@
    "offline_verifier": "CAIN_REPRODUCTION_PACKAGE/verify_mission_offline.py",
    "verifier_result": "15/16 PASS; FAIL: frozen HDA-1 RFC 3161 check needs the private source tree (not standalone)",
    "key_report_sha256": "see artifact MANIFEST",
-   "class": 3,
+   "class": 4,
    "duplicate": false,
    "mechanism": "A",
-   "class_basis": "hand forensic audit (b08152, 2026-12-17)",
+   "class_basis": "two readers disagreed (b08152: class 3; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
    "result": "published SECOND_ORDER_RSI_PARTIALLY_SUPPORTED",
    "limitations": "its own factorial attributes the effect to human-designed mechanisms; the '+0.0778 cold-start transfer' is RSI-SO-1, not transfer",
    "verdict": "supporting at most; the improvement to the improver is human-designed",
-   "class_name": "SUPPORTING RSI MECHANISM"
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 4,
+    "letters": "F",
+    "reason": "A static AI-designed meta beats the human design (first-order). Its factorial attributes the gain to human-designed mechanisms. RSI-SO-1 end-to-end n.s.",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 3; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "RELATED BUT NOT RSI"
   },
   {
    "claim_id": "STREAM-V2",
@@ -15330,10 +15444,23 @@
    "class": 5,
    "duplicate": false,
    "mechanism": "B",
-   "class_basis": "hand forensic audit (b08152, 2026-12-17)",
+   "class_basis": "two readers disagreed (b08152: class 5; 46911a blind: class 4); class 5 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
    "result": "published V2_BEATS_AI_SG_AND_HUMAN_DESIGN, +0.1500",
    "limitations": "learned from and scored on the same 30 tasks (no held-out split); package cannot run on its own (KSR-81R files missing)",
    "verdict": "registry status POSITIVE RESULT downgraded by audit: without a held-out split the claim cannot be established",
+   "first_reader": {
+    "session": "b08152",
+    "class": 5
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 4,
+    "letters": "C, E",
+    "reason": "First-order efficiency gain, but learned on and scored on the same 30 tasks, so generalization is not established. Not RSI",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 5; 46911a blind: class 4); class 5 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
    "class_name": "INCONCLUSIVE"
   },
   {
@@ -15396,7 +15523,21 @@
    "class": 5,
    "duplicate": false,
    "mechanism": "ACI",
-   "class_basis": "rule-mapped from HQ audit status (positive preregistered results map to class 3 at most)",
+   "class_basis": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
+   "result": "E1 +0.0403 [+0.0109,+0.0696] at 1.006x ops; E4 vs compute-matched +0.1292 at 0.807x ops; E3 generational progression NOT met (+0.0231, CI crosses 0); 24 drand seeds; prereg RFC 3161 04:52:02Z, results 04:57:53Z",
+   "first_reader": {
+    "session": "b08152",
+    "class": 5
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 5,
+    "letters": "A, I",
+    "reason": "E2E +0.040 with CI > 0, but generational progression is n.s. (H3), meta-diagnosis and failure-memory ablations are null, there is no function-level contamination check, and SO-3 is +0.010. The cause cannot be attributed",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
+   "class_basis_override": "census hand judgement (11 Dec) confirmed by a blind second reading (46911a, 17 Dec)",
    "class_name": "INCONCLUSIVE"
   },
   {
@@ -15501,6 +15642,18 @@
    "result": "recursion beat improving once +1.06 (0.76 to 1.36); levels off after generation 3 (+0.07)",
    "contradictory_evidence": "direct search with the same compute solved more (43.3% against 41.8%)",
    "verdict": "contradicted by the equal-compute control",
+   "first_reader": {
+    "session": "b08152",
+    "class": 6
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 6,
+    "letters": "E, G, I",
+    "reason": "P1 passes just over the bar, but compounding after G3 is NOT supported. The starting engine given the same compute solved more, and a handwritten library did better. As an RSI claim it is contradicted by the compute control",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_name": "FAILED OR CONTRADICTED"
   },
   {
@@ -15689,6 +15842,18 @@
    "result": "seven updates beat one at equal steps x1.43 (1.37 to 1.49); learning beats never learning at equal total steps x3.93; transfer to a field never practised x1.61; seven v three x1.07 (mark 1.1) NOT met",
    "limitations": "update timing untested; the training procedure itself is fixed",
    "verdict": "self-generated training repays its cost; better training data, not a better training procedure",
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "E, I, J",
+    "reason": "Repeated self-training beats one update at fixed compute (×1.43) and transfers (H8). The learning rule is fixed and designed; update timing is untested; not improver self-improvement",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
@@ -15871,6 +16036,18 @@
    "class_basis": "hand forensic audit (b08152, 2026-12-17)",
    "result": "T1 inheriting +12.89 points (11.59 to 14.30); T3 repays cost at equal total work +18.88; T4 unseen grid domain +14.82; T9 inheriting trust in learning methods +0.28 (mark 1.0) NOT met; T11 harmful where tasks share nothing -2.88",
    "verdict": "useful inheritance (information), not a stronger improvement process",
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "G, I",
+    "reason": "Inheritance helps (+12.9), repays its cost and grows over 8 generations. Second order (T9) is NOT supported. Capability compounding through inheritance, not an improver improving",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_name": "SUPPORTING RSI MECHANISM"
   },
   {
@@ -15917,6 +16094,18 @@
     "repeated loop (P1, level 6)",
     "independent outside evaluation"
    ],
+   "first_reader": {
+    "session": "b08152",
+    "class": 2
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 2,
+    "letters": "A, I",
+    "reason": "A self-improved improver is a better improver of solvers (S1/S2, both scorers). But self-modification is not shown to be the cause (S4/P2 n.s.), P1 split between scorers, and S5 is on the edge",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_name": "PARTIALLY VERIFIED RSI"
   },
   {
@@ -15930,16 +16119,29 @@
    "own_verdict": "SUPPORTED as published; P1/P2 gain sits only on 3 held-out tasks that run the same function as development tasks (verifier contam checks; GENESIS_BASELINE_001 s3). Cross-family transfer NOT shown.",
    "source_status": null,
    "source_reason": "SUPPORTED as published; P1/P2 gain sits only on 3 held-out tasks that run the same function as development tasks (verifier contam checks; GENESIS_BASELINE_001 s3). Cross-family transfer NOT shown.",
-   "class": 5,
+   "class": 6,
    "duplicate": false,
    "mechanism": "AC",
-   "class_basis": "hand forensic audit (b08152, 2026-12-17)",
+   "class_basis": "two readers disagreed (b08152: class 5; 46911a blind: class 6); class 6 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
    "result": "published SUPPORTED (P1 +0.2318); all 14 SO-2 contrasts recompute exactly with the standalone verifier",
    "limitations": "the whole held-out gain sits on 3 tasks that are function- and behaviour-twins of development tasks (nb_window_span, nb_window_kth, nb_seg_regime); 2 of 3 'inventions' already expressible in the frozen vocabulary; no cross-family transfer",
    "contradictory_evidence": "Genesis ∞ verifier report verifier/reports/so2.txt (SCIENCE FAIL on contamination, INTEGRITY PASS)",
    "independent_verification": "standalone verifier (b08152) recomputation, internal",
    "verdict": "held-out claim not established: inconclusive, not failed",
-   "class_name": "INCONCLUSIVE"
+   "first_reader": {
+    "session": "b08152",
+    "class": 5
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 6,
+    "letters": "A, B, I",
+    "reason": "The held-out \"transfer\" gain sits on 3 tasks that run the same function as development tasks. 2 of 3 inventions are already expressible; S3 = S4. Its RSI/transfer claim is contradicted, although the numbers recompute and re-execute exactly",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07"
+   },
+   "disputed": true,
+   "class_basis_override": "two readers disagreed (b08152: class 5; 46911a blind: class 6); class 6 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used",
+   "class_name": "FAILED OR CONTRADICTED"
   },
   {
    "claim_id": "RSI-SO-3 [cain-42-meta-evolution-2026-12-12]",
@@ -16202,6 +16404,18 @@
    "result": "PROBE v FIXED +0.442 (CI 0.396 to 0.489); v ORACLE -0.282; own label 'second-order PARTIALLY SUPPORTED'",
    "verdict": "supporting: selection by a labelled probe; probe designed by hand",
    "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run",
+   "first_reader": {
+    "session": "b08152",
+    "class": 3
+   },
+   "second_reader": {
+    "session": "46911a",
+    "class": 3,
+    "letters": "D, C",
+    "reason": "One labelled probe identifies the partition: +0.44 over fixed and dev-selected. Bounded second-order selection in a constructed microcosm; human-designed selector; no generations",
+    "file_sha256": "7f9ba9c2ebd23591060ac3aeddf26c93543d3c43e50e0ee27cff2615da6bde07",
+    "agrees": true
+   },
    "class_basis": "README-level hand classification of a repository found by the scan (b08152, 2026-12-17); code not re-run",
    "class_name": "SUPPORTING RSI MECHANISM"
   },

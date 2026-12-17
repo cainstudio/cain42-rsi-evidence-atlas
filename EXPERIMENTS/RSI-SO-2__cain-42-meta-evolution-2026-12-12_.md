@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**Class 5: INCONCLUSIVE** (hand forensic audit (b08152, 2026-12-17))
+**Class 6: FAILED OR CONTRADICTED** (two readers disagreed (b08152: class 5; 46911a blind: class 6); class 6 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used)
 
 - **study:** RSI-SO-2 meta-evolution (12 Dec package)
 - **repository:** https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12

@@ -13,7 +13,7 @@ Built 17 December 2026 by Claude sessions working for FIRME AI (registry and pag
 ## The answer in five lines
 
 1. **What has CAIN-42 demonstrated?** Many first-order gains in constructed task worlds at equal compute: learning from its own finds, inheriting them, and inventing reusable parts. Once, an improver that had been evolved was better at improving solvers (IMPROVER-1).
-2. **Which results meet a defensible RSI definition?** **None meets "verified bounded RSI".** Five are partially verified, and each one is missing at least one critical test.
+2. **Which results meet a defensible RSI definition?** **None meets "verified bounded RSI".** 2 are partially verified, and each one is missing at least one critical test. A blind second reading by another session agreed on 9 of 16 key claims; where the readers differed, the lower class is used ([SECOND_READING.md](SECOND_READING.md)).
 3. **How strong is the evidence?** Integrity is strong: hashes, timestamps and standalone verifiers. The science is weaker: all of it is internal, in constructed worlds, and the best result was not self-caused and did not repeat.
 4. **What remains unproven?** That self-modification causes a better improver; that a better improver makes a better improver again; transfer to unrelated task families; and outside replication.
 5. **How can someone check?** [SCIENTIST_REPRODUCTION_GUIDE.md](SCIENTIST_REPRODUCTION_GUIDE.md). Clone, run the verifiers, rerun the strongest experiment. Two short commands are given there.
@@ -28,15 +28,15 @@ Computed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.
 | Repositories scanned (file list + README) | 953 |
 | Repositories that look like full experiment packages (tier A) | 69 |
 | Candidate RSI claims in the registry (duplicates not counted) | 757 |
-| Claims hand-audited against code/data, or README-level hand classified | 43 + 15 |
+| Claims hand-audited against code/data, or README-level hand classified | 39 + 15 |
 | **Verified bounded RSI** | 0 |
-| Partially verified RSI | 5 |
+| Partially verified RSI | 2 |
 | Supporting RSI mechanisms | 203 |
-| Related but not RSI | 144 |
-| Inconclusive | 173 |
-| Failed or contradicted | 183 |
+| Related but not RSI | 147 |
+| Inconclusive | 172 |
+| Failed or contradicted | 184 |
 | Untested or blocked | 49 |
-| Generational studies, hand-audited | 5 |
+| Generational studies, hand-audited | 4 |
 | Packages whose own verifier passed a clean-room run (integrity, not science) | 371 |
 | Independent artifact reproductions | 1 (Darla Brown, KSR-81R engine) |
 | Independent scientific replications of an RSI result | none yet |
@@ -54,7 +54,7 @@ Computed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.
 | **What limits it** | **Not self-caused:** F8, the original's edits, did as well (P2 −0.69). **Not better at making improvers:** P1 +0.9992 against a mark of 1.0 in one scoring and +1.31 in the other; the plan needs both, so not supported. Constructed worlds. Internal scoring only. |
 | Reproduced here (internal) | Fresh clone, `verify.sh rerun 5001`: file hashes match, planned tests reproduced exactly, lineage 5001 repeated exactly from nothing: **PASS** ([log](REPRODUCTIONS/IMPROVER-1_verify_rerun_5001.txt)). New untouched seeds not yet run. |
 
-**The four other partially verified results** (census, 11 Dec, judged by hand then; not re-audited here). Each has a human-designed core: E172 (the system chose its improvement policy from a designed space; there is no equal-trial random-search control), IOP-2 (two meta steps up an operator-declared ladder; the third order plateaus), SOP-3 (the update rule is human-designed), SOP-6 (a real model, but the note policy is human-designed). See [PARTIALLY_VERIFIED_RSI.md](PARTIALLY_VERIFIED_RSI.md).
+**The other partially verified result: E172** (census, 11 Dec; confirmed by the blind second reading). The system chose its own improvement policy, and that policy produced better improvements on fresh campaigns than its starting policy and a random one, replicated on a second salt. **Limits:** the choice was made inside a policy space designed by people; there was one step only; there was no equal-trial random-search control. IOP-2, SOP-3 and SOP-6 were class 2 in the census. The second reading lowered them to supporting or related, and the reasons are in [SECOND_READING.md](SECOND_READING.md).
 
 **The most important negative results**
 

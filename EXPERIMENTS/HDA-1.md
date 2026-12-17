@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**Class 3: SUPPORTING RSI MECHANISM** (hand forensic audit (b08152, 2026-12-17))
+**Class 4: RELATED BUT NOT RSI** (two readers disagreed (b08152: class 3; 46911a blind: class 4); class 4 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used)
 
 - **study:** HDA-1 second-order study
 - **repository:** https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence

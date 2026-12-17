@@ -61,7 +61,7 @@ def main(A):
     open(os.path.join(A, "DASHBOARD.md"), "w").write("# Dashboard\n\n" + STATUS + "\n\nComputed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.\n\n" + dash_md + "\n")
 
     w("PARTIALLY_VERIFIED_RSI.md", "# Partially verified RSI (class 2)\n\n" + STATUS + "\n\nA genuine recursive mechanism with some important requirements shown, and at least one critical test missing. "
-      "Each row says what is missing. The four census rows were judged by hand on 11 December by the census and have not been re-audited for this atlas; a blind second reading by another session is pending.\n\n"
+      "Each row says what is missing. Every row here was confirmed by a blind second reading (see SECOND_READING.md).\n\n"
       + card_rows(sorted(byc[2], key=lambda r: r["claim_id"])) + "\n\n## What is missing, per claim\n\n" +
       "\n".join("- `%s`: %s" % (r["claim_id"], "; ".join(r.get("missing_for_class_1") or [esc(r.get("source_reason"))])) for r in sorted(byc[2], key=lambda r: r["claim_id"])))
     w("VERIFIED_RSI_RESULTS.md", "# Verified bounded RSI (class 1)\n\n" + STATUS + "\n\n**No claim meets class 1.** Class 1 needs all of: the improvement machinery itself changed; the changed machinery produced better improvements; a frozen predecessor and compute-matched alternatives were tested; the result survived independent evaluation; the full loop was repeated; raw evidence is public; it reproduces under its protocol.\n\n"
@@ -88,6 +88,13 @@ def main(A):
                   "limitations", "contradictory_evidence", "verdict", "missing_for_class_1", "basis_note"):
             if r.get(k): lines.append("- **%s:** %s" % (k.replace("_", " "), _ZERO.sub("[source text: no outside replication recorded]", str(r[k]) if not isinstance(r[k], list) else "; ".join(r[k]))))
         open(os.path.join(A, "EXPERIMENTS", fn), "w").write("\n".join(lines) + "\n")
+    sr = json.load(open(os.path.join(A, "sources", "audits.json"))).get("second_reading")
+    if sr:
+        rows = [r for r in C if r.get("second_reader")]
+        w("SECOND_READING.md", "# Blind second reading\n\n" + STATUS + "\n\nSession %s classified %d key claims from their sources without seeing this atlas, and locked its answers (sha256 `%s`) before the comparison. Agreement: **%d of %d**.\n\n**Rule:** %s.\n\n" % (sr["reader"], sr["claims"], sr["locked_sha256"], sr["agree"], sr["claims"], sr["rule"]) +
+          table(sorted(rows, key=lambda r: r["claim_id"]), [("Claim", lambda r: "`%s`" % esc(r["claim_id"])), ("First reader (b08152)", lambda r: str(r["first_reader"]["class"])),
+                ("Second reader (46911a, blind)", lambda r: str(r["second_reader"]["class"])), ("Used", lambda r: "**%d**" % r["class"]),
+                ("Second reader's reason", lambda r: esc(r["second_reader"]["reason"], 300))]))
     with open(os.path.join(A, "CLAIMS_LEDGER.json"), "w") as f: json.dump(D, f, indent=1, ensure_ascii=False)
     print("pages written;", len(C), "claims;", sum(1 for r in C if not r["class_basis"].startswith("rule")), "claim cards")
 
@@ -102,7 +109,9 @@ def fill(A, narrative_dir, imp1_seed):
          "N_HAND": hand, "N_README": readme, "N_HANDALL": hand + readme, "N_PRIVATE": sum(1 for r in C if not r.get("evidence_url")),
          "N_PUBLIC": sum(1 for r in C if r.get("evidence_url")), "N_VPASS": D["dashboard"]["reproducible_packages_verifier_pass"],
          "N_FAILED": sum(1 for r in C if r["class"] == 6), "N_INCONC": sum(1 for r in C if r["class"] == 5),
-         "N_REPOS": cov["public_repositories_listed"], "IMP1_SEED": imp1_seed,
+         "N_REPOS": cov["public_repositories_listed"], "IMP1_SEED": imp1_seed, "N_C2": sum(1 for r in C if r["class"] == 2),
+         "N_AGREE": json.load(open(os.path.join(A, "sources", "audits.json")))["second_reading"]["agree"],
+         "N_READ": json.load(open(os.path.join(A, "sources", "audits.json")))["second_reading"]["claims"],
          "N_LINKS": sum(1 for l in open(os.path.join(A, "REPRODUCTIONS", "evidence_link_check_2026-12-17.txt")) if l.strip()),
          "N_DEAD": sum(1 for l in open(os.path.join(A, "REPRODUCTIONS", "evidence_link_check_2026-12-17.txt")) if l.strip() and not l.startswith("200 ")),
          "DASHBOARD": open(os.path.join(A, "DASHBOARD.md")).read().split("\n", 4)[4].strip()}

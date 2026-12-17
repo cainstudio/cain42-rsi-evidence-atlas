@@ -100,7 +100,7 @@ def main(census_dir, hq_reg, ledger_path, sources_meta, out_dir):
                 by[cid] = {"claim_id": cid, "study": a["study"], "source": "hand-audit", "duplicate": False}; rows.append(by[cid])
             r = by[cid]; r.update({k: v for k, v in a.items() if k not in ("claim_ids",)})
             if not r.get("evidence_url") and (r.get("repository") or "").startswith("http"): r["evidence_url"] = r["repository"]
-            r["class_basis"] = ("README-level hand classification of a repository found by the scan (b08152, %s); code not re-run" if a.get("basis_note") else "hand forensic audit (b08152, %s)") % audits["date"]; r["duplicate"] = r.get("duplicate", False) and cid != a["claim_ids"][0]
+            r["class_basis"] = a["class_basis_override"] if a.get("class_basis_override") else ("README-level hand classification of a repository found by the scan (b08152, %s); code not re-run" if a.get("basis_note") else "hand forensic audit (b08152, %s)") % audits["date"]; r["duplicate"] = r.get("duplicate", False) and cid != a["claim_ids"][0]
     for r in rows:
         if r["class"] is None and not r["duplicate"]: r["class"] = 5; r["class_basis"] += "; unclassified -> 5 until audited"
         r["class_name"] = CLASSES.get(r["class"]) if r["class"] else None

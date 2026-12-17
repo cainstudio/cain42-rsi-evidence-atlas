@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**Class 5: INCONCLUSIVE** (hand forensic audit (b08152, 2026-12-17))
+**Class 5: INCONCLUSIVE** (two readers disagreed (b08152: class 5; 46911a blind: class 4); class 5 used under the rule: less RSI credit wins; among no-credit classes the second reader's more specific reason is used)
 
 - **study:** Stream V2 (HDA-1 package)
 - **repository:** https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence
