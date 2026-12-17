@@ -52,7 +52,8 @@ the hashed copies.
 ## 6. Verdict
 
 The KSR-147 publication package is **complete, self-hashed, and public-safe**. It corrects the KSR-146 R7
-conclusion transparently without deleting or rewriting any historical artifact. Independent external
-replication remains **0 / NOT OBTAINED**.
+conclusion transparently without deleting or rewriting any historical artifact. Independent scientific
+replication of RSI has **not been obtained** (outside checks of other parts: Darla Brown, signed KSR-81R engine
+reproduction; Amanda, signed paid offline review).
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**

@@ -19,9 +19,11 @@ The KSR-146 R7 reliability-gate method (design-effect-adjusted Clopper–Pearson
 | KSR-147 reliability generalization | FAILED UNDER TESTED CONDITIONS |
 | Conservative ICC floor | PROMISING, POWER COST DISCLOSED |
 | Improvement mechanisms A–J | DESIGNED, NOT EXPERIMENTALLY VALIDATED |
-| External replication | 0 / NOT OBTAINED |
+| Independent scientific replication of RSI | NOT OBTAINED (outside checks so far: Darla Brown, signed KSR-81R engine reproduction; Amanda, signed paid offline review) |
 | AGI | NOT ESTABLISHED |
 | LEVEL E | NOT ESTABLISHED |
+
+→ Also published 17 Dec: **[KSR-144](research/KSR-144/)** (design) · **[KSR-145](research/KSR-145/)** (SELFMOD-1 scoring: NOT ESTABLISHED) · **[KSR-146](research/KSR-146/)** (clean-room verifier; R7, later disproven) · **[SELFMOD-1 raw rows](research/SELFMOD-1-RAW/)** (rerun the scoring yourself)
 
 → **[KSR-147 evidence](research/KSR-147/)** · [generalization disclosure](research/KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [correction register](SCIENTIFIC_CORRECTIONS.md) · [research index](research/index.md)
 

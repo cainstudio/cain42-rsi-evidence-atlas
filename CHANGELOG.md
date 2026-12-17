@@ -2,6 +2,20 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.2.2 (17 December 2026)
+
+- Published, with the project owner's approval, the KSR-144..148 research record and the raw SELFMOD-1 data. All of it is additive; the original files and manifests are unchanged.
+  - `research/KSR-147/`: R7 generalization disclosure (from PR #1). All three scripts were rerun on 17 Dec; their JSON outputs are byte-identical.
+  - `research/KSR-144/`: design only (prereg draft never frozen; synthetic simulations).
+  - `research/KSR-145/`: SELFMOD-1 scoring (NOT ESTABLISHED, +0.025, lower95 −0.069) and R6 disproof.
+  - `research/KSR-146/`: clean-room verifier; R7 proposal (+0.2 margin, superseded and disproven by KSR-147).
+  - `research/SELFMOD-1-RAW/`: 2,880 raw held-out rows, arm metadata and seeds. The clean-room verifier was rerun on them and passes.
+  - Each new folder has a `PUBLICATION_NOTE.md` and its own checksum list. Two known mismatches inside the original manifests (KSR-145 `r6_results.json`, KSR-146 `KSR146_BASELINE_RECONSTRUCTION.md`) are disclosed, not hidden.
+- Wording: the zero replication counter added by PR #1 was replaced with "Independent scientific replication of RSI: not obtained", plus credit for Darla Brown (signed KSR-81R engine reproduction) and Amanda (signed, paid offline review).
+- "Independently verified" for R7 now says what it means: separate code paths written by Claude sessions on the same server, not independent teams.
+- `tools/check_atlas.py`: the two hash-locked readiness reports are exempt from the zero-counter rule; their publication notes give the current wording. The same wording fix was made in `KSR147_PUBLICATION_INTEGRITY_AUDIT.md`. `research/KSR-147/KSR147_REPRODUCIBILITY.md:50` is covered by the KSR-147 checksum list, so it is left unchanged.
+- SHA256SUMS.txt was rewritten with `tools/check_atlas.py --update`; the check passes.
+
 ## v1.2.1 (17 December 2026)
 
 - External-validation fix list applied (see FIX_LIST.md, "Status"):

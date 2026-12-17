@@ -1,0 +1,18 @@
+{
+  "schema": "cain42.ksr146.mechanism_registry.v1",
+  "status": "DESIGN STAGE - NOT EXECUTED",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "mechanisms": [
+    {"id": "A", "name": "adaptive_diagnosis", "bottleneck": 2, "hypothesis": "ranking weaknesses by future-gain constraint improves meta spend", "control": "uniform_diagnosis", "criterion": "downstream_gain > control at equal meta budget", "status": "NOT TESTED", "result": null},
+    {"id": "B", "name": "novelty_aware_invention", "bottleneck": 7, "hypothesis": "suppressing rediscovery yields genuinely new primitives", "control": "no_novelty_filter", "criterion": "fewer rediscoveries, more new primitives", "status": "NOT TESTED", "result": null},
+    {"id": "C", "name": "causal_proposal_generation", "bottleneck": 3, "hypothesis": "proposing at the identified bottleneck improves accepted-edit transfer", "control": "RANDOM_EDIT", "criterion": "higher held-out transfer of accepted edits", "status": "NOT TESTED", "result": null},
+    {"id": "D", "name": "adaptive_experimentation", "bottleneck": 4, "hypothesis": "spending eval budget by uncertainty/IG improves accept decisions", "control": "fixed_eval_schedule", "criterion": "more accurate accepts per op", "status": "NOT TESTED", "result": null},
+    {"id": "E", "name": "meta_evaluation", "bottleneck": 4, "hypothesis": "predicting proposal success improves the improver", "control": "no_predictor", "criterion": "accept decisions predict held-out better", "status": "NOT TESTED", "result": null},
+    {"id": "F", "name": "knowledge_inheritance", "bottleneck": 6, "hypothesis": "retaining verified + retiring harmful avoids regressions", "control": "inherit_everything", "criterion": "no regression, sustained gain", "status": "NOT TESTED", "result": null},
+    {"id": "G", "name": "cross_domain_transfer", "bottleneck": 5, "hypothesis": "discoveries generalize beyond origin domain", "control": "no_transfer", "criterion": "KSR-144 transfer protocol", "status": "NOT TESTED", "result": null},
+    {"id": "H", "name": "improvement_mechanism_modification", "bottleneck": 8, "hypothesis": "improving the selection process is second-order", "control": "fixed_M", "criterion": "M_edited beats M0 (H3)", "status": "NOT TESTED", "result": null},
+    {"id": "I", "name": "failure_driven_discovery", "bottleneck": 7, "hypothesis": "verified failures generate novel hypotheses", "control": "ignore_failures", "criterion": "novel hypotheses from failures", "status": "NOT TESTED", "result": null},
+    {"id": "J", "name": "architecture_level_improvement", "bottleneck": 8, "hypothesis": "extending the edit space breaks the invention bottleneck", "control": "frozen_grammar", "criterion": "reaches edits frozen grammar cannot", "status": "NOT TESTED", "result": null}
+  ],
+  "note": "All mechanisms are DESIGN ONLY. No result is recorded until a controlled, authorized run produces one. This registry is a ledger, not a claims register."
+}
