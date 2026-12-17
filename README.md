@@ -6,6 +6,25 @@ A comprehensive, source-linked, reproducible record of CAIN-42's recursive self-
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
+## 📌 LATEST RESEARCH: KSR-147 (17 December 2026) — statistical correction
+
+The KSR-146 R7 reliability-gate method (design-effect-adjusted Clopper–Pearson with a **+0.2 ICC margin**) has been **independently verified NOT to generalize**. Three independent engines converge: at ICC 0.5 coverage falls to **0.920**, at ICC 0.6 to **0.876** (required: 0.95). The permutation/cluster-t safeguard adds **no measurable coverage**. The conservative ICC floor 0.5 is valid only up to ICC 0.5 and has **zero gate power** (intervals ≈3× wider). Cluster escalation only rescued the tested method at ≈500 clusters.
+
+| Research dimension | Current status |
+|---|---|
+| First-order self-improvement | NOT ESTABLISHED by SELFMOD-1 |
+| Second-order RSI | NOT ESTABLISHED |
+| R6 estimator | DISPROVEN |
+| KSR-146 R7 calibration | NOT VALIDATED FOR GENERAL USE |
+| KSR-147 reliability generalization | FAILED UNDER TESTED CONDITIONS |
+| Conservative ICC floor | PROMISING, POWER COST DISCLOSED |
+| Improvement mechanisms A–J | DESIGNED, NOT EXPERIMENTALLY VALIDATED |
+| External replication | 0 / NOT OBTAINED |
+| AGI | NOT ESTABLISHED |
+| LEVEL E | NOT ESTABLISHED |
+
+→ **[KSR-147 evidence](research/KSR-147/)** · [generalization disclosure](research/KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [correction register](SCIENTIFIC_CORRECTIONS.md) · [research index](research/index.md)
+
 Outside verification so far: **Darla Brown** made a signed reproduction of the frozen KSR-81R engine (14 of 14 main checks; this reproduces the engine, and KSR-81R's own second-order claim failed). **Amanda** made a signed, paid offline review (165 checks across 100 repositories); that is a review, not a re-run. **No independent scientific replication of any RSI result exists yet.** Every RSI result below is an internal study.
 
 Built 17 December 2026 by Claude sessions working for FIRME AI (registry and pages: session b08152; repository scan: session cbace5). Every number in the dashboard is computed from [`COMPLETE_EVIDENCE_INDEX.json`](COMPLETE_EVIDENCE_INDEX.json) by [`tools/make_atlas.py`](tools/make_atlas.py).
