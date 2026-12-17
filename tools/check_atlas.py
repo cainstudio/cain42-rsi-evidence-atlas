@@ -4,7 +4,7 @@
   python3 -I tools/check_atlas.py --update   (maintainers) rewrite SHA256SUMS.txt after a rebuild
 Checks: (1) every file matches SHA256SUMS.txt; (2) the dashboard stored in the registry equals counts recomputed from
 the claim rows, and DASHBOARD.md shows those numbers; (3) every hand-classified claim has a card in EXPERIMENTS/;
-(4) no claim is above class 3 without a hand audit; (5) no page prints a bare zero replication counter;
+(4) no claim is above class 3 without a hand audit; (5) no page prints a bare zero replication counter (manifest-locked files and quoted old wording excepted);
 (6) every class-2 claim states what it is missing."""
 import collections, hashlib, json, os, re, sys
 
@@ -53,12 +53,15 @@ def main():
             bad.append("rule-mapped claim above class 3: " + r["claim_id"])
         if r["class"] == 2 and not (r.get("missing_for_class_1") or r.get("source_reason")): bad.append("class 2 without what is missing: " + r["claim_id"])
     zero = re.compile(r"(replications?\W{0,3}(:|=|\|)\s*\**0\b)|(\b0\s+(independent\s+)?(external\s+)?replications?)", re.I)
+    # Files locked byte for byte by an original evidence manifest keep their historical wording; their folder's
+    # PUBLICATION_NOTE.md gives the current wording. A line that quotes old wording inside double quotes is allowed.
+    locked = ("research/KSR-145/KSR145_FINAL_READINESS_REPORT.md", "research/KSR-146/KSR146_FINAL_READINESS_REPORT.md")
     for p in files():
-        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")) and p not in ("EXTERNAL_VALIDATION/FIX_LIST.md",
-            # hash-locked original records published unchanged; their PUBLICATION_NOTE.md gives the current wording
-            "research/KSR-145/KSR145_FINAL_READINESS_REPORT.md", "research/KSR-146/KSR146_FINAL_READINESS_REPORT.md"):
+        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")) and p not in ("EXTERNAL_VALIDATION/FIX_LIST.md",) + locked:
             for i, l in enumerate(open(os.path.join(A, p), errors="replace"), 1):
-                if zero.search(l): bad.append("zero replication counter in %s:%d" % (p, i))
+                m = zero.search(l)
+                if m and not re.search(r'"[^"]*' + re.escape(m.group(0)) + r'[^"]*"', l):
+                    bad.append("zero replication counter in %s:%d" % (p, i))
     for b in bad: print("PROBLEM:", b)
     print("checked %d files, %d claims (%s)" % (len(listed), len(C), ", ".join("%s %d" % (k, v) for k, v in recomputed.items())))
     print("ATLAS CHECK PASS" if not bad else "ATLAS CHECK FAIL"); sys.exit(1 if bad else 0)

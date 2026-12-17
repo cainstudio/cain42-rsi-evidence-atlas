@@ -1,0 +1,56 @@
+name: verify-evidence
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"   # weekly: catches upstream links that disappear
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Atlas integrity (hashes, counts, cards, wording)
+        run: python3 -I tools/check_atlas.py
+      - name: Relative links and anchors
+        run: python3 -I tools/check_links.py
+      - name: Evidence package manifests
+        run: |
+          set -e
+          (cd research/KSR-147 && sha256sum -c SHA256SUMS.txt)
+          for d in KSR-144 KSR-145 KSR-146; do (cd research/$d && sha256sum -c PUBLICATION_SHA256SUMS.txt); done
+          (cd research/SELFMOD-1-RAW && sha256sum -c SHA256SUMS.txt)
+      - name: Remote links (informational)
+        if: github.event_name == 'schedule'
+        run: python3 -I tools/check_links.py --remote
+  reproduction-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: HDA-1 / Stream V2 / RSI-SO-1 offline verifier (expects 17/17)
+        run: |
+          git clone --quiet https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence.git hda
+          git -C hda checkout --quiet b18e5baa00d6ee5801e593961784df5dc4a246b0
+          M=hda/CAIN42_HDA1_RSI_MISSION_2026-12-11
+          python3 -I $M/CAIN_REPRODUCTION_PACKAGE/verify_mission_offline.py $M hda | tee v.out
+          grep -q "OVERALL: PASS (17/17)" v.out
+      - name: SELFMOD-1 scoring from the published raw rows
+        run: |
+          python3 -m pip install --quiet numpy scipy
+          cd research && python3 -I KSR-146/KSR146_CLEAN_ROOM_VERIFIER/verify.py SELFMOD-1-RAW/heldout.jsonl SELFMOD-1-RAW/arms_meta.json SELFMOD-1-RAW/seeds.txt | tee ../sm.out
+          grep -q "^PASS" ../sm.out
+      - name: KSR-147 R7 engines (byte-identical with numpy 2.3.5 / scipy 1.16.3)
+        # Other library versions may change the last digits; then compare the numbers, not the bytes.
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet numpy==2.3.5 scipy==1.16.3
+          cd research/KSR-147
+          for s in r7_generalization r7_independent_verify r7_escalation_and_power; do python3 $s.py > /dev/null; done
+          sha256sum -c SHA256SUMS.txt

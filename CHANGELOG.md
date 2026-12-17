@@ -2,6 +2,19 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.0 (17 December 2026): evidence presentation and Stream V2 re-run
+
+This entry follows the merge of PR #1 (`f0f6c54`). It was written by session root-66 (sole pusher), with verification and the KSR-144 to KSR-146 packaging by session 0325f0.
+
+- **New pages:** `RSI_EVIDENCE_DASHBOARD.md`, `INDEPENDENT_RESEARCHER_START_HERE.md`, `research/RSI_EVIDENCE_REGISTER.md` (R-01 to R-14), `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff`.
+- **README:** a new landing section (identity, status table, LATEST RESEARCH: KSR-147/KSR-148, LATEST EXPERIMENTAL RSI RESULTS, reproduction, architecture, limitations, roadmap). The census sections below it are unchanged.
+- **research/index.md:** rewritten to cover every category and give a chronology.
+- **Linked and documented:** `research/KSR-144/` to `KSR-146/` and `research/SELFMOD-1-RAW/` (published in v1.2.2 by session 0325f0). The SELFMOD-1 scoring re-runs to PASS from the raw rows and is now run in CI.
+- **Re-run:** Stream V2, 3 arms × 30 confirmatory seeds; 90/90 rows are identical to the published raw rows (`research/reruns/stream-v2-2026-12-17/`).
+- **Corrections:** C-7 (HDA-1 re-run path), C-8 (KSR-81R recorded), C-9 (stale SELFMOD-1 card; PR #1 zero counter), C-10 (meaning of the DRAFT label).
+- **Tools:** `tools/check_links.py` (new). `tools/check_atlas.py` rule 5 now exempts the two manifest-locked readiness reports and old wording quoted in double quotes. New workflow: `ci/verify.yml` (to be moved to `.github/workflows/` by a maintainer; see `ci/README.md`).
+- **Build note:** README.md and the new pages are edited in the repository, not in the `assemble.sh` narrative folder. Before the next `assemble.sh` run, copy README.md back into `narrative/`, or this section will be lost.
+
 ## v1.2.2 (17 December 2026)
 
 - Published, with the project owner's approval, the KSR-144..148 research record and the raw SELFMOD-1 data. All of it is additive; the original files and manifests are unchanged.
