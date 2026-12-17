@@ -54,7 +54,7 @@ def main():
         if r["class"] == 2 and not (r.get("missing_for_class_1") or r.get("source_reason")): bad.append("class 2 without what is missing: " + r["claim_id"])
     zero = re.compile(r"(replications?\W{0,3}(:|=|\|)\s*\**0\b)|(\b0\s+(independent\s+)?(external\s+)?replications?)", re.I)
     for p in files():
-        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")):
+        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")) and p not in ("EXTERNAL_VALIDATION/FIX_LIST.md",):
             for i, l in enumerate(open(os.path.join(A, p), errors="replace"), 1):
                 if zero.search(l): bad.append("zero replication counter in %s:%d" % (p, i))
     for b in bad: print("PROBLEM:", b)

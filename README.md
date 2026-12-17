@@ -10,6 +10,8 @@ Outside verification so far: **Darla Brown** made a signed reproduction of the f
 
 Built 17 December 2026 by Claude sessions working for FIRME AI (registry and pages: session b08152; repository scan: session cbace5). Every number in the dashboard is computed from [`COMPLETE_EVIDENCE_INDEX.json`](COMPLETE_EVIDENCE_INDEX.json) by [`tools/make_atlas.py`](tools/make_atlas.py).
 
+**Outside validation, audited 17 Dec 2026:** two outside people have run CAIN-42 code and signed the result. Amanda ran 165 offline verifiers (paid). Darla Brown reproduced the frozen KSR-81R engine. Nobody outside has replicated an RSI result. See [EXTERNAL_VALIDATION/AUDIT_REPORT.md](EXTERNAL_VALIDATION/AUDIT_REPORT.md).
+
 ## The answer in five lines
 
 1. **What has CAIN-42 demonstrated?** Many first-order gains in constructed task worlds at equal compute: learning from its own finds, inheriting them, and inventing reusable parts. Once, an improver that had been evolved was better at improving solvers (IMPROVER-1).

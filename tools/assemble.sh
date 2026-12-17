@@ -19,5 +19,6 @@ cp repro/inf1_ledger/lineage.json $A/GENERATIONS/genesis_lineage.json
 cp repro/inf1_ledger/inf1_generations.json $A/GENERATIONS/
 cp repro/link_check.txt $A/REPRODUCTIONS/evidence_link_check_2026-12-17.txt
 python3 -I make_atlas.py $A narrative ${IMP1_SEED:-5001}
+python3 -I -B $A/EXTERNAL_VALIDATION/external_validation_check.py
 python3 -I $A/tools/check_atlas.py --update > /dev/null 2>&1 || true
 python3 -I $A/tools/check_atlas.py

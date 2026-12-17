@@ -2,6 +2,20 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.2.0 (17 December 2026)
+
+- New folder EXTERNAL_VALIDATION/: the independent validation and external replication audit, with:
+  - a registry of outside work (4 records: Amanda ×2, a reported unverified run, Darla Brown);
+  - the A–G classification matrix, computed and checked by a script;
+  - 67 public zero statements, each classified;
+  - a fix list.
+- Findings:
+  - Outside checks exist for components, artifacts and one experiment (KSR-81R).
+  - There is no outside replication of an RSI result, and none of the complete system.
+  - No outside party's independence is established by evidence.
+  - The replication kit's BOUND-6 verifier cannot run as published.
+  - SELFMOD-1 was incomplete at the time of the audit and has no result yet.
+
 ## v1.1.0 (17 December 2026)
 
 - Blind second reading by session 46911a (answers locked as sha256 `7f9ba9c2…` before comparison). It agreed with this atlas on 9 of 16 key claims. Under the published rule, disagreements now use the reading that gives less RSI credit:

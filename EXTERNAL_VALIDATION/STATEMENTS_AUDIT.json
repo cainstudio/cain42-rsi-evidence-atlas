@@ -1,0 +1,672 @@
+[
+ {
+  "repo": "CAIN-42-PROJECT-GENESIS-INFINITY",
+  "file": "README.md",
+  "line": 4,
+  "repo_created": "2026-12-17",
+  "text": "**Independent external replications of this work: 0** (Darla Brown's independent reproduction covers KSR-81R only; Amanda's offline review is credited in the predecessor repositories). Everything here is internal work by Claude sessions on the CAIN-42 server.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "living page: replace the counter with scoped wording",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-agentic-75",
+  "file": "README.md",
+  "line": 22,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "outdated_in_reviewed_scope",
+  "action": "dated note: Amanda's paid offline review (8 Dec 2026) ran this repository's verifiers; it is not an audit of the product and not a replication",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-agi-rsi-claim-audit",
+  "file": "README.md",
+  "line": 17,
+  "repo_created": "2026-12-04",
+  "text": "| ≥1 external attestation | **0** |",
+  "classification": "outdated_in_reviewed_scope",
+  "action": "dated note: Amanda's paid offline review (8 Dec 2026) ran this repository's verifiers; it is not an audit of the product and not a replication",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-agi-rsi-claim-audit",
+  "file": "README.md",
+  "line": 56,
+  "repo_created": "2026-12-04",
+  "text": "- No external reviewer; no third-party audit; 0 external attestations.",
+  "classification": "outdated_in_reviewed_scope",
+  "action": "dated note: Amanda's paid offline review (8 Dec 2026) ran this repository's verifiers; it is not an audit of the product and not a replication",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-claim-cross-host-durability",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** No WAN partition, no multi-operator quorum, no hardware attestation. The notarizing quorum is four in-process PBFT engines. No external reviewer.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-claim-discovery-allocation",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** The effects are simulated microcosms except where stated (SIA-11R reads real CLADDER rows). The SESOI is declared by the study. No external reviewer.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-claim-governed-memory",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** Constructed microcosms; deterministic agents, not LLM agents; one host (except the named two/three-host studies, which share one administrative domain); no customer workload; no external reviewer.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-claim-inheritance",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** It does not show unbounded or compounding self-improvement, nor transfer to an external benchmark. The families are constructed; the candidate grammars are operator-declared; no external reviewer has signed.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-claim-model-proposed-rsi",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** Live-model calls are not reproducible byte-for-byte; caches and model versions matter. The tasks are constructed. No external reviewer.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-claim-poison-boundary",
+  "file": "README.md",
+  "line": 14,
+  "repo_created": "2026-12-04",
+  "text": "- **What it does not prove:** Adversaries are declared and weak (hash-selected or boundary-targeted), not optimal. Quorums are modelled; roots and run ids are pinned out of band. No external reviewer.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-external-validation",
+  "file": "README.md",
+  "line": 9,
+  "repo_created": "2026-12-04",
+  "text": "| 2. External replication of compounding beyond two steps at a matched budget | **Not met** | Replication kit + pinned rows published for RSI-PD-1 / RSI-SEL-1 / RSI-REP-1; no outside replication yet |",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-falsework",
+  "file": "README.md",
+  "line": 22,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-formal-assurance",
+  "file": "README.md",
+  "line": 17,
+  "repo_created": "2026-12-03",
+  "text": "These are evidence and verifiers, not the implementation, which is FIRME AI CORPORATION IP. The work was done by the same team that wrote the code. There has been **no third-party audit and no external reviewer yet**. Validators are vendor-operated in one administrative domain. Read each folder's README and limitations before quoting.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-independent-review",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-07",
+  "text": "| What is the biggest limitation? | The strongest records are record-level verifiable only, on constructed tasks generated by the same programme, on one host, with no external task generator, no blinded external judge and no external replication. |",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-keystone",
+  "file": "README.md",
+  "line": 31,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr43-compositional-compounding",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed substrate; declared routing components; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr44-five-operator-chain",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed world; declared operators; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr45-memory-chain",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed latent-block world; declared operator classes; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr46-nonstationary-chain",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed deterministic regime cycle; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr47-hmm-adaptation",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed HMM; large effect but not SESOI-powered; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr48-51-synthesis-nulls",
+  "file": "README.md",
+  "line": 25,
+  "repo_created": "2026-12-05",
+  "text": "Constructed boolean/routing DSLs; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr52-corpus-synthesis",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "Constructed boolean DSL; corpus and held-out share a motif distribution; no external reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-ksr81r-blinded-novelty-review",
+  "file": "README.md",
+  "line": 9,
+  "repo_created": "2026-12-06",
+  "text": "**Current External Review Status:** `PENDING` (0 external reviews completed).",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-mcpgate",
+  "file": "README.md",
+  "line": 36,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-model-rsi-repairs",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-nullius-verifiers",
+  "file": "README.md",
+  "line": 15,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-omega-seal",
+  "file": "README.md",
+  "line": 22,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-pbft-cluster",
+  "file": "README.md",
+  "line": 25,
+  "repo_created": "2026-12-03",
+  "text": "These are evidence and verifiers, not the implementation, which is FIRME AI CORPORATION IP. The work was done by the same team that wrote the code. There has been **no third-party audit and no external reviewer yet**. Validators are vendor-operated in one administrative domain. Read each folder's README and limitations before quoting.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-proof-carrying-agency",
+  "file": "README.md",
+  "line": 17,
+  "repo_created": "2026-12-03",
+  "text": "These are evidence and verifiers, not the implementation, which is FIRME AI CORPORATION IP. The work was done by the same team that wrote the code. There has been **no third-party audit and no external reviewer yet**. Validators are vendor-operated in one administrative domain. Read each folder's README and limitations before quoting.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-proofloop",
+  "file": "README.md",
+  "line": 32,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-real-workloads",
+  "file": "README.md",
+  "line": 24,
+  "repo_created": "2026-12-03",
+  "text": "This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-rsi-artifact-evidence",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-evidence-2026-12-09",
+  "file": "README.md",
+  "line": 69,
+  "repo_created": "2026-12-09",
+  "text": "- **Independent review.** All of the above is same-team; no external reviewer, no independent reproduction.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-evidence-failures",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-evidence-hub",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-exp-002",
+  "file": "README.md",
+  "line": 42,
+  "repo_created": "2026-12-04",
+  "text": "Constructed domain; one fixed heuristic (usage count); study-signed, not OMEGA-sealed; 0 external review. It does not test a learned retention policy, a larger budget, or an external benchmark.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-rsi-filled-memory",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-loop-capacity",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-mission-2026-12-12",
+  "file": "README.md",
+  "line": 85,
+  "repo_created": "2026-12-11",
+  "text": "- No independent external replication.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-representation-capacity",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-rsi-task-distribution",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-superorganism-replication",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-04",
+  "text": "public benchmark). Same team wrote the engines and verifiers. **0 external attestations.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain-42-swarm-workforce",
+  "file": "README.md",
+  "line": 17,
+  "repo_created": "2026-12-03",
+  "text": "These are evidence and verifiers, not the implementation, which is FIRME AI CORPORATION IP. The work was done by the same team that wrote the code. There has been **no third-party audit and no external reviewer yet**. Validators are vendor-operated in one administrative domain. Read each folder's README and limitations before quoting.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain-42-vagi-agents",
+  "file": "README.md",
+  "line": 22,
+  "repo_created": "2026-12-03",
+  "text": "These are evidence and verifiers, not the implementation, which is FIRME AI CORPORATION IP. The work was done by the same team that wrote the code. There has been **no third-party audit and no external reviewer yet**. Validators are vendor-operated in one administrative domain. Read each folder's README and limitations before quoting.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-compound-engine",
+  "file": "README.md",
+  "line": 7,
+  "repo_created": "2026-12-05",
+  "text": "Constructed worlds; no independent reproduction. See manifest/Merkle and raw JSON.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-evidence-ksr48-hmm",
+  "file": "README.md",
+  "line": 7,
+  "repo_created": "2026-12-05",
+  "text": "Constructed worlds; no independent reproduction. See manifest/Merkle and raw JSON.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-evidence-ksr49-sample-efficiency",
+  "file": "README.md",
+  "line": 7,
+  "repo_created": "2026-12-05",
+  "text": "Constructed worlds; no independent reproduction. See manifest/Merkle and raw JSON.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-evidence-ksr50-synthesis",
+  "file": "README.md",
+  "line": 7,
+  "repo_created": "2026-12-05",
+  "text": "Constructed worlds; no independent reproduction. See manifest/Merkle and raw JSON.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-ksr87",
+  "file": "README.md",
+  "line": 13,
+  "repo_created": "2026-12-06",
+  "text": "| does the KSR-85/86 binary operator reproduce them? | **0 / 31** |",
+  "classification": "false_positive",
+  "action": "none",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-negative-lineage",
+  "file": "README.md",
+  "line": 7,
+  "repo_created": "2026-12-05",
+  "text": "Constructed worlds; no independent reproduction. See manifest/Merkle and raw JSON.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-public-disclosure",
+  "file": "README.md",
+  "line": 48,
+  "repo_created": "2026-12-11",
+  "text": "- Independent replications: **0**. Live-engine reproductions: **0**.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain42-rsi-bench-lineage1-2026-12-14",
+  "file": "README.md",
+  "line": 111,
+  "repo_created": "2026-12-14",
+  "text": "- No external replication. Internal replay and sealing are not replication.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-rsi-compounding",
+  "file": "README.md",
+  "line": 26,
+  "repo_created": "2026-12-05",
+  "text": "- No independent reproduction (G7 BLOCKED).",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-rsi-line-evidence-2026-12-13",
+  "file": "README.md",
+  "line": 24,
+  "repo_created": "2026-12-13",
+  "text": "- **Not an external replication.** Every verifier is same-team. Verified external replications: **0**.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain42-rsi-line-evidence-2026-12-13",
+  "file": "README.md",
+  "line": 150,
+  "repo_created": "2026-12-13",
+  "text": "| External scientific review | unaffiliated peer review | **0** |",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": true
+ },
+ {
+  "repo": "cain42-rsi-resid3-2026-12-13",
+  "file": "README.md",
+  "line": 149,
+  "repo_created": "2026-12-14",
+  "text": "- No external replication (count remains **0**).",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "add a dated note file (README frozen or sealed: check verifier first)",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-rsi",
+  "file": "README.md",
+  "line": 60,
+  "repo_created": "2026-12-06",
+  "text": "no external novelty validation, no independent reproduction. External gates remain **PENDING**.",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for this study; neither outside party covered it",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-supreme-remediation",
+  "file": "README.md",
+  "line": 22,
+  "repo_created": "2026-12-11",
+  "text": "Independent replications: 0.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain42-v8-repro-prim2-xcomp1",
+  "file": "README.md",
+  "line": 4,
+  "repo_created": "2026-12-13",
+  "text": "**This is a reproduction kit, not an external replication. External replications: 0.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain42-v8-repro-reliability",
+  "file": "README.md",
+  "line": 4,
+  "repo_created": "2026-12-13",
+  "text": "**This is a reproduction kit, not an external replication. External replications: 0.**",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain43-genesis",
+  "file": "README.md",
+  "line": 25,
+  "repo_created": "2026-12-11",
+  "text": "Independent replications: 0. External security review: BLOCKED.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "covered by existing EXTERNAL_VERIFICATION.md note (16 Dec); README sealed/frozen, leave unchanged",
+  "note_present": true
+ },
+ {
+  "repo": "cain43-ksr113-124",
+  "file": "README.md",
+  "line": 5,
+  "repo_created": "2026-12-08",
+  "text": "Six frozen, preregistered experiments run on 2026-12-08, with every result published here, including the negative ones. Check the record offline with `python3 -I verify.py` (383 checks); `python3 -I tamper.py` shows that 19 kinds of edits are caught. Independent verifications, reproductions and replications so far: **0**.",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "add a dated note file (README frozen or sealed: check verifier first)",
+  "note_present": false
+ },
+ {
+  "repo": "cain43-rsi-kit4",
+  "file": "README.md",
+  "line": 39,
+  "repo_created": "2026-12-08",
+  "text": "**Bottom line:** first-order improvement is supported. No replicated second-order gain and no",
+  "classification": "false_positive",
+  "action": "none",
+  "note_present": false
+ },
+ {
+  "repo": "CAIN-42-Superorganism",
+  "file": "Discussion #5 title",
+  "line": null,
+  "repo_created": "2026-12-14",
+  "text": "RSI-RESID-3: ... ; 0 external replications",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "edit the title to 'no outside replication of RSI-RESID-3' (living page, owner can edit) or add a comment",
+  "note_present": false
+ },
+ {
+  "repo": "CAIN-42-PROJECT-GENESIS-INFINITY",
+  "file": "commit 43c2794 message",
+  "line": null,
+  "repo_created": "2026-12-17",
+  "text": "... · external replications: 0",
+  "classification": "zero_counter_reads_programme_wide",
+  "action": "commit messages cannot be changed; recorded here",
+  "note_present": false
+ },
+ {
+  "repo": "CAIN-42-PROJECT-GENESIS-INFINITY",
+  "file": "commit 2e55825 message + genesis-v3/RSI_CLAIMS_REGISTRY.json",
+  "line": null,
+  "repo_created": "2026-12-17",
+  "text": "0 RSI replications / 0 independent replications of the RSI hypothesis exist (with KSR-81R reproduction credited)",
+  "classification": "study_scoped_and_true",
+  "action": "none: scoped to the RSI hypothesis and credits the KSR-81R reproduction",
+  "note_present": false
+ },
+ {
+  "repo": "cain42-external-replication-kit-2026-12-14",
+  "file": "REPLICATIONS.json",
+  "line": null,
+  "repo_created": "2026-12-14",
+  "text": "completed 0, attempted 0 (kit submissions)",
+  "classification": "study_scoped_and_true",
+  "action": "none: true for kit submissions; note that BOUND-6 cannot run from the published kit (see report)",
+  "note_present": false
+ }
+]

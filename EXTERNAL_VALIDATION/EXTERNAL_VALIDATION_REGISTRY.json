@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.external_validation_registry.v1",
+ "audit_date": "2026-12-17",
+ "auditor": "Claude session b08152 (same team as CAIN-42; not independent)",
+ "rule": "An entry exists only for work done by someone outside the CAIN-42 team. Internal checks, kits and invitations are not entries. Each entry states what was checked, who did it, the evidence, and whether it is authenticated.",
+ "entries": [
+  {
+   "id": "EXT-001",
+   "date": "2026-12-07",
+   "party": "Amanda (GitHub 1amanda-ctrl; account created 2026-12-07)",
+   "categories": [
+    "A",
+    "D"
+   ],
+   "validated": "cain-42-algorithmic-rsi-evidence (3/3 packaging tests, 34/34 offline bundle verifiers, tamper rejection) and cain42-ksr81r-engine-replay (10/10 offline seal and statistical checks, seeds 1000-1007)",
+   "url": "https://github.com/cainstudio/cain-42-external-review-ledger/blob/9595674003fa9ab3fa546dacb378e55fb6e89bc9/ATTESTATION_1AMANDA_2026-12-07.json",
+   "artifact_sha256": "04f594c699ccb9f8c198fb0e3ec0b8b34d9401c82c8c9f1cbcf6834edfa5e61d",
+   "environment": "aarch64, Termux, Python 3.14",
+   "methodology": "ran published offline verifiers and tamper tests; no engine re-execution",
+   "result": "PASS as signed; the external-reproduction STATUS.json records 10/12 tamper rejections in this run",
+   "outcome": "partial",
+   "authenticated": "Ed25519 signature PASS (verify_ledger.py, re-run 17 Dec 2026)",
+   "independence": "NOT ESTABLISHED: paid $500 by the owner (stated by the owner; not in the signed document)",
+   "limitations": "offline artifact checks only; superseded by EXT-002",
+   "status": "superseded, kept"
+  },
+  {
+   "id": "EXT-002",
+   "date": "2026-12-08",
+   "party": "Amanda (GitHub 1amanda-ctrl)",
+   "categories": [
+    "A",
+    "D"
+   ],
+   "validated": "165 standalone offline verifiers across 100 public cainstudio repositories (the first 100 alphabetically of the 880 listed on 8 Dec: cain-42-a75-001 to cain-42-audit-docs); 3 private-source scripts gated",
+   "url": "https://github.com/cainstudio/cain-42-external-review-ledger/blob/9595674003fa9ab3fa546dacb378e55fb6e89bc9/ATTESTATION_1AMANDA_2026-12-08.json",
+   "mirror": "https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis- @ 832150c",
+   "artifact_sha256": "a29450e4bc174e08795b62c4d73ce55dc4ddc68c5174f28461298e46f59d10b9",
+   "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+   "environment": "aarch64, Termux, Python 3.14",
+   "methodology": "ran each repository's offline verifier (manifests, Merkle roots, Ed25519 seals, tamper rejection, raw statistics)",
+   "result": "PASS (165 verifiers)",
+   "outcome": "successful",
+   "authenticated": "Ed25519 signature PASS (verify_ledger.py: CONSISTENT, re-run 17 Dec 2026)",
+   "independence": "NOT ESTABLISHED: paid $500; the attestation has no commit pins and no independence fields (ledger's own REVIEW_STATUS.json)",
+   "limitations": "checks that published records are intact and self-consistent; it re-runs no experiment, tests no product, and covers 100 of 880 repositories",
+   "status": "current"
+  },
+  {
+   "id": "EXT-003",
+   "date": "2026-12-11",
+   "party": "unnamed reviewer, reported by FIRME AI CORPORATION",
+   "categories": [
+    "C"
+   ],
+   "validated": "KSR-81R frozen engine re-run on an Android phone (Termux), 40 seeds",
+   "url": "https://github.com/cainstudio/cain-43-independent-reproduction/tree/c65c37afa1ba1fd5d9639f6cc711c63335f06b90/reported_runs/2026-12-11",
+   "artifact_sha256": "d4cb016371addd6f3dc57ba4a2da51c8559a440ed638e0c0323f0d7d957724bd (SEED_LINES.json)",
+   "environment": "Android phone, Termux",
+   "methodology": "terminal log supplied by the company; values copied from the log",
+   "result": "REPRODUCED per the log (14/14 primary, 2/2 structural)",
+   "outcome": "reported, not verified",
+   "authenticated": "NO: no signature, no raw output, reviewer not identified",
+   "independence": "not established",
+   "limitations": "may be an earlier run by the same person as EXT-004 (same device type); not counted as a verified reproduction",
+   "status": "unverified submission"
+  },
+  {
+   "id": "EXT-004",
+   "date": "2026-12-15",
+   "party": "Darla Brown (self-declared independent)",
+   "categories": [
+    "C",
+    "E"
+   ],
+   "validated": "KSR-81R frozen engine (frozen code + sealed record + checker): live re-execution, 40 seeds",
+   "url": "https://github.com/cainstudio/cain-43-independent-reproduction/tree/c65c37afa1ba1fd5d9639f6cc711c63335f06b90/external_reproductions/2026-12-15-darla-brown",
+   "zenodo": "https://doi.org/10.5281/zenodo.25246277",
+   "artifact_sha256": "07cf8e87db67177cca500fa2cd76fe4751c07b9ca88b317e5aea0f3356776bbc (ATTESTATION.json)",
+   "environment": "Android 16, aarch64, Termux, Python 3.14.10, 4 workers, 775 s",
+   "methodology": "ran the frozen engine, then the published evaluator; signed the result",
+   "result": "REPRODUCED: 14/14 primary, 2/2 structural, 0 determinism mismatches; 6 secondary null-control deviations disclosed (the team's own clean run shows the same 6)",
+   "outcome": "successful",
+   "authenticated": "Ed25519 signature 11/11 PASS (verify_attestation.py, re-run 17 Dec 2026); signing key is not a CAIN key",
+   "independence": "self-declared in the signed attestation; not checked by this audit",
+   "limitations": "Zenodo holds only the attestation and a digest; raw seed output and logs are not public. It re-runs frozen code: it shows the same code gives the same numbers on another device, not a new implementation. KSR-81R's corrected result shows no second-order gain at equal compute (+0.0433, below the 0.05 bar), so this does not replicate an RSI result.",
+   "status": "current"
+  }
+ ],
+ "searched_and_found_nothing": [
+  "GitHub issues and pull requests in every cainstudio repository by anyone other than cainstudio: 18, all dependabot",
+  "GitHub Discussions in CAIN-42-Superorganism (10): no outside comments",
+  "Forks of cainstudio repositories: 3, all by 1amanda-ctrl (EXT-001/002)",
+  "GitHub repository search for cain-42 / cain42 outside cainstudio: only Amanda's audit repository",
+  "External replication kit (BOUND-6, GRAM-2, SCHEMA-2) REPLICATIONS.json: 0 attempted, 0 completed",
+  "Hugging Face (models, datasets, spaces by cainstudio or named cain-42): none",
+  "Zenodo search for CAIN-42: only record 25246277 (EXT-004)",
+  "Third-party tests of MCPGate, ClawX or CAIN Studio: none found; the product evidence repositories say no third-party audit has been made"
+ ],
+ "not_searched": [
+  "the three websites' private analytics or email",
+  "private repositories (28; counted, not read)",
+  "non-public channels (email, chat) where a reproduction could have been reported"
+ ]
+}
