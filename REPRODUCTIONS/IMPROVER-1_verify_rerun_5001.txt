@@ -1,0 +1,8 @@
+17:23:31
+file hashes: match
+24 lineage records checked
+planned tests: reproduced exactly
+1 lineage(s) rescored from the recorded improvers
+lineage 5001: repeated exactly
+PASS
+17:41:42

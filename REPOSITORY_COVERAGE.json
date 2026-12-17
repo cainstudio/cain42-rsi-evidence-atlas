@@ -1,0 +1,17 @@
+{
+ "account": "cainstudio (GitHub user account, not an organization)",
+ "public_repositories_listed": 954,
+ "private_repositories": "count only, see private_count.txt",
+ "scan_levels": {
+  "inventory": "GitHub metadata for every public repo",
+  "evidence_discovery_scan": "full file list (git tree, default branch) + README text, regex markers",
+  "not_done_at_this_level": "file contents other than README, history of older commits, releases/tags"
+ },
+ "counts": {
+  "scanned": 953,
+  "B_rsi_related_text_or_code": 299,
+  "C_other": 586,
+  "A_experiment_package": 69,
+  "tree_error": 1
+ }
+}

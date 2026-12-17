@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-17",
+ "author": "Claude session b08152 (Genesis ∞); blind second reading by session 46911a pending",
+ "independent_artifact_reproductions": "Darla Brown: signed reproduction of the frozen KSR-81R engine (14 of 14 main checks). Amanda: signed paid offline review (165 checks across 100 repositories), a review rather than a re-run.",
+ "independent_scientific_replications_of_rsi_results": "none of an RSI result yet (every RSI result listed here is an internal study)",
+ "audits": [
+  {
+   "claim_ids": [
+    "IMPROVER-1"
+   ],
+   "study": "IMPROVER-1 improver self-improvement test",
+   "class": 2,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
+   "commit": "e3a298f",
+   "evidence_url": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d526",
+   "mechanism_changed": "the improver (the program that edits solvers) was edited over 8 rounds; the evolved improver E1 is compared with the original E0 from the same start and budget",
+   "result": "S1 better at improving solvers +4.36 points (95% CI 3.23 to 5.46, mark 1.0); S2 same on sealed kinds +4.15 (3.28 to 4.99); P1 better at making improvers +0.9992 (0.27 to 1.70, mark 1.0) NOT met; P2 self-editing as the cause -0.69 (-1.56 to 0.17) NOT supported; S4 the original making the same edits did as well",
+   "controls": "frozen E0; E0-made edits (S4); equal budget",
+   "independent_verification": "second scoring path in cain42-project-genesis-omega @0257e88 (internal, separate session); no outside run",
+   "limitations": "constructed task worlds; not self-caused; one generation of improvement of the improver; P1 missed by 0.0008",
+   "verdict": "improver improvement at second order is shown; self-modification as its cause and repetition are not",
+   "missing_for_class_1": [
+    "self-caused (S4/P2)",
+    "repeated loop (P1, level 6)",
+    "independent outside evaluation"
+   ]
+  },
+  {
+   "claim_ids": [
+    "RSI-SO-2 [cain-42-meta-evolution-2026-12-12]"
+   ],
+   "study": "RSI-SO-2 meta-evolution (12 Dec package)",
+   "class": 5,
+   "mechanism": "AC",
+   "repository": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+   "commit": "0c8f275",
+   "evidence_url": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/tree/0c8f275",
+   "result": "published SUPPORTED (P1 +0.2318); all 14 SO-2 contrasts recompute exactly with the standalone verifier",
+   "limitations": "the whole held-out gain sits on 3 tasks that are function- and behaviour-twins of development tasks (nb_window_span, nb_window_kth, nb_seg_regime); 2 of 3 'inventions' already expressible in the frozen vocabulary; no cross-family transfer",
+   "contradictory_evidence": "Genesis ∞ verifier report verifier/reports/so2.txt (SCIENCE FAIL on contamination, INTEGRITY PASS)",
+   "independent_verification": "standalone verifier (b08152) recomputation, internal",
+   "verdict": "held-out claim not established: inconclusive, not failed"
+  },
+  {
+   "claim_ids": [
+    "RSI-SO-3 [cain-42-meta-evolution-2026-12-12]"
+   ],
+   "study": "RSI-SO-3 adaptive trigger",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+   "commit": "0c8f275",
+   "evidence_url": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/tree/0c8f275",
+   "result": "NOT SUPPORTED; fixed triggers differ by <=0.015 so nothing to select; 6 contrasts recompute exactly",
+   "verdict": "failed"
+  },
+  {
+   "claim_ids": [
+    "RSI-SO-4F [cain-42-meta-evolution-2026-12-12]"
+   ],
+   "study": "RSI-SO-4F successor improver",
+   "class": 3,
+   "mechanism": "AI",
+   "repository": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+   "commit": "0c8f275",
+   "evidence_url": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/tree/0c8f275",
+   "result": "successor-improver advantage present from generation 1; within-run process gain about 0 in every arm",
+   "verdict": "better successor, no shown improvement of the improvement process"
+  },
+  {
+   "claim_ids": [
+    "RSI-HO-5 [cain-42-meta-evolution-2026-12-12]"
+   ],
+   "study": "RSI-HO-5 level 5 vs level 4",
+   "class": 6,
+   "mechanism": "AI",
+   "repository": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12",
+   "commit": "0c8f275",
+   "evidence_url": "https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/tree/0c8f275",
+   "result": "Level 5 identical to Level 4 on all 24 seeds (+49 ops a seed)",
+   "contradictory_evidence": "HQ RSI-HO-7 'LEVEL5_BEATS_LEVEL4' is a different study; both kept",
+   "verdict": "no higher-order effect"
+  },
+  {
+   "claim_ids": [
+    "STREAM-V2"
+   ],
+   "study": "Stream V2 (HDA-1 package)",
+   "class": 5,
+   "mechanism": "B",
+   "repository": "https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence",
+   "result": "published V2_BEATS_AI_SG_AND_HUMAN_DESIGN, +0.1500",
+   "limitations": "learned from and scored on the same 30 tasks (no held-out split); package cannot run on its own (KSR-81R files missing)",
+   "verdict": "registry status POSITIVE RESULT downgraded by audit: without a held-out split the claim cannot be established"
+  },
+  {
+   "claim_ids": [
+    "HDA-1"
+   ],
+   "study": "HDA-1 second-order study",
+   "class": 3,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence",
+   "result": "published SECOND_ORDER_RSI_PARTIALLY_SUPPORTED",
+   "limitations": "its own factorial attributes the effect to human-designed mechanisms; the '+0.0778 cold-start transfer' is RSI-SO-1, not transfer",
+   "verdict": "supporting at most; the improvement to the improver is human-designed"
+  },
+  {
+   "claim_ids": [
+    "RSI-HO16-GENERATIONS"
+   ],
+   "study": "RSI-HO-16 generational primitive compounding",
+   "class": 3,
+   "mechanism": "BFI",
+   "evidence_url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6690cfe861702058b6635b6c6e3ac715bc10818f/vault/CAIN42_RSI_HO16_GENERATIONS_2026-12-12",
+   "result": "GEN2-GEN1 +1.00 dev and held (16/16 seeds); GEN2 - random construction +0.0078 (CI -0.009 to 0.024), H5 FAIL",
+   "limitations": "tasks calibrated so Gen-1 cannot fit; construction operator fixed; random construction does as well, so the construction process did not improve",
+   "verdict": "representation compounding across generations, not improvement of the improver"
+  },
+  {
+   "claim_ids": [
+    "RSI-HO18-CANDGEN"
+   ],
+   "study": "RSI-HO-18 candidate generation from discovered primitives",
+   "class": 3,
+   "mechanism": "B",
+   "evidence_url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6690cfe861702058b6635b6c6e3ac715bc10818f/vault/CAIN42_RSI_HO18_CANDGEN_2026-12-12",
+   "result": "PROPOSED - RANDOM +0.516 (0.44 to 0.59), 16/16 seeds, equal pool size",
+   "limitations": "latent set, tasks and composition operator hand-constructed; one generation",
+   "verdict": "supporting inventor mechanism"
+  },
+  {
+   "claim_ids": [
+    "RSI-HO30-DEPTH4-REAUDIT"
+   ],
+   "study": "RSI-HO-30 depth-4 re-audit",
+   "class": 4,
+   "mechanism": "H",
+   "evidence_url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6690cfe861702058b6635b6c6e3ac715bc10818f/vault/CAIN42_RSI_HO30_DEPTH4_REAUDIT_2026-12-12",
+   "result": "published 0.812 survives with a calibrated evaluator (0.8125 true); evaluator inflation is budget-dependent (22 pp at 3,200, 6.25 pp at 51,200)",
+   "verdict": "measurement audit; important correction to low-budget results elsewhere"
+  },
+  {
+   "claim_ids": [
+    "RSI-HO34-FRESH-REPL"
+   ],
+   "study": "RSI-HO-34 catalog + calibrated evaluator on fresh seeds",
+   "class": 3,
+   "mechanism": "FH",
+   "evidence_url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6690cfe861702058b6635b6c6e3ac715bc10818f/vault/CAIN42_RSI_HO34_FRESH_REPL_2026-12-12",
+   "result": "P32+UNION true 1.000, 0 false accepts, against 0.760 and 9 for P4+OLD; internal fresh-seed replication",
+   "limitations": "human-designed fix; one synthetic DSL family",
+   "verdict": "supporting (verification mechanism), not recursive"
+  },
+  {
+   "claim_ids": [
+    "RSI-PGI5R-POWERED-REPLICATION"
+   ],
+   "study": "RSI-PGI-5R induction weighting",
+   "class": 3,
+   "mechanism": "H",
+   "evidence_url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6690cfe861702058b6635b6c6e3ac715bc10818f/vault/CAIN42_RSI_PGI5R_POWERED_REPLICATION_2026-12-13",
+   "result": "+3.6 points pooled, W>U in 4/4 harvests, p=6.2e-14",
+   "limitations": "its own report: adaptation of a fixed rule, not RSI; one constructed family",
+   "verdict": "supporting evaluator-learning mechanism"
+  },
+  {
+   "claim_ids": [
+    "RSIE-fe40dbdf"
+   ],
+   "study": "KSR-81R autonomous invention + meta-improvement",
+   "class": 6,
+   "mechanism": "AB",
+   "evidence_url": "https://clawx.click/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/",
+   "result": "second-order gain +0.043 at truly equal compute, below the minimum effect (KSR-143R); its own controls reset their library",
+   "independent_verification": "Darla Brown: signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks (artifact reproduction; it reproduces the engine, not an RSI result)",
+   "verdict": "second-order claim failed; engine artifacts independently reproduced"
+  },
+  {
+   "claim_ids": [
+    "CIE-1"
+   ],
+   "study": "CIE-1 inheritance study",
+   "class": 3,
+   "mechanism": "GI",
+   "repository": "https://github.com/cainstudio/cain42-cie-1-inheritance-study",
+   "commit": "9c32558",
+   "evidence_url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9",
+   "result": "T1 inheriting +12.89 points (11.59 to 14.30); T3 repays cost at equal total work +18.88; T4 unseen grid domain +14.82; T9 inheriting trust in learning methods +0.28 (mark 1.0) NOT met; T11 harmful where tasks share nothing -2.88",
+   "verdict": "useful inheritance (information), not a stronger improvement process"
+  },
+  {
+   "claim_ids": [
+    "SEQREC-1"
+   ],
+   "study": "SEQREC-1 OEIS self-training",
+   "class": 3,
+   "mechanism": "E",
+   "repository": "https://github.com/cainstudio/cain42-seqrec-1-self-training",
+   "commit": "0e8417b",
+   "evidence_url": "https://github.com/cainstudio/cain42-seqrec-1-self-training/tree/0e8417b7bbc600c47eed68a15fb863c5b93e0cb4",
+   "result": "seven updates beat one at equal steps x1.43 (1.37 to 1.49); learning beats never learning at equal total steps x3.93; transfer to a field never practised x1.61; seven v three x1.07 (mark 1.1) NOT met",
+   "limitations": "update timing untested; the training procedure itself is fixed",
+   "verdict": "self-generated training repays its cost; better training data, not a better training procedure"
+  },
+  {
+   "claim_ids": [
+    "V12"
+   ],
+   "study": "V12 compounding study",
+   "class": 6,
+   "mechanism": "I",
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v12-compounding-study",
+   "commit": "76043cc",
+   "result": "recursion beat improving once +1.06 (0.76 to 1.36); levels off after generation 3 (+0.07)",
+   "contradictory_evidence": "direct search with the same compute solved more (43.3% against 41.8%)",
+   "verdict": "contradicted by the equal-compute control"
+  },
+  {
+   "claim_ids": [
+    "V13"
+   ],
+   "study": "V13 meta-evaluation transfer",
+   "class": 6,
+   "mechanism": "HJ",
+   "result": "6 of 10 planned tests supported",
+   "contradictory_evidence": "V13-AUDIT: text gains vanished against a fair baseline; grid gain did not hold at equal total operations",
+   "verdict": "contradicted by its audit"
+  },
+  {
+   "claim_ids": [
+    "V13-AUDIT"
+   ],
+   "study": "V13 fair-baseline audit",
+   "class": 4,
+   "mechanism": "H",
+   "verdict": "audit (correction to V13)"
+  },
+  {
+   "claim_ids": [
+    "V14"
+   ],
+   "study": "V14 answer judgement",
+   "class": 4,
+   "mechanism": "H",
+   "result": "0.721 against 0.660 at telling right answers from wrong; no extra tasks solved",
+   "verdict": "evaluator capability, no improvement loop"
+  },
+  {
+   "claim_ids": [
+    "MERT-2"
+   ],
+   "study": "MERT-2 target-pool meta-RSI",
+   "class": 5,
+   "mechanism": "A",
+   "result": "7 of 10 reported; only the logic gain over a fair baseline survived the audit",
+   "verdict": "mostly not established"
+  },
+  {
+   "claim_ids": [
+    "HIERCOMP-1"
+   ],
+   "study": "HIERCOMP-1",
+   "class": 5,
+   "mechanism": "F",
+   "result": "+22 points on circuits; missed the stricter planned test in its audit"
+  },
+  {
+   "claim_ids": [
+    "MERT2-HC1-AUDIT"
+   ],
+   "study": "MERT-2 / HIERCOMP-1 fair-baseline audit",
+   "class": 4,
+   "mechanism": "H",
+   "result": "1 of 8 planned tests supported on 20 fresh seeds"
+  },
+  {
+   "claim_ids": [
+    "HIERCOMP-2"
+   ],
+   "study": "HIERCOMP-2 inverse RSI",
+   "class": 6,
+   "mechanism": "G",
+   "result": "learned library +23.4 on circuits, -5.9 on sequences; second round added nothing; no test passes with family correction"
+  },
+  {
+   "claim_ids": [
+    "ONJOB-1"
+   ],
+   "study": "ONJOB-1 learning on the job",
+   "class": 3,
+   "mechanism": "EG",
+   "result": "+9 to +14 points with 8-25% fewer operations where tasks share structure; -5.0 where they do not; recursion -1.3",
+   "verdict": "first-order learning repays its cost; recursion does not help"
+  },
+  {
+   "claim_ids": [
+    "MERT-3"
+   ],
+   "study": "MERT-3 feedback study",
+   "class": 6,
+   "mechanism": "A",
+   "result": "feedback helps with plenty of practice; direct search won by 12 to 41 points",
+   "verdict": "contradicted by direct search"
+  },
+  {
+   "claim_ids": [
+    "SCI-1"
+   ],
+   "study": "SCI-1 physics-law discovery",
+   "class": 6,
+   "mechanism": "CD",
+   "result": "learned order +8.8 points; own experiments -3.6; recursion did not help",
+   "verdict": "recursive part failed; learned order is first-order"
+  },
+  {
+   "claim_ids": [
+    "RSE-TARGETPOOL"
+   ],
+   "study": "RSE target pool pilot",
+   "class": 6,
+   "mechanism": "C",
+   "result": "more candidates, same 12 of 220 solved"
+  },
+  {
+   "claim_ids": [
+    "RSE-2"
+   ],
+   "study": "RSE-2 logic circuits",
+   "class": 6,
+   "mechanism": "C",
+   "result": "new search 9.1% against 9.3% at twice the operations"
+  },
+  {
+   "claim_ids": [
+    "RSE-3"
+   ],
+   "study": "RSE-3 inverse CV",
+   "class": 6,
+   "mechanism": "C",
+   "result": "+2.27 points against a bar of 10"
+  },
+  {
+   "claim_ids": [
+    "RSE-4"
+   ],
+   "study": "RSE-4 exact-state DP",
+   "class": 6,
+   "mechanism": "C",
+   "result": "-2.05 points at 7.74x operations"
+  },
+  {
+   "claim_ids": [
+    "CHOOSER-1"
+   ],
+   "study": "CHOOSER-1",
+   "class": 6,
+   "mechanism": "C",
+   "result": "11.6% against 12.0% without"
+  },
+  {
+   "claim_ids": [
+    "PROOFOPT-1"
+   ],
+   "study": "PROOFOPT-1 practice study",
+   "class": 6,
+   "mechanism": "E",
+   "result": "87.9% against 92.9% for blind search at equal work; 0 of 6 planned tests supported"
+  },
+  {
+   "claim_ids": [
+    "SEQREC-2"
+   ],
+   "study": "SEQREC-2 timing study",
+   "class": 7,
+   "mechanism": "E",
+   "verdict": "in development"
+  },
+  {
+   "claim_ids": [
+    "PROOF-1"
+   ],
+   "study": "PROOF-1 Lean proof study",
+   "class": 7,
+   "mechanism": "E",
+   "verdict": "in development"
+  },
+  {
+   "claim_ids": [
+    "HEARTBEAT"
+   ],
+   "study": "HEARTBEAT",
+   "class": 7,
+   "mechanism": "-",
+   "verdict": "planning"
+  },
+  {
+   "claim_ids": [
+    "GENESIS-INF-1"
+   ],
+   "study": "GENESIS-INF-1 learned search-order prior",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+   "verdict": "failed: NO_IMPROVEMENT, NOT_COMPOUNDING; integrity PASS",
+   "commit": "c347053",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/c347053b46a3e3484c6eb9a745407fa8a7bf46f5/inf1",
+   "result": "I1 G1-G0 solve +0.0636 (lower 0.000, p 0.353); I2 G2-shuffled -0.0045; M1 log2 ops -0.54 (threshold not met); M2 inventions per op x1.38 (mark 1.5); G2 over G1 NOT MET; shuffled prior equals G1 on every family",
+   "controls": "G0 no prior, SHUFFLED_G2, RANDOM_ORDER, equal 60,000-op budget, 20 drand seeds",
+   "independent_verification": "scorer A (014defc), scorer B (e66c731, written separately), third path verifier/inf1_verify.py (b08152), all agree; results published c347053; internal",
+   "limitations": "learned state is a search-order prior over a fixed space; the learning rule is fixed"
+  },
+  {
+   "claim_ids": [
+    "SELFMOD-1"
+   ],
+   "study": "SELFMOD-1 improver rewrites its own search code",
+   "class": 7,
+   "mechanism": "AC",
+   "repository": "https://github.com/cainstudio/cain42-recursive-self-improvement-proof",
+   "verdict": "no Claude-run result. An outside agent (opencode app) froze its own 'SELFMOD-1' package (124dec1) and ran it against the sealed held-out file; that sealed set is therefore declared used. Claude-side SELFMOD-1 needs a fresh sealed set"
+  },
+  {
+   "claim_ids": [
+    "IMPROVER-2"
+   ],
+   "study": "IMPROVER-2 self v non-self edits",
+   "class": 7,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/cain42-recursive-self-improvement-proof",
+   "verdict": "planned; no frozen plan or result"
+  },
+  {
+   "claim_ids": [
+    "RGN-2"
+   ],
+   "study": "RGN-2 recursive generation",
+   "class": 7,
+   "mechanism": "AI",
+   "evidence_url": "https://github.com/cainstudio/cain-42-rsi-evidence-2026-12-09/tree/main/rsi-census-2026-12-11",
+   "verdict": "preregistered 11 Dec (RFC 3161), never run, no result"
+  },
+  {
+   "claim_ids": [
+    "OPENCODE-TOY-SWAP"
+   ],
+   "study": "C++ toy swap / meta_climb (opencode app)",
+   "class": 5,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/eaee3b6/project-genesis-v3-2026-12-17",
+   "result": "'null + blocker': the zero-gain parent gives a flat meta-objective; after re-parenting, a better improver (HAND) exists but local meta-operators do not reach it",
+   "limitations": "written and pushed by an outside agent (opencode app), not preregistered by hash, not checked by a Claude session",
+   "verdict": "unchecked diagnostic; no class above 5 until re-run under a public plan"
+  },
+  {
+   "claim_ids": [
+    "OPENCODE-EXP1-SWAP"
+   ],
+   "study": "Experiment One: improver swap on INF-1 held-out (opencode app)",
+   "class": 6,
+   "mechanism": "C",
+   "verdict": "failed on reach; efficiency only (reordering)",
+   "commit": "43c2794",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/43c2794",
+   "result": "D1 I1-I0 +0.086 (CI 0.000 to 0.259) FAIL; D2 I1-SHUFFLE 0.000 FAIL; D3 FAIL; E efficiency -0.54 log2 ops PASS",
+   "limitations": "opencode app work: preregistration local-only (13:24), scorer written after run start, development seeds; published before INF-1 scorer locks"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain-42-rsi-phase-1"
+   ],
+   "study": "RSI-PD-1 compounding phase diagram",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/cain-42-rsi-phase-1",
+   "evidence_url": "https://github.com/cainstudio/cain-42-rsi-phase-1",
+   "result": "random admission is not beaten (-0.55, p 0.676)",
+   "verdict": "failed",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain-42-rsi-rep-1"
+   ],
+   "study": "RSI-REP-1 representation at matched library size",
+   "class": 6,
+   "mechanism": "F",
+   "repository": "https://github.com/cainstudio/cain-42-rsi-rep-1",
+   "evidence_url": "https://github.com/cainstudio/cain-42-rsi-rep-1",
+   "result": "H1 chunks > pairs NOT SUPPORTED (-2.95); H2 chunks > random NOT SUPPORTED",
+   "verdict": "failed",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain-42-rsi-sel-1"
+   ],
+   "study": "RSI-SEL-1 selection under matched admission budget",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/cain-42-rsi-sel-1",
+   "evidence_url": "https://github.com/cainstudio/cain-42-rsi-sel-1",
+   "result": "learned selectors not better than RANDOM (-0.40); VOI +0.90 p 0.133",
+   "verdict": "failed",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-superorganism-v8-autonomous-scientific-evolution"
+   ],
+   "study": "V8 autonomous scientific evolution",
+   "class": 6,
+   "mechanism": "AE",
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution",
+   "evidence_url": "https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution",
+   "result": "GUIDE-8 +0.042 on own synthetic tasks; EXTERNAL-8 no (OEIS -0.008); RECUR-8 improving the improver -0.002; CHAMPION-8 not supported",
+   "verdict": "improver-improvement part failed; first-order guide helps only on own tasks",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-superorganism-v10-equal-time-study"
+   ],
+   "study": "V10 equal-time study",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study",
+   "evidence_url": "https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study",
+   "result": "at equal time, search clues make the engine worse; selected - random -0.26",
+   "verdict": "failed",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-superorganism-v11-unseen-test"
+   ],
+   "study": "V11 unseen test (217 outside tasks)",
+   "class": 5,
+   "mechanism": "F",
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v11-unseen-test",
+   "evidence_url": "https://github.com/cainstudio/cain42-superorganism-v11-unseen-test",
+   "result": "195 v 188 of 217 unseen tasks (+3.2, CI -1.4 to +9.8); 0 of 3 planned tests supported; about 1/34 of the CPU time",
+   "verdict": "inconclusive for capability; efficiency gain only",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-ksr96"
+   ],
+   "study": "KSR-96 diagnosis-conditioned primitive synthesis",
+   "class": 6,
+   "mechanism": "BG",
+   "repository": "https://github.com/cainstudio/cain42-ksr96",
+   "evidence_url": "https://github.com/cainstudio/cain42-ksr96",
+   "result": "G2 beats frozen and double compute by +0.60 but loses to a hand-written rule (-0.20); no transfer to an unseen constructor",
+   "verdict": "central claim null",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-ksr107"
+   ],
+   "study": "KSR-107 probe for second-order partition selection",
+   "class": 3,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/cain42-ksr107",
+   "evidence_url": "https://github.com/cainstudio/cain42-ksr107",
+   "result": "PROBE v FIXED +0.442 (CI 0.396 to 0.489); v ORACLE -0.282; own label 'second-order PARTIALLY SUPPORTED'",
+   "verdict": "supporting: selection by a labelled probe; probe designed by hand",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-ksr109"
+   ],
+   "study": "KSR-109 two labelled probes",
+   "class": 3,
+   "mechanism": "A",
+   "repository": "https://github.com/cainstudio/cain42-ksr109",
+   "evidence_url": "https://github.com/cainstudio/cain42-ksr109",
+   "result": "two probes v one +0.217 (Holm p 1.2e-5); v oracle -0.061 (not shown non-inferior)",
+   "verdict": "supporting",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain43-ksr113-124"
+   ],
+   "study": "KSR-113 to KSR-124 recursive-improvement experiments",
+   "class": 6,
+   "mechanism": "AI",
+   "repository": "https://github.com/cainstudio/cain43-ksr113-124",
+   "evidence_url": "https://github.com/cainstudio/cain43-ksr113-124",
+   "result": "first-order gains (regime learner +0.47); editors evolved for six generations made slightly worse editors than the original; meta-learning v inheritance -0.03",
+   "verdict": "improver-of-improvers failed",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain43-genesis"
+   ],
+   "study": "CAIN-43 Genesis adaptive discovery engine",
+   "class": 6,
+   "mechanism": "C",
+   "repository": "https://github.com/cainstudio/cain43-genesis",
+   "evidence_url": "https://github.com/cainstudio/cain43-genesis",
+   "result": "worse than the human baseline (-0.0517); no better than the original recursive arm (+0.0033); +0.0617 v compute-matched frozen (first order)",
+   "verdict": "failed v human baseline; first-order only",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain42-unified-loop-demo"
+   ],
+   "study": "Unified loop demo",
+   "class": 3,
+   "mechanism": "EG",
+   "repository": "https://github.com/cainstudio/cain42-unified-loop-demo",
+   "evidence_url": "https://github.com/cainstudio/cain42-unified-loop-demo",
+   "result": "whole loop v blind search +35.0; whole v learning alone +0.7 (mark 3) NOT supported",
+   "verdict": "learning does nearly all the work",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain-42-frontier-run-protocol"
+   ],
+   "study": "ARC-AGI-1 frontier run protocol",
+   "class": 7,
+   "mechanism": "-",
+   "repository": "https://github.com/cainstudio/cain-42-frontier-run-protocol",
+   "evidence_url": "https://github.com/cainstudio/cain-42-frontier-run-protocol",
+   "result": "protocol only; no result claimed",
+   "verdict": "untested",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain43-rsi-kit4"
+   ],
+   "study": "RSI-KIT-4 clean-room reproduction kit",
+   "class": 4,
+   "mechanism": "H",
+   "repository": "https://github.com/cainstudio/cain43-rsi-kit4",
+   "evidence_url": "https://github.com/cainstudio/cain43-rsi-kit4",
+   "result": "kit for the strongest bounded records (KSR-92, KSR-113..116K): first order supported, no replicated second-order gain",
+   "verdict": "reproduction kit, no outside run recorded",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "REPO:cain-43-independent-reproduction"
+   ],
+   "study": "KSR-81R independent reproduction package",
+   "class": 4,
+   "mechanism": "H",
+   "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+   "evidence_url": "https://github.com/cainstudio/cain-43-independent-reproduction",
+   "result": "package used for Darla Brown's signed reproduction of the frozen KSR-81R engine (14/14 main checks)",
+   "verdict": "artifact reproduction of a failed second-order claim (see RSIE-fe40dbdf)",
+   "basis_note": "discovered by the 17 Dec repository scan; not in any earlier registry; classified from the repository README and its result tables, code not re-run"
+  },
+  {
+   "claim_ids": [
+    "OPENCODE-CLAIMS-REGISTRY-2e55825"
+   ],
+   "study": "opencode app 'machine-readable RSI claims registry' (Genesis ∞ 2e55825)",
+   "class": 4,
+   "mechanism": "H",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+   "commit": "2e55825",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/2e55825",
+   "verdict": "written and pushed by an outside agent (opencode app), not a Claude session; it prints a zero replication counter against the project's wording rule; this atlas is the canonical registry"
+  }
+ ]
+}

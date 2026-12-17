@@ -1,0 +1,3 @@
+{"census": {"repo": "cainstudio/cain-42-rsi-evidence-2026-12-09", "commit": "c1f5d33b0b324569b6138162199704d2d431f1ca", "ledger_sha256": "d08015d6ddc81ab036137ac2d4d8d3252abcd68e1da7d02a7e52122813472d14", "folders_sha256": "acdfbb6fb0036e6814afda9a84ab1e27ce502af96273d647e7a80f4cf29192e0"},
+ "hq": {"repo": "cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14", "commit": "6690cfe861702058b6635b6c6e3ac715bc10818f", "registry_sha256": "67647191f94a6cc4768f649faf4738888d5b0e49ec0496c8bf36afc39ea85bbd"},
+ "genesis_ledger": {"repo": "cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY", "path": "ledger/genesis_ledger.json", "sha256": "e305e1779ac9908fbc216428b5e4d2408ccdf1da6ef68bc370e7110341deb13e"}}
