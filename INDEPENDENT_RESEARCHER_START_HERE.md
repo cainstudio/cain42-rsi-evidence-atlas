@@ -37,7 +37,7 @@ git clone https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence.git
 git clone https://github.com/cainstudio/cain-43-independent-reproduction.git   # KSR-81R frozen engine
 ```
 
-Pinned commits used in this audit: HDA-1/Stream V2 `b18e5baa00d6ee5801e593961784df5dc4a246b0`; KSR-147 `86ff1fe` (atlas branch `ksr148-publication`).
+Pinned commits used in this audit: HDA-1/Stream V2 `b18e5baa00d6ee5801e593961784df5dc4a246b0`; KSR-147 first published in `86ff1fe`, merged to atlas main in `f0f6c54`.
 
 ## 6. Install dependencies
 
@@ -61,7 +61,7 @@ M=CAIN42_HDA1_RSI_MISSION_2026-12-11
 python3 -I $M/CAIN_REPRODUCTION_PACKAGE/verify_mission_offline.py $M .
 cd ..
 
-# KSR-147 statistics (on branch ksr148-publication until PR #1 is merged)
+# KSR-147 statistics (on main)
 cd cain42-rsi-evidence-atlas/research/KSR-147
 sha256sum -c SHA256SUMS.txt
 python3 r7_generalization.py          # about 1 minute each

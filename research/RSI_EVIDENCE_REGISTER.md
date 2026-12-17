@@ -170,7 +170,7 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Result | +0.2 margin: coverage **0.920 at ρ = 0.5** (μ = 0.01, C = 100, unequal sizes; false acceptance 0.08; R6 in the same cell: 0.8195) and **0.876 at ρ = 0.6** (bar: 0.95); rescued only at **≈ 500 clusters**. ICC floor 0.5: minimum coverage **0.961** over ρ ≤ 0.5, intervals **≈ 3× wider**, gate power **0.000** (P(bound ≤ 1%) at a true rate of 0.5%), and it fails at ρ = 0.6 (0.928–0.945). Permutation/cluster-t safeguard: **no measurable coverage contribution** (the full R7 gate gives 0.9205 in the same cell). |
 | Verification | Separately written engines agree on every decisive number: `r7_generalization.py`, `r7_independent_verify.py` (written by a concurrent session) and `r7_escalation_and_power.py`. All three were written by Claude sessions on the same machine: they are separate code paths, not independent teams. On 17 Dec 2026 a peer session re-ran all three, and the JSON outputs are byte-identical to the published files. |
 | Reproduction | `cd research/KSR-147 && sha256sum -c SHA256SUMS.txt && python3 r7_generalization.py`. Needs numpy and scipy; no CAIN imports. |
-| Source | [`research/KSR-147/`](KSR-147/) (commit `86ff1fe`, branch `ksr148-publication`, PR #1, not yet merged) |
+| Source | [`research/KSR-147/`](KSR-147/) (first published in `86ff1fe`; merged to main in PR #1, `f0f6c54`) |
 | **Classification** | **EXECUTED; INDEPENDENTLY VERIFIED (internal).** R7 +0.2 margin: **DISPROVEN** for general use. ICC floor 0.5: **PARTIALLY SUPPORTED** (valid only to ρ = 0.5, with no power). The confirmatory reliability gate remains **unsolved**. |
 
 ## R-13 · KSR-148 (publication and integrity step)
@@ -178,7 +178,7 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Field | Value |
 |---|---|
 | Content | Publication of KSR-147, the correction register C-1 to C-6 and the publication integrity audit. |
-| Status | PR #1 open, unmerged. This register's branch is stacked on it. |
+| Status | PR #1 merged on 17 Dec 2026 (`f0f6c54`). |
 | **Classification** | Not an experiment. It is a research-integrity milestone. **It is not evidence of RSI.** |
 
 ## R-14 · Verifier packages that exist publicly

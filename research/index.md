@@ -73,7 +73,7 @@ The status words follow the scale in the [master register](RSI_EVIDENCE_REGISTER
 | 17 Dec | HDA-1 frozen files restored, verifier 17/17 (`b18e5ba`) | — |
 | 17 Dec | IMPROVER-1 final, GENESIS-INF-1 final, atlas v1.0–v1.2.1 | — |
 | 17 Dec | KSR-144 → KSR-147 statistical line; SELFMOD-1 scored | see above |
-| 17 Dec | KSR-148 publication (PR #1) and this evidence presentation (PR #2), including the Stream V2 re-run | open, unmerged |
+| 17 Dec | KSR-148 publication (PR #1) and this evidence presentation (PR #2), including the Stream V2 re-run | PR #1 merged (`f0f6c54`); PR #2 is this release |
 
 ## Open scientific questions
 
