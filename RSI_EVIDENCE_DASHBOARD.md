@@ -30,7 +30,7 @@ CAIN-42 does not ask you to believe its claims. Each claim below links to the ev
 | Multi-generation compounding | RSI-SO-1 generation steps −0.022, +0.022, +0.050, none significant; SELFMOD-1 machinery plateau 2 → 5 → 6 → 6 | **NOT ESTABLISHED** |
 | Transfer to untouched tasks | RSI-SO-1 transfer v frozen M0: **−0.1100 (significantly worse)**; Stream V2 unseen `dynamic` domain +0.1400, but it is first-order and from the same benchmark family | **NOT ESTABLISHED** for second-order |
 
-**Answer:** No. CAIN-42 has not shown that it improves its own improvement mechanism in a way that beats equal-compute controls. The ITI-1 and IMPROVER-2 tests that would decide this are planned and have no result yet.
+**Answer:** No. CAIN-42 has not shown that it improves its own improvement mechanism in a way that beats equal-compute controls. IMPROVER-2 ran on 17 Dec and failed (no causal self-improvement, no better successor, no compounding; internal, with plan deviations: [`research/IMPROVER-2/`](research/IMPROVER-2/)). ITI-1, the sealed-set test that would decide this, is planned and has no result yet.
 
 ## 3. Generalization
 
@@ -66,7 +66,7 @@ CAIN-42 does not ask you to believe its claims. Each claim below links to the ev
 ## 6. Scientific limitations and open blockers
 
 - **No validated reliability gate.** R6 is disproven; the R7 +0.2 margin is disproven for general use; the ICC floor 0.5 has zero power. A confirmatory second-order study cannot be preregistered until this is solved ([C-5](SCIENTIFIC_CORRECTIONS.md)).
-- **Second-order tests are null or untested.** RSI-SO-1 is null, KSR-81R is below its bar, and ITI-1 and IMPROVER-2 have no result.
+- **Second-order tests are null or untested.** RSI-SO-1 is null, KSR-81R is below its bar, IMPROVER-2 failed, and ITI-1 has no result.
 - **Constructed benchmarks**, all authored by the same organisation.
 - **Human-defined search spaces.** In RSI-SO-1 the meta-levers and upgrade operators are human-written; in HDA-1 the gain is attributed to human components.
 - **Re-execution gaps.** `reproduce.sh` in the HDA-1 package points at the wrong code path (a workaround is documented); the frozen HDA-1 verifier `verify_hda1_offline.py` is not published; SELFMOD-1's protected fresh-input re-check was never run; the replication kit's BOUND-6 fails at import.

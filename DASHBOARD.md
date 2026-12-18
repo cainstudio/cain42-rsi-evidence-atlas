@@ -16,8 +16,8 @@ Computed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.
 | Supporting RSI mechanisms | 203 |
 | Related but not RSI | 147 |
 | Inconclusive | 172 |
-| Failed or contradicted | 184 |
-| Untested or blocked | 49 |
+| Failed or contradicted | 185 |
+| Untested or blocked | 48 |
 | Generational studies, hand-audited | 4 |
 | Packages whose own verifier passed a clean-room run (integrity, not science) | 371 |
 | Independent artifact reproductions | 1 (Darla Brown, KSR-81R engine) |
