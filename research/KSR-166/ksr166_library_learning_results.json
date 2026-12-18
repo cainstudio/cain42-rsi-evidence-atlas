@@ -1,0 +1,27 @@
+{
+ "library_size": 7,
+ "library": [
+  "abs_0",
+  "abs_1",
+  "abs_2",
+  "abs_3",
+  "abs_4",
+  "abs_5",
+  "abs_6"
+ ],
+ "third_max": {
+  "base_min_size": 6,
+  "library_min_size": 3,
+  "helped": true
+ },
+ "is_descending": {
+  "base_min_size": 3,
+  "library_min_size": 3,
+  "helped": false
+ },
+ "second_smallest": {
+  "base_min_size": 4,
+  "library_min_size": 3,
+  "helped": true
+ }
+}
