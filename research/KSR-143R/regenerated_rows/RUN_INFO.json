@@ -1,0 +1,44 @@
+{
+ "regenerated": "2026-12-18",
+ "started_utc": "2026-12-18T03:55:57Z",
+ "finished_utc": "2026-12-18T04:04:22Z",
+ "wall_time": {
+  "experiment_B_40_seeds": "3 min 04 s",
+  "phase_2b_40_seeds": "5 min 21 s"
+ },
+ "workers": 2,
+ "environment": {
+  "container_image": "sha256:f7558eedb72bc8c6fc7076ba94de2eb2ead95ab31668250b8d6d68da2d7ff395 (built from cain-43-independent-reproduction@c65c37a environment/Dockerfile, python:3.12.7-slim-bookworm)",
+  "network": "none",
+  "memory_limit": "600 MB",
+  "host": "2 vCPU Intel Xeon (Skylake), Linux 7.0.0, shared server"
+ },
+ "commands": [
+  "python -m cain.ksr143r.run B --worker 0 --workers 2",
+  "python -m cain.ksr143r.run B --worker 1 --workers 2",
+  "python -m cain.ksr143r.run2b 0 2",
+  "python -m cain.ksr143r.run2b 1 2"
+ ],
+ "code_sha256": {
+  "cain/__init__.py": "e625758dd0f52a00c986642ee25ca465ce598a57d625f72a7f3dce570b3bad82",
+  "cain/decidability/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cain/decidability/stats.py": "81cc51ecb4392b407a689a09e7b3453009d9e505830cebb5bb3446110c4c45a5",
+  "cain/ksr143r/analyze.py": "a4e30f215d3222a8c6a8fd19089728016419c893106e6623ef1a12823e43020b",
+  "cain/ksr143r/run.py": "65e69a20d367b8817dcfe14dbebb5ac7af9d9c5af2d97f064c127d6b353154da",
+  "cain/ksr143r/run2b.py": "1db1f2abd78de063126db6a7a1ec5f76a6ec524e480c1070c5d293f682db9b38",
+  "cain/ksr143r/verify_ksr143r_offline.py": "1f1bacc0fd4e009a6bf3a829429d75e72080bd6b50e8481731fa18af490520ce",
+  "cain/ksr81r/__init__.py": "d0ee5c4bcdcb3aea4166bb9ad51b6f70e45801e2e38ae35030a9c2820708c858",
+  "cain/ksr81r/diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+  "cain/ksr81r/domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35",
+  "cain/ksr81r/engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+  "cain/ksr81r/meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0"
+ },
+ "sources": {
+  "cain/ksr81r/*, cain/__init__.py": "cainstudio/cain-43-independent-reproduction@c65c37afa1ba1fd5d9639f6cc711c63335f06b90",
+  "cain/decidability/stats.py": "cainstudio/cain-42-compounding-engine@e40b8137199754c2fb89d8844d3c6d29c50f880c (cain/decidability/__init__.py is empty)",
+  "cain/ksr143r/*": "original 8 Dec 2026 files, as in ../code/cain/ksr143r/"
+ },
+ "note": "REGENERATED 18 Dec 2026. The original 8 Dec per-seed rows were never committed and were not preserved. Rows contain wall_s (wall-clock) fields that differ between runs; every engine summary field is deterministic.",
+ "wrote_by": "CAIN team agent session b1993f (internal)"
+}

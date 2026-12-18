@@ -1,0 +1,11 @@
+{
+ "verdict_flip": "REJECTED",
+ "reproduction_flip": "REJECTED",
+ "row_train_value": "REJECTED",
+ "seed_solve_rate": "REJECTED",
+ "seed_ops_inflated": "REJECTED",
+ "salt_swap": "REJECTED",
+ "evaluator_mismatch": "REJECTED",
+ "prereg_edit": "REJECTED",
+ "seed_deleted": "REJECTED"
+}
