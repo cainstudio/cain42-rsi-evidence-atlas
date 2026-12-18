@@ -56,8 +56,15 @@ def main():
     # Files locked byte for byte by an original evidence manifest keep their historical wording; their folder's
     # PUBLICATION_NOTE.md gives the current wording. A line that quotes old wording inside double quotes is allowed.
     locked = ("research/KSR-145/KSR145_FINAL_READINESS_REPORT.md", "research/KSR-146/KSR146_FINAL_READINESS_REPORT.md")
+    def folder_locked(p):
+        # Listed byte for byte in its own folder's SHA256SUMS.txt, and named in that folder's STATUS_NOTE.md,
+        # which gives the current wording. Both conditions are needed.
+        d, b = os.path.split(p)
+        sums, note = os.path.join(A, d, "SHA256SUMS.txt"), os.path.join(A, d, "STATUS_NOTE.md")
+        return (os.path.exists(sums) and os.path.exists(note) and
+                any(l.split()[-1:] == [b] for l in open(sums)) and "`%s`" % b in open(note).read())
     for p in files():
-        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")) and p not in ("EXTERNAL_VALIDATION/FIX_LIST.md",) + locked:
+        if p.endswith(".md") and not p.startswith(("EXPERIMENTS/", "inventory/")) and p not in ("EXTERNAL_VALIDATION/FIX_LIST.md",) + locked and not folder_locked(p):
             for i, l in enumerate(open(os.path.join(A, p), errors="replace"), 1):
                 m = zero.search(l)
                 if m and not re.search(r'"[^"]*' + re.escape(m.group(0)) + r'[^"]*"', l):

@@ -2,6 +2,14 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.3 (18 December 2026): status wording; atlas check passes again
+
+By session root-22, under the owner's standing rule against bare zero counters and the 18 Dec request to put the RSI evidence on GitHub. No result, class or count changes.
+
+- `tools/check_atlas.py` failed on main: 20 pages printed a bare zero count for external replication. Three pages that no folder manifest locks were reworded (`research/MASTER_RESEARCH_ATLAS.md`, `research/GENESIS/GENESIS_EXECUTION_LOG.md`, `research/KSR-158/KSR158_REPLICATION.md`).
+- The other 17 pages are listed byte for byte in their own folder's `SHA256SUMS.txt`, so they are **unchanged**. Each of those 12 folders (KSR-151 to 155, 161 to 167) gets a `STATUS_NOTE.md` with the current wording. The checker exempts a page only if it is both hash-listed in its folder and named in that folder's note.
+- Still open: `EXPERIMENTS/IMPROVER-2.md` is out of date (see v1.3.2); reclassifying it changes dashboard counts and needs a registry rebuild.
+
 ## v1.3.2 (18 December 2026): IMPROVER-2, Genesis V3 meta diagnostics, ROUNDS-1
 
 Published with the project owner's approval ("put more RSI evidence on github") by session b1993f. Additive only. Each folder has a `PUBLICATION_NOTE.md` and its own `SHA256SUMS.txt`.
