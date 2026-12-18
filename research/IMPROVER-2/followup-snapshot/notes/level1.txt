@@ -1,0 +1,10 @@
+I0                         kind0   4.59 (se 0.49) kind1   7.36 (se 0.73)  mean 5.98 cpu 4.0
+HAND                       kind0   9.20 (se 0.68) kind1  10.94 (se 0.77)  mean 10.07 cpu 3.9
+rand+keep                  kind0  10.40 (se 0.71) kind1  10.30 (se 0.81)  mean 10.35 cpu 3.7
+mix.3 tw.3 ev8 cap24       kind0  12.00 (se 0.77) kind1  12.11 (se 0.81)  mean 12.05 cpu 3.9
+mix.3 tw.3 ev8 cap48       kind0  11.93 (se 0.74) kind1  12.95 (se 0.84)  mean 12.44 cpu 4.0
+mix.3 spread.5 ev8 cap24   kind0   2.11 (se 0.29) kind1   2.59 (se 0.39)  mean 2.35 cpu 4.4
+mix.3 tw.5 ev4 cap40       kind0  12.70 (se 0.78) kind1  14.28 (se 0.92)  mean 13.49 cpu 3.9
+mix.3 tw.5 ev4 recheck     kind0  14.18 (se 0.76) kind1  17.03 (se 0.90)  mean 15.61 cpu 3.8
+mix.2 tw.4 ev16 cap12      kind0  10.64 (se 0.80) kind1  10.80 (se 0.79)  mean 10.72 cpu 3.6
+FINISHED

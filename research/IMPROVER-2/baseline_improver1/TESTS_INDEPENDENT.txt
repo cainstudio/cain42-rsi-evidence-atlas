@@ -1,0 +1,38 @@
+24 lineages
+C1 SUPPORTED      +2.13 [+1.51, +2.71] pass mark 1.0 | corrected p 0.0000 | higher in 22, equal in 0 of 24 | SD 1.54 | CAPH - CAP0: the test can see a better improver
+P1 SUPPORTED      +1.31 [+0.51, +2.12] pass mark 1.0 | corrected p 0.0040 | higher in 18, equal in 0 of 24 | SD 2.05 | CAP8 - CAP0: the evolved improver makes better improvers
+P2 NOT SUPPORTED  -0.51 [-1.43, +0.41] pass mark 0.5 | corrected p 0.8487 | higher in 10, equal in 1 of 24 | SD 2.37 | CAP8 - CAPF: improving itself is what mattered
+S1 SUPPORTED      +5.13 [+4.02, +6.26] pass mark 1.0 | corrected p 0.0001 | higher in 24, equal in 0 of 24 | SD 2.89 | A8 - I0: it is better at improving solvers
+S2 SUPPORTED      +4.07 [+3.23, +4.92] pass mark 1.0 | corrected p 0.0001 | higher in 24, equal in 0 of 24 | SD 2.16 | A8 - I0: so it is on sealed kinds
+S3 SUPPORTED      +0.83 [+0.16, +1.49] pass mark 0.5 | corrected p 0.0488 | higher in 17, equal in 0 of 24 | SD 1.71 | CAP8 - CAP0: the improvers it makes are better on sealed kinds
+S4 NOT SUPPORTED  +0.36 [-1.01, +1.80] pass mark 0.5 | corrected p 0.6199 | higher in 10, equal in 1 of 24 | SD 3.58 | A8 - F8: improving itself beats being improved by the original
+S5 SUPPORTED      +0.65 [+0.11, +1.21] pass mark 0.5 | corrected p 0.0488 | higher in 12, equal in 7 of 24 | SD 1.40 | CAP8 - CAP4: later generations still add
+S6 NOT SUPPORTED  +0.24 [-1.07, +1.57] pass mark 0 | corrected p 0.6199 | higher in 13, equal in 1 of 24 | SD 3.38 | CAP8 - LONG: it beats the original given all the compute
+No verdict: CAP8 - CAPH -0.81 [-1.64, +0.08] (evolved improver v a hand-written improver)
+No verdict: CAP8 - CAPR +0.36 [-0.40, +1.10] (evolved improver v blind random search)
+
+Mean score in points: kinds      0      1      2      3      4    practice  sealed
+  I0                         6.22   5.67   5.39  43.12  61.07      5.94   36.52
+  HAND                       9.50   9.70   8.58  46.27  51.88      9.60   35.58
+  A1                         6.85   6.21   5.89  43.39  61.09      6.53   36.79
+  A2                         7.45   6.99   6.51  44.99  61.08      7.22   37.53
+  F2                         7.69   7.31   6.85  45.37  61.18      7.50   37.80
+  A3                         7.76   7.41   6.90  45.48  61.22      7.58   37.87
+  F3                         8.36   8.13   7.64  45.95  61.27      8.25   38.29
+  A4                         8.98   8.62   8.42  47.26  61.39      8.80   39.02
+  F4                         9.19   8.85   8.62  47.14  61.35      9.02   39.04
+  A5                         9.75   9.29   8.94  47.78  61.80      9.52   39.50
+  F5                         9.82   9.52   8.78  48.18  61.52      9.67   39.49
+  A6                        10.26   9.43   9.49  48.65  61.83      9.84   39.99
+  F6                        10.26  10.01   9.13  48.73  61.82     10.13   39.90
+  A7                        10.75   9.98  10.04  49.05  62.05     10.37   40.38
+  F7                        10.51  10.08   9.48  49.07  61.97     10.30   40.17
+  A8                        11.36  10.79  10.49  49.18  62.11     11.08   40.59
+  F8                        10.64  10.79  10.10  49.85  62.10     10.71   40.68
+  CAP0                       7.08   6.54   6.40  44.29  61.38      6.81   37.36
+  CAP4                       7.65   7.29   6.95  44.73  61.34      7.47   37.67
+  CAP8                       8.28   7.96   7.58  45.72  61.26      8.12   38.19
+  CAPF                       8.87   8.39   8.23  46.54  61.14      8.63   38.64
+  CAPH                       9.19   8.69   8.52  47.36  61.57      8.94   39.15
+  CAPR                       8.10   7.42   7.16  44.66  60.69      7.76   37.50
+  LONG                       8.24   7.53   7.73  46.10  61.42      7.88   38.42
