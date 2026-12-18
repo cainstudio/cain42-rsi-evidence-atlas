@@ -2,6 +2,8 @@
 
 **Classification: DEVELOPMENT RESULT. Not a confirmatory RSI claim.**
 
+> **Snapshot note (added 18 Dec 2026):** this page describes LSD-ENGINE at commit `e34b591`. Later development results (L2 and L3 **PARTIAL**, B5 PARTIAL, B6 PASS on B5's bottlenecks, B7 NULL) are recorded in [R-15 of the evidence register](../RSI_EVIDENCE_REGISTER.md). Where the two differ, R-15 is the current entry.
+
 Source: [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) (commit `e34b591`, 18 Dec 2026).
 
 ## What it is
