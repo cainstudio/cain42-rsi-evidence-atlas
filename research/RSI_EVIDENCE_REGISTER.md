@@ -173,6 +173,20 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Source | [`research/KSR-147/`](KSR-147/) (first published in `86ff1fe`; merged to main in PR #1, `f0f6c54`) |
 | **Classification** | **EXECUTED; INDEPENDENTLY VERIFIED (internal).** R7 +0.2 margin: **DISPROVEN** for general use. ICC floor 0.5: **PARTIALLY SUPPORTED** (valid only to ρ = 0.5, with no power). The confirmatory reliability gate remains **unsolved**. |
 
+## R-15 · LSD-ENGINE (large-scale discovery + recursive improver, development)
+
+| Field | Value |
+|---|---|
+| Question | Does a compositional discovery engine with a discovery memory and a three-level improver (solver → improver → meta-improver) produce higher-order improvement? |
+| Hypothesis | Accumulated discovery memory causes solver improvement (first-order), and the recursive improver then improves capability further (second-order). |
+| Design | Typed functional LIR, measured L1–L4 complexity ladder (verified solvability + separation), structured discovery memory, 6 causal arms (no-library, no-improver, no-inheritance, random-modification, frozen baseline, full recursive), 3 generations × 3 seeds, held-out tasks never used for improvement. |
+| Controls | No-learning (no library), no-improver, no-inheritance, random-modification, frozen baseline. Equal budget (3000 eval-ops/task), exact eval-ops accounting including improver/meta probes. |
+| Result | Learning effect is clean and causal: library-enabled arms solve 0.52–0.57 of held-out tasks vs 0.00–0.14 without the library (≈4×). The recursive improver adds **no** capability over the frozen default at equal solve rate, and spends ~5× more compute. |
+| Improver | Does not beat the frozen default. From a naive start it discovers the key lever (`use_library`) in only 1–2 of 6 seeds; it is blind to the L4 value of library reuse because its probe set (L3) does not exercise L4. |
+| Compounding / higher order | **None.** Held-out rate flat across generations; meta-improver never adopted. |
+| Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `e34b591` · [detail](LSD-ENGINE/README.md) |
+| **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **PARTIALLY SUPPORTED** (clean causal effect, first-order, internal, constructed tasks). L2/L3/L4/L5/L6: **NOT ESTABLISHED**. |
+
 ## R-13 · KSR-148 (publication and integrity step)
 
 | Field | Value |
