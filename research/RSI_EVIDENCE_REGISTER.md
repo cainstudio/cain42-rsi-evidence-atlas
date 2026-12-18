@@ -183,9 +183,11 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Controls | No-learning (no library), no-improver, no-inheritance, random-modification, frozen baseline. Equal budget (3000 eval-ops/task), exact eval-ops accounting including improver/meta probes. |
 | Result | Learning effect is clean and causal: library-enabled arms solve 0.52–0.57 of held-out tasks vs 0.00–0.14 without the library (≈4×). The recursive improver adds **no** capability over the frozen default at equal solve rate, and spends ~5× more compute. |
 | Improver | Does not beat the frozen default. From a naive start it discovers the key lever (`use_library`) in only 1–2 of 6 seeds; it is blind to the L4 value of library reuse because its probe set (L3) does not exercise L4. |
-| Compounding / higher order | **None.** Held-out rate flat across generations; meta-improver never adopted. |
-| Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `e34b591` · [detail](LSD-ENGINE/README.md) |
-| **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **PARTIALLY SUPPORTED** (clean causal effect, first-order, internal, constructed tasks). L2/L3/L4/L5/L6: **NOT ESTABLISHED**. |
+| L2 improver improvement | **PARTIAL** (18 Dec 2026): an improver that validates on *hard* (L4, library-requiring) tasks discovers `use_library` in 7/8 seeds vs 1–2/8 for the frozen easy-probe improver; held-out 0.554 vs 0.482 vs 0.143 (no-improver). Not more compute-efficient. |
+| L3 second-order | **PARTIAL** (18 Dec 2026): the meta-improver adopts `probe_levels=hard` in ~25–38% of seeds vs 0% for the no-meta control. Not reliable. |
+| Compounding / higher order | **None.** Held-out rate flat across generations; L4/L5/L6 NOT ESTABLISHED. |
+| Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `42f70c9` · [detail](LSD-ENGINE/README.md) |
+| **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **SUPPORTED** (clean causal effect, internal, constructed tasks). L2/L3: **PARTIAL**. L4/L5/L6: **NOT ESTABLISHED**. |
 
 ## R-13 · KSR-148 (publication and integrity step)
 
