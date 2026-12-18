@@ -1,0 +1,28 @@
+{
+ "seed": 20261217,
+ "n_families": 12,
+ "n_held": 6,
+ "budget": 2000,
+ "meta_chose": "flat",
+ "arms": {
+  "FROZEN_FLAT": {
+   "held": 0.034722222222222224
+  },
+  "RICH_POSITIONAL": {
+   "held": 0.03009259259259259
+  },
+  "EQUIVALENT_POSITIONAL": {
+   "held": 0.03009259259259259
+  },
+  "META": {
+   "held": 0.034722222222222224,
+   "chosen": "flat"
+  },
+  "RANDOM": {
+   "held": 0.04398148148148148
+  },
+  "EXTRA_SEARCH": {
+   "held": 0.0625
+  }
+ }
+}

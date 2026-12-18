@@ -1,0 +1,80 @@
+{
+  "schema": "cain42-rsi-failure-taxonomy/1",
+  "date": "2026-12-18",
+  "failures": [
+    {
+      "id": "F1",
+      "class": "architecture",
+      "experiment": "KSR-154",
+      "proposed": "self-modification via meta-search over config space",
+      "mechanism_supposed_to_improve": "improver's diagnostic/selection procedure",
+      "did_change_mechanism": false,
+      "survived_evaluation": false,
+      "improved_improver": false,
+      "exceeded_equivalent_edits": false,
+      "cause": "config selection is not self-modification; 4 human-specified configs"
+    },
+    {
+      "id": "F2",
+      "class": "inheritance",
+      "experiment": "KSR-155",
+      "proposed": "inherit accumulated op-frequency prior across G0-G4",
+      "mechanism_supposed_to_improve": "improvement procedure",
+      "did_change_mechanism": false,
+      "survived_evaluation": false,
+      "improved_improver": false,
+      "exceeded_one_shot": false,
+      "cause": "Counter is commutative; recursive accumulation == one-shot"
+    },
+    {
+      "id": "F3",
+      "class": "architecture",
+      "experiment": "KSR-162",
+      "proposed": "positional ranking (richer improver state)",
+      "mechanism_supposed_to_improve": "improver's feature extraction",
+      "did_change_mechanism": true,
+      "survived_evaluation": false,
+      "improved_improver": false,
+      "exceeded_flat": false,
+      "cause": "flat frequency prior already at ceiling; no improver headroom in toy worlds"
+    },
+    {
+      "id": "F4",
+      "class": "evaluation",
+      "experiment": "KSR-152..162",
+      "proposed": "measure improver capability",
+      "mechanism_supposed_to_improve": "n/a",
+      "did_change_mechanism": false,
+      "survived_evaluation": false,
+      "improved_improver": false,
+      "exceeded_equivalent": false,
+      "cause": "all metrics are solver solve-rate, not improvements-per-compute or adaptation speed"
+    },
+    {
+      "id": "F5",
+      "class": "compute",
+      "experiment": "KSR-152..162",
+      "proposed": "strategy improvements",
+      "mechanism_supposed_to_improve": "improver",
+      "did_change_mechanism": true,
+      "survived_evaluation": true,
+      "improved_improver": false,
+      "exceeded_extra_search": false,
+      "cause": "EXTRA_SEARCH (2x budget) dominates every strategy change; compute is the binding lever"
+    },
+    {
+      "id": "F6",
+      "class": "memory",
+      "experiment": "KSR-154..162",
+      "proposed": "persistent procedural memory",
+      "mechanism_supposed_to_improve": "improver",
+      "did_change_mechanism": false,
+      "survived_evaluation": false,
+      "improved_improver": false,
+      "exceeded_equivalent": false,
+      "cause": "no failure memory, no credit assignment, no strategy object; only a Counter is stored"
+    }
+  ],
+  "root_cause": "the improver has no self-representation: its procedure is a hardcoded function, not data subject to improvement",
+  "blocked_by": "toy worlds are too simple for the improver to matter; second-order signal requires a non-trivial improvable procedure on a non-trivial task space"
+}
