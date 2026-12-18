@@ -1,0 +1,61 @@
+{
+ "seed": 20261217,
+ "budget": 1200,
+ "n_meta": 9,
+ "n_held": 6,
+ "meta_learned": [
+  [
+   "positional",
+   "flat"
+  ],
+  [
+   "cooccurrence",
+   "flat"
+  ],
+  [
+   "flat",
+   "flat"
+  ],
+  [
+   "positional",
+   "flat"
+  ],
+  [
+   "cooccurrence",
+   "flat"
+  ],
+  [
+   "flat",
+   "flat"
+  ],
+  [
+   "positional",
+   "flat"
+  ],
+  [
+   "cooccurrence",
+   "flat"
+  ],
+  [
+   "flat",
+   "flat"
+  ]
+ ],
+ "arms": {
+  "LEVEL1_flat": {
+   "held": 0.4444444444444444
+  },
+  "LEVEL1_positional": {
+   "held": 0.2777777777777778
+  },
+  "LEVEL1_cooc": {
+   "held": 0.2777777777777778
+  },
+  "LEVEL2_SELECTOR": {
+   "held": 0.4444444444444444
+  },
+  "ORACLE": {
+   "held": 0.3611111111111111
+  }
+ }
+}
