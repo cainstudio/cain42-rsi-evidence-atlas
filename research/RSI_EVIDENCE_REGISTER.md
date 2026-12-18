@@ -185,9 +185,10 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Improver | Does not beat the frozen default. From a naive start it discovers the key lever (`use_library`) in only 1–2 of 6 seeds; it is blind to the L4 value of library reuse because its probe set (L3) does not exercise L4. |
 | L2 improver improvement | **PARTIAL** (18 Dec 2026): an improver that validates on *hard* (L4, library-requiring) tasks discovers `use_library` in 7/8 seeds vs 1–2/8 for the frozen easy-probe improver; held-out 0.554 vs 0.482 vs 0.143 (no-improver). Not more compute-efficient. |
 | L3 second-order | **PARTIAL** (18 Dec 2026): the meta-improver adopts `probe_levels=hard` in ~25–38% of seeds vs 0% for the no-meta control. Not reliable. |
+| B5 candidate-generation invention | **PARTIAL** (18 Dec 2026): candidate generation refactored into a modifiable *recipe* (ordered rule groups). A recipe-mutable improver discovers the `library_reuse` rule in 3/8 seeds vs 0/8 for parameter-tuning-only; held-out 0.446 vs 0.482 (parameter tuning) vs 0.143 (frozen naive) vs 0.143 (2× extra search). The improver *selects and inserts* a human-designed rule (level-2 recombination); it does not invent a new operator. |
 | Compounding / higher order | **None.** Held-out rate flat across generations; L4/L5/L6 NOT ESTABLISHED. |
-| Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `42f70c9` · [detail](LSD-ENGINE/README.md) |
-| **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **SUPPORTED** (clean causal effect, internal, constructed tasks). L2/L3: **PARTIAL**. L4/L5/L6: **NOT ESTABLISHED**. |
+| Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `42660bf` · [detail](LSD-ENGINE/README.md) |
+| **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **SUPPORTED** (clean causal effect, internal, constructed tasks). L2/L3/B5: **PARTIAL**. L4/L5/L6: **NOT ESTABLISHED**. |
 
 ## R-13 · KSR-148 (publication and integrity step)
 
