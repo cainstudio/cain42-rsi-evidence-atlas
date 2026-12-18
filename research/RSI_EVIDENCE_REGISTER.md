@@ -192,6 +192,18 @@ Two labels can apply to one row. For example, a run can be EXECUTED and its hypo
 | Source | [`cainstudio/cain42-lsd-large-scale-discovery`](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) @ `42660bf` · [detail](LSD-ENGINE/README.md) |
 | **Classification** | **DEVELOPMENT RESULT; EXECUTED.** L1 solver improvement via learning: **SUPPORTED** (clean causal effect, internal, constructed tasks). L2/L3/B5: **PARTIAL**. L4/L5/L6: **NOT ESTABLISHED**. |
 
+## R-16 · LIB-1 (LA node, public substrate): inherited self-invented library
+
+| Field | Value |
+|---|---|
+| Question | Does a lineage that invents library primitives by compressing its own solved programs, gates them on validation tasks and passes them to the next generation (G0 → G3) solve more held-out tasks than the alternatives? |
+| Design | 32 drand-seeded worlds (round 6739940); 6 arms: BASE, MATCHED (same total compute, no library), LIB_INHERIT, LIB_RANDOM, FRAGMENT_CACHE, FRESH_LINEAGE; held-out motif, unseen-motif and structural tasks. Preregistration frozen in `78ea96b` before the seed round (self-reported committer time). **Public substrate on the LA node, not Miami's private RSI-X engine.** |
+| Result | vs random library **+0.233** [+0.170, +0.302]; vs fresh lineage **+0.172** [+0.119, +0.231]; **vs equal-compute plain search −0.020 [−0.091, +0.056] (primary, not supported)**; gap to compute shrinks G1→G3 **−0.061** [−0.102, −0.023]; unseen-motif transfer −0.200; structural tasks vs no library −0.061 (harm) |
+| Independent review | Non-author session b731b1: all 32 worlds re-executed byte-identical; contrasts recomputed with separate code (match); tamper suite 6/6. Gate rejected 9/210 candidates and 118/201 promotions had zero measured gain; every unfamiliar-task loss vs no library is budget exhaustion (190/190 structural, 105/105 unseen). Verifier gap found: a pre-commit forgery outside the predictable 4-world rerun sample passes `verify.py --rerun 4` (published data unaffected) |
+| Deviations | Seeds derived from one drand relay at derivation time (preregistration required two; four agree later). Single author family; internal verification is not independent replication |
+| Source | [`la-lib1-90ab58` @ `d5005f4` REPORT.md](https://github.com/cainstudio/cain43-rsi-improver-001/blob/d5005f4452880581386997a28899a5b5712e7f28/REPORT.md) · [review `la-arx-review-b731b1` @ `47bf21c`](https://github.com/cainstudio/cain43-rsi-improver-001/blob/47bf21c4ac84b51f106c4f73b404837579eacc9c/evidence/adaptive-recursive-evolution/00_LIB1_FORENSIC_REVIEW.md) · [verifier red team](https://github.com/cainstudio/cain43-rsi-improver-001/blob/47bf21c4ac84b51f106c4f73b404837579eacc9c/evidence/adaptive-recursive-evolution/15_VERIFIER_RED_TEAM.md) |
+| **Classification** | **EXECUTED; PREREGISTERED; REPRODUCED INTERNALLY (32/32).** Verdict `INHERITANCE_SPECIFIC_BUT_COMPUTE_EXPLAINED`. L1 vs equal-compute search: **NOT ESTABLISHED**. Compounding: **evidence against** in this setting. Transfer: **negative**. Independent external replications: **0**. |
+
 ## R-13 · KSR-148 (publication and integrity step)
 
 | Field | Value |
