@@ -1,0 +1,88 @@
+{
+ "n_seeds": 40,
+ "means": {
+  "FROZEN_META_3X": {
+   "final_all_solve_rate": 0.7,
+   "transfer_dynamic_rate": 0.5425,
+   "eval_ops_total": 26658.025
+  },
+  "FROZEN_META_4X": {
+   "final_all_solve_rate": 0.75,
+   "transfer_dynamic_rate": 0.5825,
+   "eval_ops_total": 30944.875
+  },
+  "FULL_RECURSIVE_META": {
+   "final_all_solve_rate": 0.7433333333333334,
+   "transfer_dynamic_rate": 0.5974999999999999,
+   "eval_ops_total": 26630.6
+  }
+ },
+ "FULL_vs_FROZEN_META_3X": {
+  "n": 40,
+  "mean_diff": 0.04333333333333337,
+  "sd_diff": 0.0704887293732904,
+  "se": 0.011145246709540544,
+  "t": 3.888055102112653,
+  "df": 39,
+  "p": 0.00038213240226836476,
+  "ci95": [
+   0.020789944012378953,
+   0.06587672265428779
+  ],
+  "mde80": 0.0320272700517519,
+  "n_required_sesoi": 16,
+  "decision": "SIGNIFICANT_BELOW_SESOI"
+ },
+ "FULL_vs_FROZEN_META_3X_transfer": {
+  "n": 40,
+  "mean_diff": 0.05499999999999999,
+  "sd_diff": 0.10609623111312792,
+  "se": 0.016775287073855286,
+  "t": 3.2786324167124925,
+  "df": 39,
+  "p": 0.0021989329111462563,
+  "ci95": [
+   0.021068779154707118,
+   0.08893122084529287
+  ],
+  "mde80": 0.048205900085649574,
+  "n_required_sesoi": 36,
+  "decision": "CONFIRMED"
+ },
+ "ops_ratio_FROZEN_META_3X": 1.0010298303455425,
+ "FULL_vs_FROZEN_META_4X": {
+  "n": 40,
+  "mean_diff": -0.0066666666666666515,
+  "sd_diff": 0.08066673730307006,
+  "se": 0.012754531064608485,
+  "t": -0.5226900646441989,
+  "df": 39,
+  "p": 0.6041468376164254,
+  "ci95": [
+   -0.0324651408403738,
+   0.019131807507040497
+  ],
+  "mde80": 0.0366517513192415,
+  "n_required_sesoi": 21,
+  "decision": "INFORMATIVE_NULL"
+ },
+ "FULL_vs_FROZEN_META_4X_transfer": {
+  "n": 40,
+  "mean_diff": 0.014999999999999996,
+  "sd_diff": 0.10753651735156092,
+  "se": 0.017003016323657517,
+  "t": 0.8821964123582837,
+  "df": 39,
+  "p": 0.38307588399145187,
+  "ci95": [
+   -0.01939184673109458,
+   0.04939184673109458
+  ],
+  "mde80": 0.04886030876516813,
+  "n_required_sesoi": 37,
+  "decision": "INFORMATIVE_NULL"
+ },
+ "ops_ratio_FROZEN_META_4X": 1.1620044234827605,
+ "control_used": "FROZEN_META_3X",
+ "verdict": "NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE"
+}

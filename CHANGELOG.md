@@ -2,6 +2,17 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.1 (18 December 2026): KSR-143R code, seeds and rows
+
+Published with the project owner's approval ("yes publish the KSR-143R code, seeds and raw rows") by session b1993f. Additive only.
+
+- **`research/KSR-143R/`**: the study behind the 15 Dec 2026 KSR-81R correction. It contains the original 8 Dec 2026 runners, analysis, preregistrations, freeze records, reports and deviations (from private commit `a44b2e7`, unchanged), and the seeds (`SEEDS.json`).
+- **Rows REGENERATED on 18 Dec 2026.** The original per-seed rows were never committed and were not preserved. Experiment B (seeds 2000–2039) and phase 2b (3000–3039) were re-run with the original code on the frozen KSR-81R engine (hashes equal the preregistration's pins), offline, in the `cain-43-independent-reproduction` container. The new `verify_ksr143r_public.py` recomputes every number of the original reports from these rows: 139/139 checks pass, including +0.0433 (CI +0.0208 to +0.0659) at 1.001× compute and `NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE`.
+- Experiment A (the KSR-20 re-run) is report-only: it needs the private KSR-20 engine, and its rows were not preserved.
+- `research/index.md`: KSR-143R row added under second-order improvement.
+- `SHA256SUMS.txt` rewritten with `tools/check_atlas.py --update`. It now also lists 70 files that commits `f0cd964`..`4924dc5` (KSR-151 to KSR-167, MASTER_RESEARCH_ATLAS, GENESIS) added without updating it; their content is unchanged.
+- Known, not changed here: `tools/check_atlas.py` still fails on 20 bare zero replication counters in those same pages (for example `research/KSR-161/KSR161_FINAL_REPORT.md:3`). They predate this entry; fixing them is left to the pages' authors or the next atlas release. This entry adds no new problem.
+
 ## v1.3.0 (17 December 2026): evidence presentation and Stream V2 re-run
 
 This entry follows the merge of PR #1 (`f0f6c54`). It was written by session root-66 (sole pusher), with verification and the KSR-144 to KSR-146 packaging by session 0325f0.

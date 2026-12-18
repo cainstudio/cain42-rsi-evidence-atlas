@@ -1,0 +1,4 @@
+{"study": "KSR-143R", "deviations": [
+ {"id": "D1", "what": "Phase 2's 2x control spent 76% of FULL's compute (the smoke test on seed 9999 suggested 97%). Phase 2 is reported with its preregistered verdict; phase 2b was preregistered and frozen after phase 2 and before its own run, on fresh seeds 3000..3039.", "effect": "Phase 2 verdict unchanged."},
+ {"id": "D2", "what": "cain/ksr143r/analyze.py gained analyze_b2() after the phase-2 freeze, so its file hash differs from the phase-2 freeze record. analyze_a/analyze_b are unchanged; the phase-2b freeze records the new hash. The offline verifier recomputes every phase-2 number independently.", "effect": "None on measurements."},
+ {"id": "D3", "what": "The offline verifier and bundle builder were written after both runs.", "effect": "None on measurements."}]}

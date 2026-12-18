@@ -1,0 +1,8 @@
+{
+ "frozen_at": "2026-12-08T19:25:27Z",
+ "prereg_sha256": "25f778786adece461bff4ab0b8bea14fe5e22bfabc14b33a65f94a0632ec68fd",
+ "salt_commitments": {
+  "a": "b98338aa023f424d8414d195d07317105d787a17d143a4242f3fda25ae6e7788",
+  "b": "7cc72f9ac5e6c012c0aef1a42a3e3808f61637c7e33308f49935d844c0b83898"
+ }
+}
