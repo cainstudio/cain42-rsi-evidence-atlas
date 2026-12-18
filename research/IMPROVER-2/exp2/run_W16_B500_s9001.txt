@@ -1,0 +1,174 @@
+{"study":"IMPROVER-2","W":16,"B":500,"base":9001}
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
+Baselines: I0 (original, IMPROVER-1) and HAND (manual stronger improver, IMPROVER-1 reference) from v2/meta.h
+I0  = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+HAND= rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+
+=== PART 1: SHORT ROUNDS vs LONG (solver improvement, 5 rounds, fresh worlds) ===
+Controls: long_matched adds (k-1)*startEval trials to equalize short_seq extra internal start evals.
+short_checked uses heldout acceptance (evaluator cost) counted separately.
+domain 0
+  long(B)              n=16 mean=+4.3000 sd=7.3474 ci95=[+1.3500,+8.2375] p_sign=0.0082
+  short_seq(5xB/5)     n=16 mean=+6.2000 sd=4.7972 ci95=[+3.9750,+8.5875] p_sign=0.0001
+  short_checked(5x)    n=16 mean=+6.8750 sd=5.4966 ci95=[+4.4625,+9.6500] p_sign=0.0001
+  long_matched(B+32)   n=16 mean=+3.5875 sd=5.6420 ci95=[+1.0375,+6.3875] p_sign=0.0193
+  delta short-long     n=16 mean=+1.9000 sd=7.1300 ci95=[-1.5375,+5.3000] p_sign=0.3080
+  delta shortChk-long  n=16 mean=+2.5750 sd=7.8008 ci95=[-1.2500,+6.1125] p_sign=0.2098
+  delta short-longM    n=16 mean=+2.6125 sd=5.6580 ci95=[+0.1125,+5.4375] p_sign=0.0807
+  heldout checks used by short_checked: 80 (eval cost, separate from practice trials)
+domain 1
+  long(B)              n=16 mean=+3.7750 sd=9.9135 ci95=[-0.0250,+9.3500] p_sign=0.1062
+  short_seq(5xB/5)     n=16 mean=+5.0625 sd=8.6458 ci95=[+0.9125,+9.3250] p_sign=0.0322
+  short_checked(5x)    n=16 mean=+9.9625 sd=7.7972 ci95=[+6.4750,+14.0250] p_sign=0.0001
+  long_matched(B+32)   n=16 mean=+4.6750 sd=7.9545 ci95=[+1.1250,+9.0125] p_sign=0.0223
+  delta short-long     n=16 mean=+1.2875 sd=9.5964 ci95=[-3.4125,+5.8000] p_sign=0.6027
+  delta shortChk-long  n=16 mean=+6.1875 sd=11.0404 ci95=[+0.8125,+11.6125] p_sign=0.0403
+  delta short-longM    n=16 mean=+0.3875 sd=7.1047 ci95=[-2.9000,+3.9250] p_sign=0.8352
+  heldout checks used by short_checked: 80 (eval cost, separate from practice trials)
+domain 2
+  long(B)              n=16 mean=+6.7500 sd=10.9636 ci95=[+1.9500,+12.2875] p_sign=0.0143
+  short_seq(5xB/5)     n=16 mean=+7.2500 sd=10.6070 ci95=[+2.7250,+12.8500] p_sign=0.0076
+  short_checked(5x)    n=16 mean=+7.9375 sd=6.0296 ci95=[+5.1375,+10.8375] p_sign=0.0001
+  long_matched(B+32)   n=16 mean=+6.7250 sd=10.4458 ci95=[+2.1000,+12.1125] p_sign=0.0160
+  delta short-long     n=16 mean=+0.5000 sd=17.2214 ci95=[-7.4500,+8.7250] p_sign=0.9117
+  delta shortChk-long  n=16 mean=+1.1875 sd=12.5939 ci95=[-4.9875,+7.1000] p_sign=0.7164
+  delta short-longM    n=16 mean=+0.5250 sd=14.8685 ci95=[-6.4000,+7.6375] p_sign=0.8930
+  heldout checks used by short_checked: 80 (eval cost, separate from practice trials)
+
+=== PART 2: CAUSAL ATTRIBUTION (improve the improver policy) ===
+metaBudget=40 innerB=200 (each meta trial = one solver episode on domain 0/1)
+I0_hill = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+I0_rand = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+I2_self = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+I2_hill = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) adapt(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+I2_rand = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+
+-- domain 0 (fresh worlds) --
+  A_I0         mean=+5.313 sd=8.732 ci95=[+1.713,+10.000]
+  B_I0_HILL    mean=+5.313 sd=8.732 ci95=[+1.713,+10.000]
+  C_I0_RAND    mean=+5.313 sd=8.732 ci95=[+1.713,+10.000]
+  D_I2_HAND    mean=+6.612 sd=8.448 ci95=[+2.912,+10.688]
+  E_I2_SELF    mean=+6.612 sd=8.448 ci95=[+2.912,+10.688]
+  F_I2_HILL    mean=+3.650 sd=8.428 ci95=[-0.162,+7.925]
+  G_I2_RAND    mean=+6.612 sd=8.448 ci95=[+2.912,+10.688]
+
+-- domain 1 (fresh worlds) --
+  A_I0         mean=+11.925 sd=15.664 ci95=[+5.438,+20.062]
+  B_I0_HILL    mean=+11.925 sd=15.664 ci95=[+5.438,+20.062]
+  C_I0_RAND    mean=+11.925 sd=15.664 ci95=[+5.438,+20.062]
+  D_I2_HAND    mean=+6.188 sd=8.081 ci95=[+2.587,+10.275]
+  E_I2_SELF    mean=+6.188 sd=8.081 ci95=[+2.587,+10.275]
+  F_I2_HILL    mean=+6.562 sd=8.941 ci95=[+2.437,+11.013]
+  G_I2_RAND    mean=+6.188 sd=8.081 ci95=[+2.587,+10.275]
+
+-- domain 2 (fresh worlds) --
+  A_I0         mean=+7.013 sd=10.572 ci95=[+2.200,+12.400]
+  B_I0_HILL    mean=+7.013 sd=10.572 ci95=[+2.200,+12.400]
+  C_I0_RAND    mean=+7.013 sd=10.572 ci95=[+2.200,+12.400]
+  D_I2_HAND    mean=+9.625 sd=11.284 ci95=[+4.400,+15.163]
+  E_I2_SELF    mean=+9.625 sd=11.284 ci95=[+4.400,+15.163]
+  F_I2_HILL    mean=+7.800 sd=8.902 ci95=[+3.875,+12.200]
+  G_I2_RAND    mean=+9.625 sd=11.284 ci95=[+4.400,+15.163]
+
+-- domain 3 (fresh worlds) --
+  A_I0         mean=+39.604 sd=16.258 ci95=[+31.542,+46.896]
+  B_I0_HILL    mean=+39.604 sd=16.258 ci95=[+31.542,+46.896]
+  C_I0_RAND    mean=+39.604 sd=16.258 ci95=[+31.542,+46.896]
+  D_I2_HAND    mean=+43.563 sd=13.294 ci95=[+37.208,+49.562]
+  E_I2_SELF    mean=+43.563 sd=13.294 ci95=[+37.208,+49.562]
+  F_I2_HILL    mean=+40.792 sd=18.015 ci95=[+31.500,+48.479]
+  G_I2_RAND    mean=+43.563 sd=13.294 ci95=[+37.208,+49.562]
+
+-- domain 4 (fresh worlds) --
+  A_I0         mean=+59.400 sd=9.841 ci95=[+55.006,+64.198]
+  B_I0_HILL    mean=+59.400 sd=9.841 ci95=[+55.006,+64.198]
+  C_I0_RAND    mean=+59.400 sd=9.841 ci95=[+55.006,+64.198]
+  D_I2_HAND    mean=+49.963 sd=20.662 ci95=[+38.835,+58.700]
+  E_I2_SELF    mean=+49.963 sd=20.662 ci95=[+38.835,+58.700]
+  F_I2_HILL    mean=+43.975 sd=19.975 ci95=[+33.808,+53.037]
+  G_I2_RAND    mean=+49.963 sd=20.662 ci95=[+38.835,+58.700]
+
+=== PART 2b: paired causal deltas (avg solver-gain pp, domains 0-2) ===
+D_HAND - A_I0 (hand-designed stronger improver) n=16 mean=-0.6083 sd=9.4661 ci95=[-4.9667,+4.0583] p_sign=0.8226
+E_SELF - D_HAND (self-directed change to HAND) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+F_HILL - D_HAND (hill meta change to HAND) n=16 mean=-1.4708 sd=6.7294 ci95=[-4.4417,+1.8042] p_sign=0.3952
+G_RAND - D_HAND (random meta change to HAND) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+E_SELF - F_HILL (self vs non-self hill, matched) n=16 mean=+1.4708 sd=6.7294 ci95=[-1.8000,+4.4417] p_sign=0.3952
+E_SELF - G_RAND (self vs random, matched) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+B_I0_HILL - A_I0 (ordinary meta improves I0?) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+E_SELF - A_I0 n=16 mean=-0.6083 sd=9.4661 ci95=[-4.9667,+4.0583] p_sign=0.8226
+
+=== PART 3: SUCCESSOR (maker improver produces better improver from I0 start) ===
+Each maker applies improve() to meta-problem(start=I0) with budget Mmeta=40, innerB=200
+product by A_I0         = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+product by D_HAND       = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+product by E_SELF       = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+product by F_HILL       = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+product by G_RAND       = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+
+-- product quality on domain 0 --
+  maker=A_I0         mean=+9.400 sd=11.884 ci95=[+3.987,+15.187]
+  maker=D_HAND       mean=+9.400 sd=11.884 ci95=[+3.987,+15.187]
+  maker=E_SELF       mean=+9.400 sd=11.884 ci95=[+3.987,+15.187]
+  maker=F_HILL       mean=+9.400 sd=11.884 ci95=[+3.987,+15.187]
+  maker=G_RAND       mean=+9.400 sd=11.884 ci95=[+3.987,+15.187]
+
+-- product quality on domain 1 --
+  maker=A_I0         mean=+4.525 sd=10.345 ci95=[-0.100,+9.725]
+  maker=D_HAND       mean=+4.525 sd=10.345 ci95=[-0.100,+9.725]
+  maker=E_SELF       mean=+4.525 sd=10.345 ci95=[-0.100,+9.725]
+  maker=F_HILL       mean=+4.525 sd=10.345 ci95=[-0.100,+9.725]
+  maker=G_RAND       mean=+4.525 sd=10.345 ci95=[-0.100,+9.725]
+
+-- product quality on domain 2 --
+  maker=A_I0         mean=+3.638 sd=5.571 ci95=[+1.088,+6.475]
+  maker=D_HAND       mean=+3.638 sd=5.571 ci95=[+1.088,+6.475]
+  maker=E_SELF       mean=+3.638 sd=5.571 ci95=[+1.088,+6.475]
+  maker=F_HILL       mean=+3.638 sd=5.571 ci95=[+1.088,+6.475]
+  maker=G_RAND       mean=+3.638 sd=5.571 ci95=[+1.088,+6.475]
+
+-- product quality on domain 3 --
+  maker=A_I0         mean=+48.771 sd=13.748 ci95=[+41.333,+54.104]
+  maker=D_HAND       mean=+48.771 sd=13.748 ci95=[+41.333,+54.104]
+  maker=E_SELF       mean=+48.771 sd=13.748 ci95=[+41.333,+54.104]
+  maker=F_HILL       mean=+48.771 sd=13.748 ci95=[+41.333,+54.104]
+  maker=G_RAND       mean=+48.771 sd=13.748 ci95=[+41.333,+54.104]
+
+-- product quality on domain 4 --
+  maker=A_I0         mean=+59.366 sd=20.739 ci95=[+49.129,+69.261]
+  maker=D_HAND       mean=+59.366 sd=20.739 ci95=[+49.129,+69.261]
+  maker=E_SELF       mean=+59.366 sd=20.739 ci95=[+49.129,+69.261]
+  maker=F_HILL       mean=+59.366 sd=20.739 ci95=[+49.129,+69.261]
+  maker=G_RAND       mean=+59.366 sd=20.739 ci95=[+49.129,+69.261]
+
+=== PART 3b: paired product deltas (avg domains 0-2) ===
+PROD(D_HAND)-PROD(A_I0) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+PROD(E_SELF)-PROD(D_HAND) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+PROD(E_SELF)-PROD(F_HILL) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+PROD(F_HILL)-PROD(D_HAND) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+PROD(E_SELF)-PROD(A_I0) n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+
+=== PART 4: GENERATIONAL COMPOUNDING (G0=I0, G1=HAND, G2=self-from-G1, G3=self-from-G2) ===
+G0 = best(0.00) tweak1(0.50) eval(0.50) replace(0.00) | keep 2, caution 0.00
+G1 = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+G2 = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+G3 = rank(0.40) cross(0.40) move(0.40) tweakk(0.40) eval(0.35) drop(0.30) eval(0.80) keep(0.00) recheck(0.50) adapt(0.10) | keep 10, caution 0.80
+G0_solver_gain n=16 mean=+8.0833 sd=6.2049 ci95=[+5.3083,+11.1500] p_sign=0.0001
+G1_solver_gain n=16 mean=+7.4750 sd=5.4051 ci95=[+5.1708,+10.2750] p_sign=0.0000
+G2_solver_gain n=16 mean=+7.4750 sd=5.4051 ci95=[+5.1708,+10.2750] p_sign=0.0000
+G3_solver_gain n=16 mean=+7.4750 sd=5.4051 ci95=[+5.1708,+10.2750] p_sign=0.0000
+G1-G0 n=16 mean=-0.6083 sd=9.4661 ci95=[-4.9667,+4.0583] p_sign=0.8226
+G2-G1 n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+G3-G2 n=16 mean=+0.0000 sd=0.0000 ci95=[+0.0000,+0.0000] p_sign=1.0000
+
+=== PART 5: ECONOMICS ===
+one long solver improve (B=500) wall_s=0.002
+one 5-round short_seq (B=500) wall_s=0.002
+one self_directed meta (M=40,inner=200) wall_s=0.497
+one hill_meta (M=40,inner=200) wall_s=0.750
+
+=== SUMMARY ===
+Fresh seeds base=9001, W=16. No thresholds changed post-hoc.
+Caveats: toy numeric-policy domain; single-machine; same-model/session authorship; no external replication; small N.
+AGI: NOT ESTABLISHED  RSI: EXPERIMENTAL  LEVEL E: NOT ESTABLISHED
+elapsed_s=1.25

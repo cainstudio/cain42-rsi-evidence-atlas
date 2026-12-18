@@ -2,6 +2,15 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.2 (18 December 2026): IMPROVER-2, Genesis V3 meta diagnostics, ROUNDS-1
+
+Published with the project owner's approval ("put more RSI evidence on github") by session b1993f. Additive only. Each folder has a `PUBLICATION_NOTE.md` and its own `SHA256SUMS.txt`.
+
+- **`research/IMPROVER-2/`**: the 17 Dec run (prepared but never pushed). Result negative: no causal self-improvement, no better successor, no compounding. Re-run 18 Dec: the output is identical apart from the wall-clock lines. Deviations from its plan (seed base 9001 v 7001+, one scorer, no Holm, extra arms, code not hash-frozen) are listed. Also `followup-snapshot/` (work in progress; not evidence of any gain).
+- **`research/GENESIS-V3-META-DIAGNOSTICS/`**: headroom, meta-climb and coordinated meta-improver tests left out of the Genesis V3 publication. Re-run 18 Dec: outputs identical. Meta-search did not beat its parent; 2× budget did. Also `INF1_LINEAGE_CORRECTION.md` (its zero counter reworded on publication).
+- **`research/ROUNDS-1-DEV/`**: an 8-seed development run (nothing frozen). Short rounds look better only as a repair of start-measurement; one long run with a recheck does as well.
+- `research/index.md`: three rows added. The census card `EXPERIMENTS/IMPROVER-2.md` (generated, "planned; no frozen plan or result") is now out of date; the next registry rebuild should use `research/IMPROVER-2/`.
+
 ## v1.3.1 (18 December 2026): KSR-143R code, seeds and rows
 
 Published with the project owner's approval ("yes publish the KSR-143R code, seeds and raw rows") by session b1993f. Additive only.

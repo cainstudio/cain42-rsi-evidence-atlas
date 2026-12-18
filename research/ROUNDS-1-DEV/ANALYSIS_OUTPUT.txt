@@ -1,0 +1,11 @@
+8 seeds; points gained by a solver; difference from one long run, 95% bootstrap interval
+I0                 | practised   5.75 -3.31 [-5.69,-1.02] 1/8 | sealed  36.32 -2.51 [-4.30,-0.87] 1/8 | kept 0.0 cpu 0
+HAND               | practised   9.85 +0.79 [-1.61,+3.29] 4/8 | sealed  35.25 -3.59 [-4.91,-2.14] 0/8 | kept 0.0 cpu 0
+long               | practised   9.06 +0.00 [+0.00,+0.00] 0/8 | sealed  38.83 +0.00 [+0.00,+0.00] 0/8 | kept 0.8 cpu 108
+long.start200      | practised   7.90 -1.16 [-4.39,+1.89] 2/8 | sealed  38.00 -0.83 [-3.24,+1.27] 3/8 | kept 0.6 cpu 108
+long.recheck       | practised  12.72 +3.65 [+1.30,+5.38] 7/8 | sealed  40.84 +2.00 [-0.14,+3.79] 6/8 | kept 1.0 cpu 108
+rounds2            | practised  10.26 +1.20 [-0.37,+3.24] 3/8 | sealed  39.75 +0.91 [-0.36,+2.49] 2/8 | kept 1.1 cpu 107
+rounds4            | practised  10.96 +1.90 [-0.03,+3.91] 6/8 | sealed  40.30 +1.46 [-0.23,+3.22] 4/8 | kept 2.0 cpu 107
+rounds8            | practised  11.77 +2.70 [+0.98,+4.50] 7/8 | sealed  40.73 +1.89 [+0.66,+3.02] 6/8 | kept 3.1 cpu 105
+rounds8.start200   | practised  10.20 +1.14 [-1.82,+3.68] 6/8 | sealed  40.21 +1.38 [-0.31,+3.03] 5/8 | kept 3.6 cpu 108
+rounds8.nocheck    | practised  10.07 +1.00 [-1.50,+3.41] 5/8 | sealed  40.30 +1.47 [-0.27,+3.07] 6/8 | kept 8.0 cpu 107

@@ -1,0 +1,6 @@
+g0 mean 6.72 sd one episode 11.37 | against I0: diff 0.00  sd same worlds 0.00  sd different worlds 0.00  episodes per side to see 1 point at 2 se: same 0 different 0
+g1 mean 9.96 sd one episode 11.62 | against I0: diff 3.23  sd same worlds 15.30  sd different worlds 15.31  episodes per side to see 1 point at 2 se: same 936 different 937
+g2 mean 3.11 sd one episode 7.70 | against I0: diff -3.61  sd same worlds 11.77  sd different worlds 13.26  episodes per side to see 1 point at 2 se: same 554 different 703
+g3 mean 0.00 sd one episode 0.00 | against I0: diff -6.72  sd same worlds 11.37  sd different worlds 11.55  episodes per side to see 1 point at 2 se: same 518 different 534
+g4 mean 7.23 sd one episode 11.94 | against I0: diff 0.51  sd same worlds 14.30  sd different worlds 14.62  episodes per side to see 1 point at 2 se: same 818 different 855
+g5 mean 6.89 sd one episode 13.17 | against I0: diff 0.17  sd same worlds 12.29  sd different worlds 14.09  episodes per side to see 1 point at 2 se: same 604 different 794
