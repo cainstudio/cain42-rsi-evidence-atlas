@@ -1,0 +1,1107 @@
+{
+ "head": "9fe79c7cd5ef4a8800faa25b49b9d7667f345a11",
+ "partA_newly_listed": [
+  {
+   "path": "research/GENESIS/GENESIS_EXECUTION_LOG.md",
+   "first_commit": "b667b9f",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": false,
+   "changed_after_listing_in": [
+    "2af3f55"
+   ]
+  },
+  {
+   "path": "research/GENESIS/gap_analysis.json",
+   "first_commit": "1e8ae97",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": []
+  },
+  {
+   "path": "research/KSR-151/KSR151_INDEPENDENT_REPRODUCTION.md",
+   "first_commit": "e9d6f6c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/KSR151_KSR150_FORENSIC_RECONCILIATION.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": false
+  },
+  {
+   "path": "research/KSR-151/KSR151_OPEN_QUESTIONS.md",
+   "first_commit": "e9d6f6c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/KSR151_STATISTICAL_FOUNDATION.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/SHA256SUMS.txt",
+   "first_commit": "e9d6f6c",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-151/ksr151_bayes_resolution.py",
+   "first_commit": "986fc4c",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/ksr151_estimator_comparison.csv",
+   "first_commit": "e9d6f6c",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/ksr151_independent_impl.py",
+   "first_commit": "e9d6f6c",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-151/ksr151_scenario_results.json",
+   "first_commit": "e9d6f6c",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-152/KSR152_BENCHMARK.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": false
+  },
+  {
+   "path": "research/KSR-152/SHA256SUMS.txt",
+   "first_commit": "b667b9f",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-152/benchmark.py",
+   "first_commit": "986fc4c",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-152/ksr152_baseline.json",
+   "first_commit": "986fc4c",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-152/ksr152_self_improvement.py",
+   "first_commit": "b667b9f",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-152/ksr152_self_improvement_results.json",
+   "first_commit": "b667b9f",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-153/KSR153_INVENTION_ENGINE.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": false
+  },
+  {
+   "path": "research/KSR-153/SHA256SUMS.txt",
+   "first_commit": "78fb492",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-153/ksr153_invention_engine.py",
+   "first_commit": "78fb492",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-153/ksr153_invention_results.json",
+   "first_commit": "78fb492",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-154/KSR154_SECOND_ORDER.md",
+   "first_commit": "b285507",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-154/SHA256SUMS.txt",
+   "first_commit": "b285507",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-154/ksr154_improver_harness.py",
+   "first_commit": "b285507",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-154/ksr154_improver_results.json",
+   "first_commit": "b285507",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-155/KSR155_MULTIGENERATION.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": false
+  },
+  {
+   "path": "research/KSR-155/SHA256SUMS.txt",
+   "first_commit": "f6dae48",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-155/ksr155_cleanroom_verify.py",
+   "first_commit": "1e8ae97",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-155/ksr155_multigeneration.py",
+   "first_commit": "f6dae48",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-155/ksr155_multigeneration_results.json",
+   "first_commit": "f6dae48",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-156/KSR156_TRANSFER_INHERITANCE.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": []
+  },
+  {
+   "path": "research/KSR-157/KSR157_AUTONOMOUS_RESEARCH_CYCLE.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": []
+  },
+  {
+   "path": "research/KSR-158/KSR158_RELEASE_CANDIDATE.md",
+   "first_commit": "9381e3d",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": []
+  },
+  {
+   "path": "research/KSR-158/KSR158_REPLICATION.md",
+   "first_commit": "986fc4c",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": false,
+   "changed_after_listing_in": [
+    "2af3f55"
+   ]
+  },
+  {
+   "path": "research/KSR-160/KSR160_INTEGRATION.md",
+   "first_commit": "9381e3d",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": []
+  },
+  {
+   "path": "research/KSR-161/KSR161_FINAL_REPORT.md",
+   "first_commit": "fd8d372",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-161/SHA256SUMS.txt",
+   "first_commit": "fd8d372",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-162/KSR162_DIAGNOSIS.md",
+   "first_commit": "595d778",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-162/KSR162_SECOND_ORDER.md",
+   "first_commit": "595d778",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-162/SHA256SUMS.txt",
+   "first_commit": "595d778",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-162/ksr162_failure_taxonomy.json",
+   "first_commit": "595d778",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-162/ksr162_second_order.py",
+   "first_commit": "595d778",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-162/ksr162_second_order_results.json",
+   "first_commit": "595d778",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-163/KSR163_META_IMPROVER.md",
+   "first_commit": "f0cd964",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-163/KSR163_PROJECT_SINGULARITY_REPORT.md",
+   "first_commit": "f0cd964",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-163/SHA256SUMS.txt",
+   "first_commit": "f0cd964",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-163/ksr163_meta_improver.py",
+   "first_commit": "f0cd964",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-163/ksr163_meta_improver_results.json",
+   "first_commit": "f0cd964",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/KSR164_EXTERNAL_REALITY.md",
+   "first_commit": "3d543ea",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/KSR164_OPEN_ENDED.md",
+   "first_commit": "ccc2899",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/SHA256SUMS.txt",
+   "first_commit": "ccc2899",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": false,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-164/SOLUTION_LEAKAGE_AUDIT.md",
+   "first_commit": "ccc2899",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/ksr164_external_harness.py",
+   "first_commit": "3d543ea",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/ksr164_external_pilot.json",
+   "first_commit": "3d543ea",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/ksr164_external_pilot.py",
+   "first_commit": "3d543ea",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/ksr164_open_ended.py",
+   "first_commit": "ccc2899",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-164/ksr164_open_ended_results.json",
+   "first_commit": "ccc2899",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-165/CAIN43_ARCHITECTURE.md",
+   "first_commit": "5d1bdc6",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-165/SHA256SUMS.txt",
+   "first_commit": "5d1bdc6",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-165/cain43_synthesis.py",
+   "first_commit": "5d1bdc6",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-165/cain43_synthesis_results.json",
+   "first_commit": "5d1bdc6",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-166/KSR166_LIBRARY_LEARNING.md",
+   "first_commit": "ab0938a",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-166/SHA256SUMS.txt",
+   "first_commit": "ab0938a",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-166/ksr166_library_learning.py",
+   "first_commit": "ab0938a",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-166/ksr166_library_learning_results.json",
+   "first_commit": "ab0938a",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-167/KSR167_REPORT.md",
+   "first_commit": "4924dc5",
+   "class": "supporting documentation (report)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-167/SHA256SUMS.txt",
+   "first_commit": "4924dc5",
+   "class": "folder seal (manifest)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": false
+  },
+  {
+   "path": "research/KSR-167/ksr167_primitive_invention.py",
+   "first_commit": "4924dc5",
+   "class": "authoritative evidence (code that produced or checks results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/KSR-167/ksr167_primitive_invention_results.json",
+   "first_commit": "4924dc5",
+   "class": "authoritative evidence (data/results)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": true,
+   "changed_after_listing_in": [],
+   "in_folder_seal": true,
+   "folder_seal_hash_equals_first_commit": true
+  },
+  {
+   "path": "research/MASTER_RESEARCH_ATLAS.md",
+   "first_commit": "986fc4c",
+   "class": "generated output (assemble.sh)",
+   "listed_hash_equals_first_commit": true,
+   "at_head": true,
+   "head_equals_listed_2026_12_18": false,
+   "changed_after_listing_in": [
+    "2af3f55"
+   ]
+  }
+ ],
+ "partB_folder_seals": [
+  {
+   "folder": "research/GENESIS-V3-META-DIAGNOSTICS",
+   "listed": 12,
+   "bad": [],
+   "unlisted_in_folder": []
+  },
+  {
+   "folder": "research/IMPROVER-2",
+   "listed": 55,
+   "bad": [],
+   "unlisted_in_folder": []
+  },
+  {
+   "folder": "research/KSR-143R",
+   "listed": 107,
+   "bad": [],
+   "unlisted_in_folder": []
+  },
+  {
+   "folder": "research/KSR-147",
+   "listed": 11,
+   "bad": [],
+   "unlisted_in_folder": [
+    "KSR147_EVIDENCE_MANIFEST.json"
+   ]
+  },
+  {
+   "folder": "research/KSR-151",
+   "listed": 8,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-152",
+   "listed": 5,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-153",
+   "listed": 3,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-154",
+   "listed": 3,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-155",
+   "listed": 4,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-161",
+   "listed": 1,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-162",
+   "listed": 5,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-163",
+   "listed": 4,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-164",
+   "listed": 8,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-165",
+   "listed": 3,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-166",
+   "listed": 3,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/KSR-167",
+   "listed": 3,
+   "bad": [],
+   "unlisted_in_folder": [
+    "STATUS_NOTE.md"
+   ]
+  },
+  {
+   "folder": "research/ROUNDS-1-DEV",
+   "listed": 18,
+   "bad": [],
+   "unlisted_in_folder": []
+  },
+  {
+   "folder": "research/SELFMOD-1-RAW",
+   "listed": 4,
+   "bad": [],
+   "unlisted_in_folder": []
+  }
+ ],
+ "partC_zero_counters_at_2212b99": [
+  {
+   "path": "EXTERNAL_VALIDATION/FIX_LIST.md",
+   "line": 18,
+   "text_before": "| 5 | `CAIN-42-Superorganism` Discussion #5 title | \"\u2026; 0 external replications\" | Retitle the ending to \"\u2026; no outside replication of RSI-RESID-3 yet\", or add a comment linking the audit | cbace5 |",
+   "byte_identical_at_head": true,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": null
+  },
+  {
+   "path": "EXTERNAL_VALIDATION/FIX_LIST.md",
+   "line": 19,
+   "text_before": "| 6 | `CAIN-42-PROJECT-GENESIS-INFINITY` commit `43c2794` message | \"\u2026 \u00b7 external replications: 0\" | Cannot be changed. Recorded in this audit only. | none |",
+   "byte_identical_at_head": true,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": null
+  },
+  {
+   "path": "research/GENESIS/GENESIS_EXECUTION_LOG.md",
+   "line": 94,
+   "text_before": "LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED.",
+   "byte_identical_at_head": false,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": "LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT YET OBTAINED."
+  },
+  {
+   "path": "research/KSR-145/KSR145_FINAL_READINESS_REPORT.md",
+   "line": 55,
+   "text_before": "Internal verification only. **Independent external replication: 0 / NOT_OBTAINED** (Darla Brown's",
+   "byte_identical_at_head": true,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-146/KSR146_FINAL_READINESS_REPORT.md",
+   "line": 30,
+   "text_before": "- External replication = **0 / NOT_OBTAINED**.",
+   "byte_identical_at_head": true,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-151/KSR151_INDEPENDENT_REPRODUCTION.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-151/KSR151_KSR150_FORENSIC_RECONCILIATION.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-152/KSR152_BENCHMARK.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-153/KSR153_INVENTION_ENGINE.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-154/KSR154_SECOND_ORDER.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-155/KSR155_MULTIGENERATION.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-158/KSR158_REPLICATION.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED**",
+   "byte_identical_at_head": false,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT YET OBTAINED**"
+  },
+  {
+   "path": "research/KSR-161/KSR161_FINAL_REPORT.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-162/KSR162_DIAGNOSIS.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-162/KSR162_SECOND_ORDER.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-163/KSR163_META_IMPROVER.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 HIGHER-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPE",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-163/KSR163_PROJECT_SINGULARITY_REPORT.md",
+   "line": 5,
+   "text_before": "LEVEL E NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-164/KSR164_EXTERNAL_REALITY.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-164/KSR164_OPEN_ENDED.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-165/CAIN43_ARCHITECTURE.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-166/KSR166_LIBRARY_LEARNING.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/KSR-167/KSR167_REPORT.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 MULTI-GENERATIONAL COMPOUNDING: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION: 0**",
+   "byte_identical_at_head": true,
+   "status_note_names_it": true,
+   "hash_locked_in_folder": true,
+   "text_at_head": null
+  },
+  {
+   "path": "research/MASTER_RESEARCH_ATLAS.md",
+   "line": 3,
+   "text_before": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REPLICATION: 0 / NOT OBTAINED**",
+   "byte_identical_at_head": false,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": "**AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 SECOND-ORDER RSI: NOT ESTABLISHED \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT YET OBTAINED**"
+  },
+  {
+   "path": "research/MASTER_RESEARCH_ATLAS.md",
+   "line": 64,
+   "text_before": "replication: **0**. The measurement layer (reliability estimator) is now honestly characterized: the",
+   "byte_identical_at_head": false,
+   "status_note_names_it": false,
+   "hash_locked_in_folder": false,
+   "text_at_head": "scientific replication of RSI: **not yet obtained** (external checks so far: Darla Brown's signed, self-declared independent rerun of the KSR-81R engine; Amanda's signed paid offline review). The meas"
+  }
+ ]
+}
