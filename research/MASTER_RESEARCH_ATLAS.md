@@ -1,6 +1,6 @@
 # CAIN-42 — Master Research Atlas
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · EXTERNAL REPLICATION: 0 / NOT OBTAINED**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT YET OBTAINED**
 
 Central navigation for the CAIN-42 recursive self-improvement research program. Status tags:
 IMPLEMENTED · EXECUTED · REPRODUCED · INDEPENDENTLY VERIFIED · UNRESOLVED · FAILED · SUPERSEDED.
@@ -60,7 +60,7 @@ Infrastructure progress ≠ experimental progress ≠ demonstrated RSI. Levels 0
 ## 7. Where the program stands
 
 First-order: shown in constructed worlds. Second-order: **not established** (SELFMOD-1, IMPROVER-1 P1,
-KSR-81R, KSR-113–124). Compounding: **not established**. Transfer: underpowered/designed. External
-replication: **0**. The measurement layer (reliability estimator) is now honestly characterized: the
+KSR-81R, KSR-113–124). Compounding: **not established**. Transfer: underpowered/designed. Independent
+scientific replication of RSI: **not yet obtained** (external checks so far: Darla Brown's signed, self-declared independent rerun of the KSR-81R engine; Amanda's signed paid offline review). The measurement layer (reliability estimator) is now honestly characterized: the
 binding constraint is cluster count, and the gate must be reformulated as a margin-based test with
 escalation. The improver itself remains the open scientific target (KSR-152–154).
