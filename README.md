@@ -89,7 +89,7 @@ All benchmarks are constructed by the same organisation. Second-order tests are 
 ## Roadmap (in priority order)
 
 1. A valid, powered reliability gate (cluster escalation or a better ICC estimator), with an outside methods review.
-2. ITI-1 and IMPROVER-2: matched tests of whether a self-improved improver makes better improvers, at equal compute, on a sealed set.
+2. ITI-1: a matched test of whether a self-improved improver makes better improvers, at equal compute, on a sealed set. (IMPROVER-2, a smaller unsealed test of this, ran on 17 Dec and failed.)
 3. Stream V2 on task families it was not developed on.
 4. An unaffiliated re-implementation of one RSI experiment.
 
@@ -125,8 +125,8 @@ Computed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.
 | Supporting RSI mechanisms | 203 |
 | Related but not RSI | 147 |
 | Inconclusive | 172 |
-| Failed or contradicted | 184 |
-| Untested or blocked | 49 |
+| Failed or contradicted | 185 |
+| Untested or blocked | 48 |
 | Generational studies, hand-audited | 4 |
 | Packages whose own verifier passed a clean-room run (integrity, not science) | 371 |
 | Independent artifact reproductions | 1 (Darla Brown, KSR-81R engine) |

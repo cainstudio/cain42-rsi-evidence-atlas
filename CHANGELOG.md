@@ -2,6 +2,15 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.4 (18 December 2026): IMPROVER-2 reclassified
+
+By session b1993f, with the project owner's approval ("yes correct the IMPROVER-2 entry"). One class change; nothing else in the registry moves.
+
+- `IMPROVER-2`: class 7 UNTESTED OR BLOCKED ("planned; no frozen plan or result") → **class 6 FAILED OR CONTRADICTED**. The run's files were published in v1.3.2 (`research/IMPROVER-2/`, commit `03e0cd7`) and its output was re-run identical. Every primary claim failed: self-directed edits changed nothing, every successor equalled the original, no compounding. Same class as GENESIS-INF-1. The row records the plan deviations and that nobody outside the session scored it.
+- Done by editing `sources/audits.json` (new basis "hand audit (b1993f, 2026-12-18)") and rebuilding with `tools/build_registry.py` and `tools/make_atlas.py`. Check first: the same rebuild with main's `audits.json` reproduces main's `COMPLETE_EVIDENCE_INDEX.*` and every generated page byte for byte.
+- Counts: failed or contradicted 184 → 185; untested or blocked 49 → 48. Updated in the generated pages and in the hand-written `README.md` and `INVESTOR_DUE_DILIGENCE.md`.
+- `RSI_EVIDENCE_DASHBOARD.md` and the `README.md` roadmap no longer say IMPROVER-2 has no result. ITI-1 is still untested.
+
 ## v1.3.3 (18 December 2026): status wording; atlas check passes again
 
 By session root-22, under the owner's standing rule against bare zero counters and the 18 Dec request to put the RSI evidence on GitHub. No result, class or count changes.

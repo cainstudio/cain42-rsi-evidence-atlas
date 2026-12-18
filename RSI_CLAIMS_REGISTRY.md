@@ -14,8 +14,8 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | SUPPORTING RSI MECHANISM | 203 |
 | RELATED BUT NOT RSI | 147 |
 | INCONCLUSIVE | 172 |
-| FAILED OR CONTRADICTED | 184 |
-| UNTESTED OR BLOCKED | 49 |
+| FAILED OR CONTRADICTED | 185 |
+| UNTESTED OR BLOCKED | 48 |
 
 ## Hand-audited claims (all classes)
 
@@ -55,6 +55,7 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | 6 FAILED OR CONTRADICTED | `CHOOSER-1` | 620d498066c3f594b07ffbc507ec4b00eb54e3b5 | 11.6% against 12.0% without | [source](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/tree/620d498066c3f594b07ffbc507ec4b00eb54e3b5) |
 | 6 FAILED OR CONTRADICTED | `GENESIS-INF-1` | c347053 | failed: NO_IMPROVEMENT, NOT_COMPOUNDING; integrity PASS | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/c347053b46a3e3484c6eb9a745407fa8a7bf46f5/inf1) |
 | 6 FAILED OR CONTRADICTED | `HIERCOMP-2` | 33013f09d90c8bfe539893e081b22204faf7045a | learned library +23.4 on circuits, -5.9 on sequences; second round added nothing; no test passes with family correction | [source](https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi/tree/33013f09d90c8bfe539893e081b22204faf7045a) |
+| 6 FAILED OR CONTRADICTED | `IMPROVER-2` | 03e0cd7 | failed: no causal self-improvement, no better successor, no compounding | [source](https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/03e0cd7/research/IMPROVER-2) |
 | 6 FAILED OR CONTRADICTED | `MERT-3` | a659ba261b917ee8dd82a37e8a5b4b5b9c7fd144 | contradicted by direct search | [source](https://github.com/cainstudio/cain42-mert-3-feedback-study/tree/a659ba261b917ee8dd82a37e8a5b4b5b9c7fd144) |
 | 6 FAILED OR CONTRADICTED | `OPENCODE-EXP1-SWAP` | 43c2794 | failed on reach; efficiency only (reordering) | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/43c2794) |
 | 6 FAILED OR CONTRADICTED | `PROOFOPT-1` | 80a8d0fcb7c65c6f199d3836f27443dce2f0e651 | 87.9% against 92.9% for blind search at equal work; 0 of 6 planned tests supported | [source](https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651) |
@@ -78,7 +79,6 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | 6 FAILED OR CONTRADICTED | `V12` | 76043cc | contradicted by the equal-compute control | [source](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study/tree/76043cc1d42374fe90bf3925e10769ecaa94a9fb) |
 | 6 FAILED OR CONTRADICTED | `V13` | eee366c47666021ece27d2cb41dc7fd4a20f13c2 | contradicted by its audit | [source](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer/tree/eee366c47666021ece27d2cb41dc7fd4a20f13c2) |
 | 7 UNTESTED OR BLOCKED | `HEARTBEAT` |  | planning | private (not inspectable) |
-| 7 UNTESTED OR BLOCKED | `IMPROVER-2` |  | planned; no frozen plan or result | [source](https://github.com/cainstudio/cain42-recursive-self-improvement-proof) |
 | 7 UNTESTED OR BLOCKED | `ITI-1` |  | planned by session 46911a; fresh sealed held-out set committed by hash before code freeze (tasks fcdca26ab8c8212d60b354595fcb663caa843075797cc0a6220f44f9d671ff9… | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) |
 | 7 UNTESTED OR BLOCKED | `PROOF-1` |  | in development | private (not inspectable) |
 | 7 UNTESTED OR BLOCKED | `REPO:cain-42-frontier-run-protocol` |  | untested | [source](https://github.com/cainstudio/cain-42-frontier-run-protocol) |

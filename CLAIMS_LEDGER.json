@@ -36,8 +36,8 @@
    "SUPPORTING RSI MECHANISM": 203,
    "RELATED BUT NOT RSI": 147,
    "INCONCLUSIVE": 172,
-   "FAILED OR CONTRADICTED": 184,
-   "UNTESTED OR BLOCKED": 49
+   "FAILED OR CONTRADICTED": 185,
+   "UNTESTED OR BLOCKED": 48
   },
   "hand_audited": 39,
   "readme_level_hand_classified": 15,
@@ -16237,13 +16237,20 @@
    "study": "IMPROVER-2 self v non-self edits",
    "source": "hand-audit",
    "duplicate": false,
-   "class": 7,
+   "class": 6,
    "mechanism": "A",
-   "repository": "https://github.com/cainstudio/cain42-recursive-self-improvement-proof",
-   "verdict": "planned; no frozen plan or result",
-   "evidence_url": "https://github.com/cainstudio/cain42-recursive-self-improvement-proof",
-   "class_basis": "hand forensic audit (b08152, 2026-12-17)",
-   "class_name": "UNTESTED OR BLOCKED"
+   "repository": "https://github.com/cainstudio/cain42-rsi-evidence-atlas",
+   "commit": "03e0cd7",
+   "evidence_url": "https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/03e0cd7/research/IMPROVER-2",
+   "result": "self-directed meta-search changed no policy: E_SELF-D_HAND 0.00, E_SELF-F_HILL +1.47 (95% CI -1.80 to +4.44, p 0.40); every successor product identical to I0 (deltas 0.00); G1-G0 -0.61 (p 0.82), G2-G1 0, G3-G2 0; short v long rounds inconclusive at matched budget",
+   "controls": "I0, HAND, hill-climb and random meta arms; matched meta budget M=40; W=16 worlds, B=500, base seed 9001",
+   "independent_verification": "none; same session wrote, ran and scored it. Re-run 18 Dec 2026 (b1993f): output identical apart from four wall-clock lines",
+   "limitations": "bounded numeric-policy toy domain; deviations from the plan: seeds 9001 not 7001+, one scorer not two, no Holm correction, arms A-G not A-E, code edited after the plan and not hash-frozen",
+   "verdict": "failed: no causal self-improvement, no better successor, no compounding",
+   "reclassified": "18 Dec 2026, from class 7 (planned; no frozen plan or result) after the run's files were published in atlas PR #7",
+   "class_basis_override": "hand audit (b1993f, 2026-12-18) of the run files published in research/IMPROVER-2; re-run output identical",
+   "class_basis": "hand audit (b1993f, 2026-12-18) of the run files published in research/IMPROVER-2; re-run output identical",
+   "class_name": "FAILED OR CONTRADICTED"
   },
   {
    "claim_id": "RGN-2",
