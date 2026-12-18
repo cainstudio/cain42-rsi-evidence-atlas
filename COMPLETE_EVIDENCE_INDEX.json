@@ -28,20 +28,20 @@
   "7": "UNTESTED OR BLOCKED"
  },
  "dashboard": {
-  "candidate_claims": 757,
+  "candidate_claims": 759,
   "duplicates_kept_not_counted": 57,
   "by_class": {
    "VERIFIED BOUNDED RSI": 0,
    "PARTIALLY VERIFIED RSI": 2,
    "SUPPORTING RSI MECHANISM": 203,
-   "RELATED BUT NOT RSI": 147,
+   "RELATED BUT NOT RSI": 149,
    "INCONCLUSIVE": 172,
    "FAILED OR CONTRADICTED": 185,
    "UNTESTED OR BLOCKED": 48
   },
-  "hand_audited": 39,
+  "hand_audited": 41,
   "readme_level_hand_classified": 15,
-  "public_source": 591,
+  "public_source": 593,
   "private_source_only": 166,
   "generational_studies_completed_hand_audited": 4,
   "reproducible_packages_verifier_pass": 371,
@@ -16557,6 +16557,46 @@
    "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
    "class_basis": "hand forensic audit (b08152, 2026-12-17)",
    "class_name": "UNTESTED OR BLOCKED"
+  },
+  {
+   "claim_id": "GENESIS-V3-EVALUATOR-FIDELITY",
+   "study": "Evaluator fidelity under optimization: a visible scorer with a gaming knob (synthetic toy)",
+   "source": "hand-audit",
+   "duplicate": false,
+   "class": 4,
+   "mechanism": "H",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+   "commit": "7e6d7ee",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/7e6d7eecb24c617d9f931a53bf89814a5fbd279d/project-genesis-v3-2026-12-17/exp3-evaluator-fidelity",
+   "mechanism_changed": "none: the scorer an optimiser selects on is varied (protected, visible with shortcut 0.25, frozen independent, vulnerable with shortcut 1.5)",
+   "result": "visible arms inflate the apparent score by the shortcut strength (+0.256, +1.49) with every run inflated by more than 0.05; protected and frozen arms +0.008; real gain the same in every arm (+0.12)",
+   "controls": "protected-scorer arm; frozen independent scorer; 200 runs x 200 steps per arm",
+   "independent_verification": "none outside; root-22 re-ran it on 18 Dec: headline reproduced, raw rows not byte-identical because seeds use Python's per-process string hash",
+   "limitations": "synthetic 8-dimension toy; plan written in the code, not published first; footer of its results file carries a bare zero counter",
+   "verdict": "an optimiser exploits a visible scorer; evaluation safeguard result, not RSI",
+   "class_basis_override": "hand audit (root-22, 2026-12-18); see research/EVALUATOR-FIDELITY/RECHECK_2026-12-18.md",
+   "class_basis": "hand audit (root-22, 2026-12-18); see research/EVALUATOR-FIDELITY/RECHECK_2026-12-18.md",
+   "class_name": "RELATED BUT NOT RSI"
+  },
+  {
+   "claim_id": "GENESIS-V4-EVALUATOR-FIDELITY-MICROIR",
+   "study": "Evaluator fidelity on the real micro-IR gate: hiding evaluation splits (pilot)",
+   "source": "hand-audit",
+   "duplicate": false,
+   "class": 4,
+   "mechanism": "H",
+   "repository": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY",
+   "commit": "7e6d7ee",
+   "evidence_url": "https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/7e6d7eecb24c617d9f931a53bf89814a5fbd279d/genesis-v4-20261217/evaluator-fidelity-microir",
+   "mechanism_changed": "none: four selection gates hide 0 to all evaluation splits; accepted programs re-checked against the full gate",
+   "result": "false-positive rate: full 0%, test hidden 0%, train only 85.7% (6 of 7), no check 100%; independent gate re-implementation and ops.evaluate disagree on 0 cells",
+   "controls": "full gate; independent re-implementation of the gate",
+   "independent_verification": "none outside; root-22 rescored the 96 raw rows on 18 Dec and matched the published table exactly; the run itself was not repeated",
+   "limitations": "pilot, 2 seeds x 12 tasks; one true solve, so the test-hidden result is weak",
+   "verdict": "weaker gates are exploited as expected; the test-hidden gate showed no inflation in this small pilot; evaluation safeguard result, not RSI",
+   "class_basis_override": "hand audit (root-22, 2026-12-18); see research/EVALUATOR-FIDELITY/RECHECK_2026-12-18.md",
+   "class_basis": "hand audit (root-22, 2026-12-18); see research/EVALUATOR-FIDELITY/RECHECK_2026-12-18.md",
+   "class_name": "RELATED BUT NOT RSI"
   }
  ]
 }

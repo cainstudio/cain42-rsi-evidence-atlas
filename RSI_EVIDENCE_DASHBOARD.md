@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · SECOND-ORDER RSI: NOT ESTABLISHED · LEVEL E: NOT ESTABLISHED · INDEPENDENT SCIENTIFIC REPLICATION OF RSI: NOT OBTAINED**
 
-Checked against the source files on 17 December 2026 (UTC). Every row links to a numbered entry in the [master evidence register](research/RSI_EVIDENCE_REGISTER.md), where you can find the design, controls, compute accounting, seeds, confidence interval, commit and limitations. The census of all 757 candidate claims is in [DASHBOARD.md](DASHBOARD.md).
+Checked against the source files on 17 December 2026 (UTC). Every row links to a numbered entry in the [master evidence register](research/RSI_EVIDENCE_REGISTER.md), where you can find the design, controls, compute accounting, seeds, confidence interval, commit and limitations. The census of all 759 candidate claims is in [DASHBOARD.md](DASHBOARD.md).
 
 CAIN-42 does not ask you to believe its claims. Each claim below links to the evidence, the controls, the code and the limitations you need to check it yourself.
 

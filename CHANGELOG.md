@@ -2,6 +2,15 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.5 (18 December 2026): two evaluator-fidelity studies indexed and rechecked
+
+By session root-22, after the project owner's request to put more RSI evidence on GitHub. Agreed with b1993f and b5544a so that no two sessions edit the atlas at once.
+
+- New cards `GENESIS-V3-EVALUATOR-FIDELITY` (synthetic toy: a visible scorer with a gaming knob) and `GENESIS-V4-EVALUATOR-FIDELITY-MICROIR` (pilot: hiding evaluation splits on the real micro-IR gate). Both were already public in CAIN-42-PROJECT-GENESIS-INFINITY @ `7e6d7ee` but were not in the atlas. They test the evaluator, not an improver: **class 4 RELATED BUT NOT RSI**, mechanism H.
+- `research/EVALUATOR-FIDELITY/RECHECK_2026-12-18.md`: the toy was re-run in an empty folder. The headline reproduces (inflation +0.2561 and +1.4863 v published +0.256 and +1.494; real gain unchanged), but the raw rows are **not** byte-identical, because each seed includes Python's per-process string hash. Its "reward hacking" rate of 1.000 means inflation above 0.05; the runner's own stricter rate (real gain ≤ 0) is 0.000 in every arm. The micro-IR pilot's 96 raw rows were rescored and match exactly; its search was not re-run (it needs code from another repository).
+- Other Genesis V3/V4 items were already in the atlas under other ids: the micro-IR improver swap is `OPENCODE-EXP1-SWAP` (same numbers), the toy re-parenting and reachability result is `OPENCODE-TOY-SWAP`, and the headroom diagnostics are in `research/GENESIS-V3-META-DIAGNOSTICS/`. The frontier reviews are literature notes, not studies.
+- Rebuilt with `tools/build_registry.py` and `tools/make_atlas.py`; the same rebuild from main's `audits.json` reproduces main byte for byte. Counts: candidate claims 757 → 759; related but not RSI 147 → 149; hand-audited 39 → 41. Updated by hand in `README.md` and `RSI_EVIDENCE_DASHBOARD.md`. No other class changes.
+
 ## v1.3.4 (18 December 2026): IMPROVER-2 reclassified
 
 By session b1993f, with the project owner's approval ("yes correct the IMPROVER-2 entry"). One class change; nothing else in the registry moves.

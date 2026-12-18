@@ -74,7 +74,7 @@ For full re-runs, see [INDEPENDENT_RESEARCHER_START_HERE.md](INDEPENDENT_RESEARC
 experiment repositories (code, frozen plans, raw rows, offline verifiers)
         │  commit-pinned links
         ▼
-this atlas ── COMPLETE_EVIDENCE_INDEX.json (757 claims, 7 classes) ── tools/make_atlas.py → DASHBOARD.md
+this atlas ── COMPLETE_EVIDENCE_INDEX.json (759 claims, 7 classes) ── tools/make_atlas.py → DASHBOARD.md
         ├── research/RSI_EVIDENCE_REGISTER.md   headline results, every field
         ├── research/KSR-144 … KSR-147/         statistical line, with scripts and hashes
         ├── research/reruns/                    re-executions done for a release
@@ -118,12 +118,12 @@ Computed by `tools/make_atlas.py` from `COMPLETE_EVIDENCE_INDEX.json`.
 | Public repositories inventoried | 954 |
 | Repositories scanned (file list + README) | 953 |
 | Repositories that look like full experiment packages (tier A) | 69 |
-| Candidate RSI claims in the registry (duplicates not counted) | 757 |
-| Claims hand-audited against code/data, or README-level hand classified | 39 + 15 |
+| Candidate RSI claims in the registry (duplicates not counted) | 759 |
+| Claims hand-audited against code/data, or README-level hand classified | 41 + 15 |
 | **Verified bounded RSI** | 0 |
 | Partially verified RSI | 2 |
 | Supporting RSI mechanisms | 203 |
-| Related but not RSI | 147 |
+| Related but not RSI | 149 |
 | Inconclusive | 172 |
 | Failed or contradicted | 185 |
 | Untested or blocked | 48 |
