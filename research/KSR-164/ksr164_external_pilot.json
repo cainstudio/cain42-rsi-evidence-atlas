@@ -1,0 +1,14 @@
+{
+ "repo": "https://github.com/psf/requests.git",
+ "baseline": true,
+ "bug_injected": true,
+ "bug_detected": true,
+ "fixed": true,
+ "restored": false,
+ "elapsed": {
+  "baseline": 1.12,
+  "bug_run": 0.997,
+  "fix_run": 0.994
+ },
+ "failing_test_tail": "       \"\"\"Verify we're actually setting system_ssl when it should be available.\"\"\"\n>       assert info()[\"system_ssl\"][\"version\"] != \"\"\nE       AssertionError: assert '' != ''\n\ntests/test_help.py:8: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_help.py::test_system_ssl - AssertionError: assert '' != ''\n1 failed, 2 passed in 0.24s\n"
+}
