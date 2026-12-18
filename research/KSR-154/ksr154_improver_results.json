@@ -1,0 +1,57 @@
+{
+ "seed": 20261217,
+ "n_train": 40,
+ "n_val": 20,
+ "n_held": 60,
+ "solver_budget": 1200,
+ "meta_budget": 24000,
+ "selected_config": [
+  "full",
+  "freq"
+ ],
+ "arms": {
+  "A_FROZEN_IMPROVER": {
+   "held": 0.31527777777777777,
+   "config": [
+    "weak",
+    "freq"
+   ]
+  },
+  "B_SELF_MODIFIED": {
+   "held": 0.4083333333333333,
+   "config": [
+    "full",
+    "freq"
+   ],
+   "total_cost": 108000
+  },
+  "C_ORIGINAL_EQ_EDITS": {
+   "held": 0.4083333333333333,
+   "config": [
+    "full",
+    "freq"
+   ]
+  },
+  "D_RANDOM_MODIFICATION": {
+   "held": 0.31527777777777777,
+   "config": [
+    "weak",
+    "freq"
+   ]
+  },
+  "E_EXTRA_SEARCH": {
+   "held": 0.4,
+   "budget": 1600
+  },
+  "F_BEST_STATIC": {
+   "held": 0.4083333333333333,
+   "config": [
+    "full",
+    "freq"
+   ]
+  },
+  "G_SHUFFLED": {
+   "held": 0.49166666666666664
+  }
+ }
+}
