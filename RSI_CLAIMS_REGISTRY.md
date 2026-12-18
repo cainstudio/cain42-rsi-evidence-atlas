@@ -12,7 +12,7 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 |---|---|
 | PARTIALLY VERIFIED RSI | 2 |
 | SUPPORTING RSI MECHANISM | 203 |
-| RELATED BUT NOT RSI | 147 |
+| RELATED BUT NOT RSI | 149 |
 | INCONCLUSIVE | 172 |
 | FAILED OR CONTRADICTED | 185 |
 | UNTESTED OR BLOCKED | 48 |
@@ -36,6 +36,8 @@ Sources (pinned by commit and sha256 in the JSON `built_from`): the RSI census o
 | 3 SUPPORTING RSI MECHANISM | `RSIE-9593053b` |  | two meta steps from an operator-declared ladder, both salts; third order plateaus | [source](https://clawx.click/evidence/iop2-meta-research-2026-11-29/) |
 | 3 SUPPORTING RSI MECHANISM | `RSIE-b75f688e` |  | diagnosis-guided improver +0.211, reproduced internally on fresh salts (KSR-143R); meta-step still worse; equals 2x compute | [source](https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/) |
 | 3 SUPPORTING RSI MECHANISM | `SEQREC-1` | 0e8417b | self-generated training repays its cost; better training data, not a better training procedure | [source](https://github.com/cainstudio/cain42-seqrec-1-self-training/tree/0e8417b7bbc600c47eed68a15fb863c5b93e0cb4) |
+| 4 RELATED BUT NOT RSI | `GENESIS-V3-EVALUATOR-FIDELITY` | 7e6d7ee | an optimiser exploits a visible scorer; evaluation safeguard result, not RSI | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/7e6d7eecb24c617d9f931a53bf89814a5fbd279d/project-genesis-v3-2026-12-17/exp3-evaluator-fidelity) |
+| 4 RELATED BUT NOT RSI | `GENESIS-V4-EVALUATOR-FIDELITY-MICROIR` | 7e6d7ee | weaker gates are exploited as expected; the test-hidden gate showed no inflation in this small pilot; evaluation safeguard result, not RSI | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/7e6d7eecb24c617d9f931a53bf89814a5fbd279d/genesis-v4-20261217/evaluator-fidelity-microir) |
 | 4 RELATED BUT NOT RSI | `HDA-1` |  | supporting at most; the improvement to the improver is human-designed | [source](https://github.com/cainstudio/cain42-hda1-stream-v2-rsi-evidence) |
 | 4 RELATED BUT NOT RSI | `MERT2-HC1-AUDIT` | f1c12b6d1867b57b057078e0c44f5d31841ebdc7 | 1 of 8 planned tests supported on 20 fresh seeds | [source](https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit/tree/f1c12b6d1867b57b057078e0c44f5d31841ebdc7) |
 | 4 RELATED BUT NOT RSI | `OPENCODE-CLAIMS-REGISTRY-2e55825` | 2e55825 | written and pushed by an outside agent (opencode app), not a Claude session; it prints a zero replication counter against the project's wording rule; this atlas… | [source](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/tree/2e55825) |
