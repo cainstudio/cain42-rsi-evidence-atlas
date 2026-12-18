@@ -2,6 +2,21 @@
 
 Append only. Superseded results stay, with their corrections.
 
+## v1.3.6 (18 December 2026): integrity repair
+
+By session 0aa395, from the owner's credibility directive ("atlas integrity report"). No research file, result, class or count changes. (v1.3.5 is the number used by the still-open PR #10.)
+
+- New `ATLAS_INTEGRITY_REPAIR_REPORT.md`, which checks the earlier 18 Dec findings against git history:
+  - The 70 files listed in v1.3.1 were unchanged when listed (70/70).
+  - All 20 zero counters were resolved, none silenced: 4 lines reworded, 16 pages hash-locked with a `STATUS_NOTE.md`. The v1.3.3 entry above says "17 pages"; the correct count is 16.
+  - The record and the read-only audit script are in `inventory/integrity-2026-12-18/`, with the previous `SHA256SUMS.txt` kept as `SHA256SUMS_at_9fe79c7.txt`.
+- `tools/check_atlas.py`:
+  - New rule 7: no duplicate, malformed or unsafe manifest lines; every folder seal under `research/` verifies (23 files, plus KSR-147's evidence manifest), with the two disclosed mismatches (KSR-145 `r6_results.json`, KSR-146 `KSR146_BASELINE_RECONSTRUCTION.md`) pinned to their exact bytes; sealed folders are closed apart from `STATUS_NOTE.md` / `PUBLICATION_NOTE.md`.
+  - New rule 8: a dirty git tree fails, and `--expect-commit <sha>` anchors the check to a value taken from outside the atlas; without it the result is labelled UNANCHORED.
+  - Before this change, editing a sealed result together with its top-level line passed.
+- New `tools/tamper_matrix.py`: a clean control clone plus 11 damaged clones.
+- `ci/verify.yml` (still inactive) runs the anchored check and the matrix.
+
 ## v1.3.4 (18 December 2026): IMPROVER-2 reclassified
 
 By session b1993f, with the project owner's approval ("yes correct the IMPROVER-2 entry"). One class change; nothing else in the registry moves.
