@@ -1,0 +1,84 @@
+{
+ "seed": 20261217,
+ "depth": 2,
+ "max_depth": 2,
+ "n_train": 40,
+ "n_held": 40,
+ "budget": 700,
+ "g0": {
+  "train_solve": 0.2437,
+  "held_solve": 0.25,
+  "train_ops": 28560,
+  "held_ops": 28524
+ },
+ "candidates": {
+  "M1_freq_first": {
+   "rationale": "prioritize ops by training frequency",
+   "policy": "freq_first",
+   "train_solve": 0.4375,
+   "held_solve": 0.3042,
+   "train_ops": 28320,
+   "held_ops": 28320
+  },
+  "M2_freq_reverse": {
+   "rationale": "prioritize RARE ops (expect worse)",
+   "policy": "freq_reverse",
+   "train_solve": 0.0479,
+   "held_solve": 0.0771,
+   "train_ops": 28800,
+   "held_ops": 28800
+  },
+  "M3_depth_first": {
+   "rationale": "search short chains first (static heuristic)",
+   "policy": "depth_first",
+   "train_solve": 0.1833,
+   "held_solve": 0.1854,
+   "train_ops": 28320,
+   "held_ops": 28320
+  }
+ },
+ "controls": {
+  "FROZEN_BASELINE": {
+   "held_solve": 0.25
+  },
+  "EXTRA_SEARCH": {
+   "held_solve": 0.4083,
+   "budget": 1414
+  },
+  "RANDOM_EDIT": {
+   "held_solve": 0.0896
+  },
+  "BEST_STATIC": {
+   "held_solve": 0.1854
+  },
+  "SHUFFLED": {
+   "held_solve": 0.1583
+  }
+ },
+ "decision": {
+  "accepted": {
+   "M1_freq_first": {
+    "held_delta": 0.0542,
+    "accepted": true
+   }
+  },
+  "rejected": {
+   "M2_freq_reverse": {
+    "held_delta": -0.1729,
+    "accepted": false
+   },
+   "M3_depth_first": {
+    "held_delta": -0.0646,
+    "accepted": false
+   }
+  }
+ },
+ "g1": {
+  "held_solve": 0.3042,
+  "held_ops": 28320,
+  "held_delta": 0.0542,
+  "modification": [
+   "M1_freq_first"
+  ]
+ }
+}

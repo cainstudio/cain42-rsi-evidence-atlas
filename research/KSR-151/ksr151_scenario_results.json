@@ -1,0 +1,517 @@
+{
+ "seed": 20261217,
+ "conf": 0.95,
+ "target": 0.01,
+ "trials": 120,
+ "mu_grid": {
+  "n": 40,
+  "lo": 1.0000000000000004e-06,
+  "hi": 0.9
+ },
+ "results": {
+  "mu=0.01_rho=0.1_C=100_unequal": {
+   "iid_cp": {
+    "coverage": 0.8917,
+    "cov_lo": 0.8361,
+    "cov_hi": 0.9473,
+    "power": 0.0,
+    "false_accept": 0.1083,
+    "mean_ub": 0.016552
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.032614
+   },
+   "bayes_uniform": {
+    "coverage": 0.85,
+    "cov_lo": 0.7861,
+    "cov_hi": 0.9139,
+    "power": 0.0,
+    "false_accept": 0.15,
+    "mean_ub": 0.018025
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.8,
+    "cov_lo": 0.7284,
+    "cov_hi": 0.8716,
+    "power": 0.0,
+    "false_accept": 0.2,
+    "mean_ub": 0.016322
+   },
+   "bayes_beta13": {
+    "coverage": 0.85,
+    "cov_lo": 0.7861,
+    "cov_hi": 0.9139,
+    "power": 0.0,
+    "false_accept": 0.15,
+    "mean_ub": 0.017913
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_unequal": {
+   "iid_cp": {
+    "coverage": 0.75,
+    "cov_lo": 0.6725,
+    "cov_hi": 0.8275,
+    "power": 0.0,
+    "false_accept": 0.25,
+    "mean_ub": 0.016622
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.032934
+   },
+   "bayes_uniform": {
+    "coverage": 0.7833,
+    "cov_lo": 0.7096,
+    "cov_hi": 0.857,
+    "power": 0.0,
+    "false_accept": 0.2167,
+    "mean_ub": 0.020212
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.7,
+    "cov_lo": 0.618,
+    "cov_hi": 0.782,
+    "power": 0.0,
+    "false_accept": 0.3,
+    "mean_ub": 0.017235
+   },
+   "bayes_beta13": {
+    "coverage": 0.775,
+    "cov_lo": 0.7003,
+    "cov_hi": 0.8497,
+    "power": 0.0,
+    "false_accept": 0.225,
+    "mean_ub": 0.02
+   }
+  },
+  "mu=0.01_rho=0.5_C=100_unequal": {
+   "iid_cp": {
+    "coverage": 0.7667,
+    "cov_lo": 0.691,
+    "cov_hi": 0.8423,
+    "power": 0.0,
+    "false_accept": 0.2333,
+    "mean_ub": 0.017693
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.036105
+   },
+   "bayes_uniform": {
+    "coverage": 0.8167,
+    "cov_lo": 0.7474,
+    "cov_hi": 0.8859,
+    "power": 0.0,
+    "false_accept": 0.1833,
+    "mean_ub": 0.022202
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.7,
+    "cov_lo": 0.618,
+    "cov_hi": 0.782,
+    "power": 0.0,
+    "false_accept": 0.3,
+    "mean_ub": 0.018383
+   },
+   "bayes_beta13": {
+    "coverage": 0.8167,
+    "cov_lo": 0.7474,
+    "cov_hi": 0.8859,
+    "power": 0.0,
+    "false_accept": 0.1833,
+    "mean_ub": 0.021958
+   }
+  },
+  "mu=0.005_rho=0.5_C=100_unequal": {
+   "iid_cp": {
+    "coverage": 0.6417,
+    "cov_lo": 0.5559,
+    "cov_hi": 0.7275,
+    "power": 0.625,
+    "false_accept": 0.0,
+    "mean_ub": 0.009549
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.025103
+   },
+   "bayes_uniform": {
+    "coverage": 0.6167,
+    "cov_lo": 0.5297,
+    "cov_hi": 0.7037,
+    "power": 0.6083,
+    "false_accept": 0.0,
+    "mean_ub": 0.010144
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.475,
+    "cov_lo": 0.3857,
+    "cov_hi": 0.5643,
+    "power": 0.7083,
+    "false_accept": 0.0,
+    "mean_ub": 0.007487
+   },
+   "bayes_beta13": {
+    "coverage": 0.5917,
+    "cov_lo": 0.5037,
+    "cov_hi": 0.6796,
+    "power": 0.6167,
+    "false_accept": 0.0,
+    "mean_ub": 0.009974
+   }
+  },
+  "mu=0.02_rho=0.5_C=100_unequal": {
+   "iid_cp": {
+    "coverage": 0.7,
+    "cov_lo": 0.618,
+    "cov_hi": 0.782,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.028523
+   },
+   "icc_floor": {
+    "coverage": 0.9917,
+    "cov_lo": 0.9754,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.048359
+   },
+   "bayes_uniform": {
+    "coverage": 0.775,
+    "cov_lo": 0.7003,
+    "cov_hi": 0.8497,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.034737
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.7083,
+    "cov_lo": 0.627,
+    "cov_hi": 0.7897,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.031543
+   },
+   "bayes_beta13": {
+    "coverage": 0.7667,
+    "cov_lo": 0.691,
+    "cov_hi": 0.8423,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.033844
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_skew": {
+   "iid_cp": {
+    "coverage": 0.6583,
+    "cov_lo": 0.5735,
+    "cov_hi": 0.7432,
+    "power": 0.0,
+    "false_accept": 0.3417,
+    "mean_ub": 0.015958
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.032359
+   },
+   "bayes_uniform": {
+    "coverage": 0.7167,
+    "cov_lo": 0.636,
+    "cov_hi": 0.7973,
+    "power": 0.0,
+    "false_accept": 0.2833,
+    "mean_ub": 0.020213
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.6083,
+    "cov_lo": 0.521,
+    "cov_hi": 0.6957,
+    "power": 0.0,
+    "false_accept": 0.3917,
+    "mean_ub": 0.016638
+   },
+   "bayes_beta13": {
+    "coverage": 0.7167,
+    "cov_lo": 0.636,
+    "cov_hi": 0.7973,
+    "power": 0.0,
+    "false_accept": 0.2833,
+    "mean_ub": 0.020007
+   }
+  },
+  "mu=0.01_rho=0.3_C=50_small": {
+   "iid_cp": {
+    "coverage": 0.7583,
+    "cov_lo": 0.6817,
+    "cov_hi": 0.8349,
+    "power": 0.0,
+    "false_accept": 0.2417,
+    "mean_ub": 0.01922
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.048803
+   },
+   "bayes_uniform": {
+    "coverage": 0.6833,
+    "cov_lo": 0.6001,
+    "cov_hi": 0.7666,
+    "power": 0.0,
+    "false_accept": 0.3167,
+    "mean_ub": 0.022727
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.5417,
+    "cov_lo": 0.4525,
+    "cov_hi": 0.6308,
+    "power": 0.0,
+    "false_accept": 0.4583,
+    "mean_ub": 0.018156
+   },
+   "bayes_beta13": {
+    "coverage": 0.6833,
+    "cov_lo": 0.6001,
+    "cov_hi": 0.7666,
+    "power": 0.0,
+    "false_accept": 0.3167,
+    "mean_ub": 0.022121
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_logit_normal": {
+   "iid_cp": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.029166
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.047551
+   },
+   "bayes_uniform": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.029005
+   },
+   "bayes_jeffreys": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.028619
+   },
+   "bayes_beta13": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.028911
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_two_component": {
+   "iid_cp": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.054602
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.076668
+   },
+   "bayes_uniform": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.061515
+   },
+   "bayes_jeffreys": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.058781
+   },
+   "bayes_beta13": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.060566
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_outlier_cluster": {
+   "iid_cp": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.062143
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.086371
+   },
+   "bayes_uniform": {
+    "coverage": 0.9833,
+    "cov_lo": 0.9604,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0167,
+    "mean_ub": 0.023745
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.9,
+    "cov_lo": 0.8463,
+    "cov_hi": 0.9537,
+    "power": 0.0,
+    "false_accept": 0.1,
+    "mean_ub": 0.021033
+   },
+   "bayes_beta13": {
+    "coverage": 0.9833,
+    "cov_lo": 0.9604,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0167,
+    "mean_ub": 0.023451
+   }
+  },
+  "mu=0.01_rho=0.3_C=100_missing": {
+   "iid_cp": {
+    "coverage": 0.7417,
+    "cov_lo": 0.6633,
+    "cov_hi": 0.82,
+    "power": 0.0,
+    "false_accept": 0.2583,
+    "mean_ub": 0.017672
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.033448
+   },
+   "bayes_uniform": {
+    "coverage": 0.7417,
+    "cov_lo": 0.6633,
+    "cov_hi": 0.82,
+    "power": 0.0,
+    "false_accept": 0.2583,
+    "mean_ub": 0.020484
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.6667,
+    "cov_lo": 0.5823,
+    "cov_hi": 0.751,
+    "power": 0.0,
+    "false_accept": 0.3333,
+    "mean_ub": 0.017585
+   },
+   "bayes_beta13": {
+    "coverage": 0.7333,
+    "cov_lo": 0.6542,
+    "cov_hi": 0.8125,
+    "power": 0.0,
+    "false_accept": 0.2667,
+    "mean_ub": 0.020225
+   }
+  },
+  "mu=0.001_rho=0.3_C=100_rare": {
+   "iid_cp": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.004243
+   },
+   "icc_floor": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.018224
+   },
+   "bayes_uniform": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.00337
+   },
+   "bayes_jeffreys": {
+    "coverage": 0.3833,
+    "cov_lo": 0.2963,
+    "cov_hi": 0.4703,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.001765
+   },
+   "bayes_beta13": {
+    "coverage": 1.0,
+    "cov_lo": 1.0,
+    "cov_hi": 1.0,
+    "power": 0.0,
+    "false_accept": 0.0,
+    "mean_ub": 0.00337
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "seed": 20261217,
+  "n_train": 20,
+  "n_held": 20,
+  "depth": 1,
+  "train_solve": 0.9291666666666666,
+  "held_solve": 0.9166666666666666,
+  "train_ops": 4013.4,
+  "held_ops": 4013.4,
+  "baseline": "independent enumerative search"
+ },
+ {
+  "seed": 20261217,
+  "n_train": 20,
+  "n_held": 20,
+  "depth": 2,
+  "train_solve": 0.95,
+  "held_solve": 0.8833333333333332,
+  "train_ops": 4013.4,
+  "held_ops": 4013.4,
+  "baseline": "independent enumerative search"
+ },
+ {
+  "seed": 20261217,
+  "n_train": 20,
+  "n_held": 20,
+  "depth": 3,
+  "train_solve": 0.1625,
+  "held_solve": 0.32916666666666666,
+  "train_ops": 4013.4,
+  "held_ops": 4013.4,
+  "baseline": "independent enumerative search"
+ }
+]

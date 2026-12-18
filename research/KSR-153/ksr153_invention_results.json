@@ -1,0 +1,93 @@
+{
+ "seed": 20261217,
+ "budget": 2000,
+ "n_train": 40,
+ "n_held": 80,
+ "composite": {
+  "impl": [
+   "dbl",
+   "add1"
+  ]
+ },
+ "g0": {
+  "solve_rate": 0.625,
+  "frac_solved": 0.625,
+  "op_cost": 19200
+ },
+ "g0_train": {
+  "solve_rate": 0.75,
+  "frac_solved": 0.75,
+  "op_cost": 9600
+ },
+ "discovery": {
+  "cost": 7200,
+  "n_unsolved": 10,
+  "discovered": [
+   [
+    "dbl",
+    "add1"
+   ]
+  ]
+ },
+ "inventions": [
+  {
+   "composite": [
+    "dbl",
+    "add1"
+   ],
+   "is_true_composite": true,
+   "discovery_cost": 7200,
+   "train": {
+    "solve_rate": 1.0,
+    "frac_solved": 1.0,
+    "op_cost": 10880
+   },
+   "held": {
+    "solve_rate": 1.0,
+    "frac_solved": 1.0,
+    "op_cost": 21760
+   },
+   "held_net": {
+    "solve_rate": 1.0,
+    "frac_solved": 1.0,
+    "op_cost": 28960
+   }
+  }
+ ],
+ "accepted_composite": [
+  "dbl",
+  "add1"
+ ],
+ "controls": {
+  "FROZEN_BASELINE": {
+   "solve_rate": 0.625,
+   "frac_solved": 0.625,
+   "op_cost": 19200
+  },
+  "EXTRA_SEARCH": {
+   "solve_rate": 0.625,
+   "frac_solved": 0.625,
+   "op_cost": 162560
+  },
+  "COMPUTE_MATCHED_SEARCH": {
+   "solve_rate": 0.625,
+   "frac_solved": 0.625,
+   "op_cost": 29440
+  },
+  "EXTRA_SEARCH_SUFFICIENT": {
+   "solve_rate": 1.0,
+   "frac_solved": 1.0,
+   "op_cost": 321280
+  },
+  "RANDOM_EDIT": {
+   "solve_rate": 0.625,
+   "frac_solved": 0.625,
+   "op_cost": 21760
+  },
+  "SHUFFLED": {
+   "solve_rate": 0.625,
+   "frac_solved": 0.625,
+   "op_cost": 21760
+  }
+ }
+}
