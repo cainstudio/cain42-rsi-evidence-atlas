@@ -1,0 +1,75 @@
+{
+  "schema": "cain42-rsi-gap-analysis/1",
+  "date": "2026-12-18",
+  "estimands": {
+    "A_product_improvement": {
+      "question": "Does the resulting system become better?",
+      "status": "PARTIALLY DEMONSTRATED",
+      "evidence": "KSR-152 (+0.054, z~1.9, marginal), KSR-153 (0.625->1.000), KSR-155 recursive G4-G0 +0.0709",
+      "open": "Confirmatory run with cluster-aware SE and preregistered sample size",
+      "next_experiment": "KSR-152 confirmatory"
+    },
+    "B_improver_improvement": {
+      "question": "Does the modified improver become better at producing improvements?",
+      "status": "NOT DEMONSTRATED",
+      "evidence": "KSR-154 self-modified == original-with-equivalent-edits (0.4083 == 0.4083)",
+      "open": "No improver-level metric that self-modification improves",
+      "next_experiment": "richer self-modification space"
+    },
+    "C_self_caused_improvement": {
+      "question": "Did modification of the improver itself cause the advantage?",
+      "status": "NOT SUPPORTED",
+      "evidence": "KSR-154 B == C (equivalent edits match self-modification)",
+      "open": "The self-modification process adds nothing beyond the config selected",
+      "next_experiment": "none until a self-modification space is proposed"
+    },
+    "D_second_order_improvement": {
+      "question": "Can an improved improver produce an even better improver?",
+      "status": "NOT ESTABLISHED",
+      "evidence": "KSR-154 (NOT SUPPORTED), KSR-143R (+0.0433 below bar)",
+      "open": "No evidence an improver improves improvers",
+      "next_experiment": "a designed improver-of-improvers, if one can be specified"
+    },
+    "E_multigeneration_compounding": {
+      "question": "Does the improvement advantage persist or increase across generations?",
+      "status": "NOT SUPPORTED",
+      "evidence": "KSR-155 recursive G4 == one-shot (+0.0000); non-monotonic trajectory",
+      "open": "Inheritance adds nothing beyond accumulated data",
+      "next_experiment": "none until an inheritable improver state richer than a frequency prior exists"
+    },
+    "F_transfer": {
+      "question": "Do improvements survive entirely new task families?",
+      "status": "NOT TESTED",
+      "evidence": "KSR-156 design-stage only",
+      "open": "No cross-family transfer experiment has run",
+      "next_experiment": "KSR-156 with genuinely new task families"
+    },
+    "G_efficiency": {
+      "question": "Greater capability per unit of total compute?",
+      "status": "PARTIALLY DEMONSTRATED (solver-level only)",
+      "evidence": "KSR-153 ~11x cheaper than brute-force search",
+      "open": "Improver-level efficiency (improvements per unit compute) untested",
+      "next_experiment": "improver-efficiency metric"
+    }
+  },
+  "unresolved_methodology": {
+    "reliability_estimator": {
+      "claim": "No estimator is both valid and powered at C~100 clusters",
+      "status": "CONFIRMED (KSR-151)",
+      "remediation": "escalate to C~1000-2000 or margin-based gate; R7 is not reused",
+      "next_experiment": "powered escalation + margin-based gate simulation"
+    },
+    "claims_ledger": {
+      "claim": "57 of 814 claims have class:null",
+      "status": "KNOWN DEFECT",
+      "remediation": "reclassify or mark explicitly UNCLASSIFIED",
+      "next_experiment": "ledger cleanup (needs review)"
+    }
+  },
+  "never_tested": [
+    "KSR-156 cross-family transfer",
+    "KSR-157 governed autonomous research cycle (end-to-end)",
+    "external independent scientific replication (still 0)",
+    "improver-level efficiency (improvements per compute)"
+  ]
+}
