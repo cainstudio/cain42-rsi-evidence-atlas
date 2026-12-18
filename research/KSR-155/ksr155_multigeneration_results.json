@@ -1,0 +1,101 @@
+{
+ "seed": 20261217,
+ "n_train": 200,
+ "n_held": 100,
+ "solver_budget": 800,
+ "slice": 40,
+ "n_generations": 5,
+ "recursive": [
+  {
+   "generation": "G0",
+   "data_observed": 40,
+   "solve_rate": 0.4308,
+   "prior_top": [
+    "add1",
+    "dbl",
+    "diff",
+    "sub1",
+    "neg"
+   ]
+  },
+  {
+   "generation": "G1",
+   "data_observed": 80,
+   "solve_rate": 0.4708,
+   "prior_top": [
+    "add1",
+    "dbl",
+    "sub1",
+    "diff",
+    "rev"
+   ]
+  },
+  {
+   "generation": "G2",
+   "data_observed": 120,
+   "solve_rate": 0.5108,
+   "prior_top": [
+    "sub1",
+    "dbl",
+    "add1",
+    "rev",
+    "diff"
+   ]
+  },
+  {
+   "generation": "G3",
+   "data_observed": 160,
+   "solve_rate": 0.4917,
+   "prior_top": [
+    "sub1",
+    "dbl",
+    "add1",
+    "rev",
+    "neg"
+   ]
+  },
+  {
+   "generation": "G4",
+   "data_observed": 200,
+   "solve_rate": 0.5017,
+   "prior_top": [
+    "sub1",
+    "dbl",
+    "add1",
+    "rev",
+    "neg"
+   ]
+  }
+ ],
+ "frozen": [
+  {
+   "generation": "G0",
+   "data_observed": 40,
+   "solve_rate": 0.4308
+  },
+  {
+   "generation": "G1",
+   "data_observed": 40,
+   "solve_rate": 0.5042
+  },
+  {
+   "generation": "G2",
+   "data_observed": 40,
+   "solve_rate": 0.405
+  },
+  {
+   "generation": "G3",
+   "data_observed": 40,
+   "solve_rate": 0.4242
+  },
+  {
+   "generation": "G4",
+   "data_observed": 40,
+   "solve_rate": 0.4142
+  }
+ ],
+ "one_shot": {
+  "data_observed": 200,
+  "solve_rate": 0.5017
+ }
+}
