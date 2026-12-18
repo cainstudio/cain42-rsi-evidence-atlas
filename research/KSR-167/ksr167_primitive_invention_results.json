@@ -1,0 +1,68 @@
+{
+ "total_candidates": 89,
+ "invented_count": 6,
+ "invented_utilities": [
+  [
+   "tail(sorted(x))",
+   "L",
+   3
+  ],
+  [
+   "rev(tail(sorted(x)))",
+   "L",
+   3
+  ],
+  [
+   "head(tail(sorted(x)))",
+   "I",
+   3
+  ],
+  [
+   "len(tail(x))",
+   "I",
+   2
+  ],
+  [
+   "head(sorted(tail(x)))",
+   "I",
+   2
+  ],
+  [
+   "sub(len(x), c1)",
+   "I",
+   2
+  ]
+ ],
+ "arms": {
+  "BASELINE": {
+   "fourth_max": 6,
+   "is_descending": 4,
+   "sum_of_first2": 5,
+   "middle_element": 4
+  },
+  "LIBRARY_REUSE": {
+   "fourth_max": 4,
+   "is_descending": 4,
+   "sum_of_first2": 4,
+   "middle_element": 4
+  },
+  "PRIMITIVE_INVENTION": {
+   "fourth_max": 4,
+   "is_descending": 4,
+   "sum_of_first2": 5,
+   "middle_element": 4
+  },
+  "RANDOM_INVENTION": {
+   "fourth_max": 5,
+   "is_descending": 2,
+   "sum_of_first2": 5,
+   "middle_element": 4
+  },
+  "EXTRA_SEARCH": {
+   "fourth_max": 6,
+   "is_descending": 4,
+   "sum_of_first2": 5,
+   "middle_element": 4
+  }
+ }
+}
