@@ -1,0 +1,18 @@
+{
+ "sum_all": {
+  "synthesized": true,
+  "program": "sum(x)"
+ },
+ "is_sorted": {
+  "synthesized": true,
+  "program": "is_sorted(x)"
+ },
+ "second_max": {
+  "synthesized": true,
+  "program": "head(tail(rev(sorted(x))))"
+ },
+ "fib_list": {
+  "synthesized": true,
+  "program": "unfold(c0, c1, n)"
+ }
+}
